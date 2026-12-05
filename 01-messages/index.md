@@ -101,14 +101,14 @@
 | 0085 | 2009-02-22 17:47 | bitcoin-list | Re: [bitcoin-list] Bitcoin v0.1.5 released | 62 | [open](public-lists/bitcoin-list.md#m0085) |
 | 0086 | 2009-03-04 16:59 | bitcoin-list | Re: [bitcoin-list] Bitcoin v0.1.5 released | 171 | [open](public-lists/bitcoin-list.md#m0086) |
 | 0087 | ~2009-04-06 01:54 | Email to Nicholas Bohm | Re: Generated (not accepted) | 199 | [open](private-emails/nicholas-bohm.md#m0087) |
-| 0088 | 2009-04-12 22:44 local* | Email to Mike Hearn | Questions about BitCoin | 617 | [open](private-emails/mike-hearn.md#m0088) |
-| 0089 | 2009-04-13 23:00 local* | Email to Mike Hearn | Questions about BitCoin | 446 | [open](private-emails/mike-hearn.md#m0089) |
-| 0090 | 2009-04-13 23:11 local* | Email to Mike Hearn | Questions about BitCoin | 38 | [open](private-emails/mike-hearn.md#m0090) |
-| 0091 | 2009-04-14 19:41 local* | Email to Mike Hearn | Questions about BitCoin | 74 | [open](private-emails/mike-hearn.md#m0091) |
-| 0092 | 2009-04-18 18:16 local* | Email to Mike Hearn | Questions about BitCoin | 77 | [open](private-emails/mike-hearn.md#m0092) |
-| 0093 | 2009-04-18 22:52 local* | Email to Mike Hearn | Questions about BitCoin | 205 | [open](private-emails/mike-hearn.md#m0093) |
-| 0094 | 2009-04-19 02:14 local* | Email to Mike Hearn | Questions about BitCoin | 255 | [open](private-emails/mike-hearn.md#m0094) |
-| 0095 | 2009-04-27 00:11 local* | Email to Mike Hearn | Lack of chargeback support | 157 | [open](private-emails/mike-hearn.md#m0095) |
+| 0088 | ~2009-04-12 20:44 | Email to Mike Hearn | Questions about BitCoin | 617 | [open](private-emails/mike-hearn.md#m0088) |
+| 0089 | ~2009-04-13 21:00 | Email to Mike Hearn | Questions about BitCoin | 446 | [open](private-emails/mike-hearn.md#m0089) |
+| 0090 | ~2009-04-13 21:11 | Email to Mike Hearn | Questions about BitCoin | 38 | [open](private-emails/mike-hearn.md#m0090) |
+| 0091 | ~2009-04-14 17:41 | Email to Mike Hearn | Questions about BitCoin | 74 | [open](private-emails/mike-hearn.md#m0091) |
+| 0092 | ~2009-04-18 16:16 | Email to Mike Hearn | Questions about BitCoin | 77 | [open](private-emails/mike-hearn.md#m0092) |
+| 0093 | ~2009-04-18 20:52 | Email to Mike Hearn | Questions about BitCoin | 205 | [open](private-emails/mike-hearn.md#m0093) |
+| 0094 | ~2009-04-19 00:14 | Email to Mike Hearn | Questions about BitCoin | 255 | [open](private-emails/mike-hearn.md#m0094) |
+| 0095 | ~2009-04-26 22:11 | Email to Mike Hearn | Lack of chargeback support | 157 | [open](private-emails/mike-hearn.md#m0095) |
 | 0096 | 2009-05-02 17:06 | Email to Martti Malmi | Re: Bitcoin | 263 | [open](private-emails/martti-malmi-2009.md#m0096) |
 | 0097 | 2009-05-03 22:32 | Email to Martti Malmi | Re: Bitcoin | 6457 | [open](private-emails/martti-malmi-2009.md#m0097) |
 | 0098 | 2009-05-04 15:51 | Email to Martti Malmi | Re: Bitcoin | 379 | [open](private-emails/martti-malmi-2009.md#m0098) |
@@ -808,22 +808,22 @@
 | 0787 | 2010-12-13 16:11 | Email to Martti Malmi | [bitcoin-list] Bitcoin 0.3.19 is released | 69 | [open](private-emails/martti-malmi-2010.md#m0787) |
 | 0788 | 2010-12-13 16:12 | bitcoin-list | [bitcoin-list] Bitcoin 0.3.19 is released | 31 | [open](public-lists/bitcoin-list.md#m0788) |
 | 0789 | 2010-12-20 18:10 | Email to Martti Malmi | Re: Bitcoin.org backups | 64 | [open](private-emails/martti-malmi-2010.md#m0789) |
-| 0790 | 2010-12-29 22:42 local* | Email to Mike Hearn | More BitCoin questions | 1863 | [open](private-emails/mike-hearn.md#m0790) |
+| 0790 | ~2010-12-29 21:42 | Email to Mike Hearn | More BitCoin questions | 1863 | [open](private-emails/mike-hearn.md#m0790) |
 
 ## 2011
 
 | # | Date | Where | Subject / thread | Words | Open |
 |---|---|---|---|---|---|
 | 0791 | 2011-01-06 18:31 | Email to Martti Malmi | Re: Writing about BitCoin | 46 | [open](private-emails/martti-malmi-2011.md#m0791) |
-| 0792 | 2011-01-07 13:00 local* | Email to Mike Hearn | More BitCoin questions | 26 | [open](private-emails/mike-hearn.md#m0792) |
-| 0793 | 2011-01-10 16:34 local* | Email to Mike Hearn | More BitCoin questions | 214 | [open](private-emails/mike-hearn.md#m0793) |
-| 0794 | 2011-01-10 20:47 local* | Email to Mike Hearn | More BitCoin questions | 273 | [open](private-emails/mike-hearn.md#m0794) |
+| 0792 | ~2011-01-07 12:00 | Email to Mike Hearn | More BitCoin questions | 26 | [open](private-emails/mike-hearn.md#m0792) |
+| 0793 | ~2011-01-10 15:34 | Email to Mike Hearn | More BitCoin questions | 214 | [open](private-emails/mike-hearn.md#m0793) |
+| 0794 | ~2011-01-10 19:47 | Email to Mike Hearn | More BitCoin questions | 273 | [open](private-emails/mike-hearn.md#m0794) |
 | 0795 | 2011-01-25 18:34 | Email to Martti Malmi | Re: Fwd: Bitcoin question | 30 | [open](private-emails/martti-malmi-2011.md#m0795) |
 | 0796 | 2011-02-22 19:49 | Email to Martti Malmi | Re: 0.3.20 release : shipped | 79 | [open](private-emails/martti-malmi-2011.md#m0796) |
-| 0797 | 2011-03-09 17:15 local* | Email to Mike Hearn | Open sourced my Java SPV impl | 531 | [open](private-emails/mike-hearn.md#m0797) |
-| 0798 | 2011-03-09 19:39 local* | Email to Mike Hearn | Open sourced my Java SPV impl | 523 | [open](private-emails/mike-hearn.md#m0798) |
-| 0799 | 2011-04-20 11:39 local* | Email to Mike Hearn | Holding coins in an unspendable state for a rolling time window | 336 | [open](private-emails/mike-hearn.md#m0799) |
-| 0800 | 2011-04-23 15:40 local* | Email to Mike Hearn | Holding coins in an unspendable state for a rolling time window | 71 | [open](private-emails/mike-hearn.md#m0800) |
+| 0797 | ~2011-03-09 16:15 | Email to Mike Hearn | Open sourced my Java SPV impl | 531 | [open](private-emails/mike-hearn.md#m0797) |
+| 0798 | ~2011-03-09 18:39 | Email to Mike Hearn | Open sourced my Java SPV impl | 523 | [open](private-emails/mike-hearn.md#m0798) |
+| 0799 | ~2011-04-20 09:39 | Email to Mike Hearn | Holding coins in an unspendable state for a rolling time window | 336 | [open](private-emails/mike-hearn.md#m0799) |
+| 0800 | ~2011-04-23 13:40 | Email to Mike Hearn | Holding coins in an unspendable state for a rolling time window | 71 | [open](private-emails/mike-hearn.md#m0800) |
 | 0801 | 2011-04-26 08:29 | Email to Gavin Andresen | alert key | 94 | [open](private-emails/gavin-andresen.md#m0801) |
 
 ## 2014

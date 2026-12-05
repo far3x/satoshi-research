@@ -6,11 +6,11 @@ Numbers are the position of each message in the full chronological list. Text is
 
 ---
 <a id="c-hearn-1-1"></a>
-### Context: Mike Hearn · 2009-04-12 12:46 (local time, zone unknown) · Questions about BitCoin
+### Context: Mike Hearn · ~2009-04-12 10:46 UTC (inferred) · Questions about BitCoin
 
 - **From:** mike@plan99.net
 - **To:** satoshin@gmx.com
-- **Date as recorded:** `Sun, Apr 12, 2009 at 12:46 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sun, Apr 12, 2009 at 12:46 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -65,11 +65,11 @@ thanks -mike
 
 ---
 <a id="m0088"></a>
-### #0088 · 2009-04-12 22:44 (local time, zone unknown) · Questions about BitCoin
+### #0088 · ~2009-04-12 20:44 UTC (inferred) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Sun, Apr 12, 2009 at 10:44 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sun, Apr 12, 2009 at 10:44 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -98,11 +98,11 @@ Satoshi
 
 ---
 <a id="c-hearn-1-3"></a>
-### Context: Mike Hearn · 2009-04-13 13:39 (local time, zone unknown) · Questions about BitCoin
+### Context: Mike Hearn · ~2009-04-13 11:39 UTC (inferred) · Questions about BitCoin
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Mon, Apr 13, 2009 at 1:39 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Apr 13, 2009 at 1:39 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -165,11 +165,11 @@ trivial.
 
 ---
 <a id="c-hearn-1-4"></a>
-### Context: Mike Hearn · 2009-04-13 22:51 (local time, zone unknown) · Questions about BitCoin
+### Context: Mike Hearn · ~2009-04-13 20:51 UTC (inferred) · Questions about BitCoin
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Mon, Apr 13, 2009 at 10:51 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Apr 13, 2009 at 10:51 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -186,11 +186,11 @@ events.
 
 ---
 <a id="m0089"></a>
-### #0089 · 2009-04-13 23:00 (local time, zone unknown) · Questions about BitCoin
+### #0089 · ~2009-04-13 21:00 UTC (inferred) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Mon, Apr 13, 2009 at 11:00 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Apr 13, 2009 at 11:00 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -246,11 +246,11 @@ Satoshi
 
 ---
 <a id="m0090"></a>
-### #0090 · 2009-04-13 23:11 (local time, zone unknown) · Questions about BitCoin
+### #0090 · ~2009-04-13 21:11 UTC (inferred) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Mon, Apr 13, 2009 at 11:11 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Apr 13, 2009 at 11:11 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -261,11 +261,11 @@ As you say, it's the order of events that matters.
 
 ---
 <a id="c-hearn-1-7"></a>
-### Context: Mike Hearn · 2009-04-13 23:18 (local time, zone unknown) · Questions about BitCoin
+### Context: Mike Hearn · ~2009-04-13 21:18 UTC (inferred) · Questions about BitCoin
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Mon, Apr 13, 2009 at 11:18 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Apr 13, 2009 at 11:18 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -282,11 +282,11 @@ people something to do with their newly minted bitcoins?
 
 ---
 <a id="m0091"></a>
-### #0091 · 2009-04-14 19:41 (local time, zone unknown) · Questions about BitCoin
+### #0091 · ~2009-04-14 17:41 UTC (inferred) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Tue, Apr 14, 2009 at 7:41 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Tue, Apr 14, 2009 at 7:41 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -297,11 +297,11 @@ If you send to 1PhUXucRd8FzQved2KGK3g1eKfTHPGjgFu and e-mail me your bitcoin add
 
 ---
 <a id="c-hearn-1-9"></a>
-### Context: Mike Hearn · 2009-04-18 15:08 (local time, zone unknown) · Questions about BitCoin
+### Context: Mike Hearn · ~2009-04-18 13:08 UTC (inferred) · Questions about BitCoin
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Sat, Apr 18, 2009 at 3:08 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sat, Apr 18, 2009 at 3:08 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -321,11 +321,11 @@ block?
 
 ---
 <a id="m0092"></a>
-### #0092 · 2009-04-18 18:16 (local time, zone unknown) · Questions about BitCoin
+### #0092 · ~2009-04-18 16:16 UTC (inferred) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Sat, Apr 18, 2009 at 6:16 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sat, Apr 18, 2009 at 6:16 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -336,11 +336,11 @@ I badly wanted to find some way to include a comment with indirect transfers, bu
 
 ---
 <a id="c-hearn-1-11"></a>
-### Context: Mike Hearn · 2009-04-18 21:25 (local time, zone unknown) · Questions about BitCoin
+### Context: Mike Hearn · ~2009-04-18 19:25 UTC (inferred) · Questions about BitCoin
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Sat, Apr 18, 2009 at 9:25 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sat, Apr 18, 2009 at 9:25 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -368,11 +368,11 @@ into the block directly.
 
 ---
 <a id="m0093"></a>
-### #0093 · 2009-04-18 22:52 (local time, zone unknown) · Questions about BitCoin
+### #0093 · ~2009-04-18 20:52 UTC (inferred) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Sat, Apr 18, 2009 at 10:52 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sat, Apr 18, 2009 at 10:52 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -385,11 +385,11 @@ The "Generated (not accepted)" normally happens if two nodes find a block at clo
 
 ---
 <a id="c-hearn-1-13"></a>
-### Context: Mike Hearn · 2009-04-18 23:23 (local time, zone unknown) · Questions about BitCoin
+### Context: Mike Hearn · ~2009-04-18 21:23 UTC (inferred) · Questions about BitCoin
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Sat, Apr 18, 2009 at 11:23 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sat, Apr 18, 2009 at 11:23 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -442,11 +442,11 @@ efficiently.
 
 ---
 <a id="m0094"></a>
-### #0094 · 2009-04-19 02:14 (local time, zone unknown) · Questions about BitCoin
+### #0094 · ~2009-04-19 00:14 UTC (inferred) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Sun, Apr 19, 2009 at 2:14 AM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sun, Apr 19, 2009 at 2:14 AM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread1.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread1.html`
 
@@ -465,11 +465,11 @@ I looked at Google protocol buffers when they were released last year, but I had
 
 ---
 <a id="c-hearn-2-1"></a>
-### Context: Mike Hearn · 2009-04-25 21:30 (local time, zone unknown) · Lack of chargeback support
+### Context: Mike Hearn · ~2009-04-25 19:30 UTC (inferred) · Lack of chargeback support
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Sat, Apr 25, 2009 at 9:30 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sat, Apr 25, 2009 at 9:30 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread2.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread2.html`
 
@@ -492,11 +492,11 @@ chargebacks risk making it illegal?
 
 ---
 <a id="m0095"></a>
-### #0095 · 2009-04-27 00:11 (local time, zone unknown) · Lack of chargeback support
+### #0095 · ~2009-04-26 22:11 UTC (inferred) · Lack of chargeback support
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Mon, Apr 27, 2009 at 12:11 AM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Apr 27, 2009 at 12:11 AM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread2.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread2.html`
 
@@ -508,11 +508,11 @@ If someone wants the possibility of chargeback, they can use an escrow transacti
 
 ---
 <a id="c-hearn-3-1"></a>
-### Context: Mike Hearn · 2010-12-27 20:21 (local time, zone unknown) · More BitCoin questions
+### Context: Mike Hearn · ~2010-12-27 19:21 UTC (inferred) · More BitCoin questions
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Mon, Dec 27, 2010 at 8:21 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Dec 27, 2010 at 8:21 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -550,11 +550,11 @@ fundamental?
 
 ---
 <a id="m0790"></a>
-### #0790 · 2010-12-29 22:42 (local time, zone unknown) · More BitCoin questions
+### #0790 · ~2010-12-29 21:42 UTC (inferred) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Wed, Dec 29, 2010 at 10:42 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Wed, Dec 29, 2010 at 10:42 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -917,11 +917,11 @@ client-mode.patch
 
 ---
 <a id="c-hearn-3-3"></a>
-### Context: Mike Hearn · 2010-12-30 00:27 (local time, zone unknown) · More BitCoin questions
+### Context: Mike Hearn · ~2010-12-29 23:27 UTC (inferred) · More BitCoin questions
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Thu, Dec 30, 2010 at 12:27 AM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Thu, Dec 30, 2010 at 12:27 AM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -994,11 +994,11 @@ too many installations.
 
 ---
 <a id="m0792"></a>
-### #0792 · 2011-01-07 13:00 (local time, zone unknown) · More BitCoin questions
+### #0792 · ~2011-01-07 12:00 UTC (inferred) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Fri, Jan 7, 2011 at 1:00 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Fri, Jan 7, 2011 at 1:00 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -1011,11 +1011,11 @@ That's great!  The first client-only implementation will really start to move th
 
 ---
 <a id="c-hearn-3-5"></a>
-### Context: Mike Hearn · 2011-01-07 13:24 (local time, zone unknown) · More BitCoin questions
+### Context: Mike Hearn · ~2011-01-07 12:24 UTC (inferred) · More BitCoin questions
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Fri, Jan 7, 2011 at 1:24 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Fri, Jan 7, 2011 at 1:24 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -1036,11 +1036,11 @@ Feb, touch wood.
 
 ---
 <a id="m0793"></a>
-### #0793 · 2011-01-10 16:34 (local time, zone unknown) · More BitCoin questions
+### #0793 · ~2011-01-10 15:34 UTC (inferred) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Mon, Jan 10, 2011 at 4:34 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Jan 10, 2011 at 4:34 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -1078,11 +1078,11 @@ If it gets really big, the decimal can move two places and cents become the new 
 
 ---
 <a id="c-hearn-3-7"></a>
-### Context: Mike Hearn · 2011-01-10 16:48 (local time, zone unknown) · More BitCoin questions
+### Context: Mike Hearn · ~2011-01-10 15:48 UTC (inferred) · More BitCoin questions
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Mon, Jan 10, 2011 at 4:48 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Jan 10, 2011 at 4:48 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -1097,11 +1097,11 @@ Hal (i presume this is Hal Finney) seems to think the curve is at higher risk of
 
 ---
 <a id="m0794"></a>
-### #0794 · 2011-01-10 20:47 (local time, zone unknown) · More BitCoin questions
+### #0794 · ~2011-01-10 19:47 UTC (inferred) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Mon, Jan 10, 2011 at 8:47 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Jan 10, 2011 at 8:47 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread3.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread3.html`
 
@@ -1125,11 +1125,11 @@ As things have evolved, the number of people who need to run full nodes is less 
 
 ---
 <a id="c-hearn-4-1"></a>
-### Context: Mike Hearn · 2011-03-07 14:13 (local time, zone unknown) · Open sourced my Java SPV impl
+### Context: Mike Hearn · ~2011-03-07 13:13 UTC (inferred) · Open sourced my Java SPV impl
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Mon, Mar 7, 2011 at 2:13 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Mar 7, 2011 at 2:13 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread4.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread4.html`
 
@@ -1184,11 +1184,11 @@ thanks!
 
 ---
 <a id="m0797"></a>
-### #0797 · 2011-03-09 17:15 (local time, zone unknown) · Open sourced my Java SPV impl
+### #0797 · ~2011-03-09 16:15 UTC (inferred) · Open sourced my Java SPV impl
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Wed, Mar 9, 2011 at 5:15 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Wed, Mar 9, 2011 at 5:15 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread4.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread4.html`
 
@@ -1263,11 +1263,11 @@ One use of nLockTime is high frequency trades between a set of parties.  They ca
 
 ---
 <a id="c-hearn-4-3"></a>
-### Context: Mike Hearn · 2011-03-09 17:39 (local time, zone unknown) · Open sourced my Java SPV impl
+### Context: Mike Hearn · ~2011-03-09 16:39 UTC (inferred) · Open sourced my Java SPV impl
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Wed, Mar 9, 2011 at 5:39 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Wed, Mar 9, 2011 at 5:39 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread4.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread4.html`
 
@@ -1301,11 +1301,11 @@ Thanks!
 
 ---
 <a id="m0798"></a>
-### #0798 · 2011-03-09 19:39 (local time, zone unknown) · Open sourced my Java SPV impl
+### #0798 · ~2011-03-09 18:39 UTC (inferred) · Open sourced my Java SPV impl
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Wed, Mar 9, 2011 at 7:39 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Wed, Mar 9, 2011 at 7:39 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread4.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread4.html`
 
@@ -1358,11 +1358,11 @@ To further expand the idea for extensibility, consider instead of putting the Bi
 
 ---
 <a id="c-hearn-4-5"></a>
-### Context: Mike Hearn · 2011-03-09 19:52 (local time, zone unknown) · Open sourced my Java SPV impl
+### Context: Mike Hearn · ~2011-03-09 18:52 UTC (inferred) · Open sourced my Java SPV impl
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Wed, Mar 9, 2011 at 7:52 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Wed, Mar 9, 2011 at 7:52 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread4.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread4.html`
 
@@ -1372,11 +1372,11 @@ Hal speculated that you intended to stash the new merkle root in the tx0 scriptS
 
 ---
 <a id="c-hearn-5-1"></a>
-### Context: Mike Hearn · 2011-04-18 23:14 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
+### Context: Mike Hearn · ~2011-04-18 21:14 UTC (inferred) · Holding coins in an unspendable state for a rolling time window
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Mon, Apr 18, 2011 at 11:14 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Mon, Apr 18, 2011 at 11:14 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread5.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread5.html`
 
@@ -1440,11 +1440,11 @@ What do you think?
 
 ---
 <a id="m0799"></a>
-### #0799 · 2011-04-20 11:39 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
+### #0799 · ~2011-04-20 09:39 UTC (inferred) · Holding coins in an unspendable state for a rolling time window
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Wed, Apr 20, 2011 at 11:39 AM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Wed, Apr 20, 2011 at 11:39 AM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread5.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread5.html`
 
@@ -1475,11 +1475,11 @@ By mutual agreement, the parties can always write another version of Tx 2 that r
 
 ---
 <a id="c-hearn-5-3"></a>
-### Context: Mike Hearn · 2011-04-20 13:55 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
+### Context: Mike Hearn · ~2011-04-20 11:55 UTC (inferred) · Holding coins in an unspendable state for a rolling time window
 
 - **From:** mike@plan99.net
 - **To:** Satoshi Nakamoto \<satoshin@gmx.com>
-- **Date as recorded:** `Wed, Apr 20, 2011 at 1:55 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Wed, Apr 20, 2011 at 1:55 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread5.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread5.html`
 
@@ -1511,11 +1511,11 @@ As always thanks for your insights.
 
 ---
 <a id="m0800"></a>
-### #0800 · 2011-04-23 15:40 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
+### #0800 · ~2011-04-23 13:40 UTC (inferred) · Holding coins in an unspendable state for a rolling time window
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
-- **Date as recorded:** `Sat, Apr 23, 2011 at 3:40 PM (Gmail print view, timezone of the person who exported it)`
+- **Date as recorded:** `Sat, Apr 23, 2011 at 3:40 PM (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)`
 - **Published at:** <https://plan99.net/~mike/satoshi-emails/thread5.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/thread5.html`
 

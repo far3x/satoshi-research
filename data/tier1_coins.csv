@@ -1,0 +1,72 @@
+kind,id,owner,basis,time_utc,on_miner_list,nonce_low_byte,nonce_byte_in_set,extranonce
+block_reward,9,satoshi,"First transaction: 10 BTC to Hal Finney, 12 January 2009",2009-01-09 03:54:39,True,40,True,52
+block_reward,320,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-13 11:30:18,False,212,False,87
+block_reward,329,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-13 13:11:46,False,12,False,96
+block_reward,357,Dustin Trammell,"Trammell moving his own coins from work to home, January 2009 (""I sent myself 100.00"")",2009-01-13 18:20:08,False,54,True,124
+block_reward,407,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-14 04:33:00,False,172,False,22
+block_reward,461,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-14 14:37:56,False,207,False,76
+block_reward,509,Dustin Trammell,"Trammell moving his own coins from work to home, January 2009 (""I sent myself 100.00"")",2009-01-14 23:18:32,False,181,False,125
+block_reward,541,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-15 05:02:27,False,204,False,158
+block_reward,607,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-15 17:59:53,False,131,False,15
+block_reward,666,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-16 04:10:36,False,173,False,43
+block_reward,688,satoshi,"19.01 BTC back to Nicholas Bohm, 3 February 2009 (""I'll send back +0.01"")",2009-01-16 09:40:02,True,53,True,152
+block_reward,730,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-16 19:34:09,False,22,True,16
+block_reward,767,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-17 03:51:19,False,16,False,53
+block_reward,809,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-17 13:46:32,False,146,False,95
+block_reward,814,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-17 14:33:19,False,247,False,100
+block_reward,940,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-18 19:27:33,False,221,False,226
+block_reward,945,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-18 20:13:57,False,47,True,232
+block_reward,999,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-19 06:27:23,False,242,False,286
+block_reward,1096,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-20 02:48:44,False,56,True,385
+block_reward,1119,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-20 07:04:35,False,161,False,408
+block_reward,1125,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-20 08:10:45,False,218,False,414
+block_reward,1139,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-20 11:37:45,False,113,False,428
+block_reward,1144,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-20 12:38:14,False,117,False,433
+block_reward,1192,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-20 23:45:25,False,56,True,13
+block_reward,1240,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-21 09:44:52,False,179,False,62
+block_reward,1285,Nicholas Bohm,"19 BTC from Bohm to Satoshi, 3 February 2009",2009-01-21 18:51:00,False,116,False,20
+block_reward,1296,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-22 00:05:34,False,7,True,119
+block_reward,1299,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-22 02:43:52,False,177,False,122
+block_reward,1333,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-22 12:07:03,False,244,False,156
+block_reward,1342,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-22 14:18:18,False,32,True,165
+block_reward,1383,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-22 23:36:39,False,153,False,206
+block_reward,1390,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-23 07:33:55,False,44,True,214
+block_reward,1396,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-23 11:05:27,False,236,False,220
+block_reward,1397,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-23 11:10:19,False,249,False,221
+block_reward,1398,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-23 14:41:28,False,244,False,222
+block_reward,1399,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-23 15:13:44,False,80,False,223
+block_reward,1513,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-24 05:02:22,False,18,False,338
+block_reward,1520,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-24 05:46:40,False,103,False,345
+block_reward,1576,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-24 12:34:03,False,69,False,401
+block_reward,1579,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-24 12:56:21,False,227,False,404
+block_reward,1591,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-24 14:30:58,False,140,False,417
+block_reward,1598,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-24 15:27:26,False,157,False,424
+block_reward,1621,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-24 18:07:24,False,169,False,447
+block_reward,1713,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-25 04:39:56,False,145,False,539
+block_reward,1720,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-25 05:11:58,False,85,False,546
+block_reward,1735,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-25 07:04:21,False,143,False,561
+block_reward,1743,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-25 08:12:35,False,7,True,569
+block_reward,1826,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-25 19:19:15,False,168,False,653
+block_reward,1836,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-25 20:44:42,False,248,False,663
+block_reward,1900,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-26 04:42:17,False,3,True,727
+block_reward,1904,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-26 05:02:23,False,147,False,731
+block_reward,1938,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-26 19:17:48,False,50,True,764
+block_reward,1996,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-27 08:09:05,False,70,False,824
+block_reward,2038,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-27 18:48:10,False,249,False,866
+block_reward,2078,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-28 05:58:13,False,179,False,906
+block_reward,2108,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-28 11:42:35,False,2,True,936
+block_reward,2116,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-28 13:29:30,False,92,False,944
+block_reward,2127,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-28 15:20:53,False,153,False,955
+block_reward,2154,Dustin Trammell,"Trammell moving his own coins to the same address, January 2009",2009-01-28 21:25:35,False,206,False,982
+block_reward,2459,satoshi,"100 BTC to Nicholas Bohm, 1 February 2009 (""I sent a transfer to your Bitcoin address"")",2009-01-31 10:43:56,True,27,True,160
+block_reward,2485,satoshi,"100 BTC to Nicholas Bohm, 1 February 2009 (""I sent a transfer to your Bitcoin address"")",2009-01-31 14:51:41,True,56,True,238
+block_reward,5326,satoshi,"50 BTC to Mike Hearn, 18 April 2009 (""I sent back 32.51 and 50.00"")",2009-02-23 10:05:15,True,23,True,618
+block_reward,11157,Mike Hearn,"32.51 BTC from Hearn to Satoshi, 18 April 2009 (""I sent you 32.51 coins"")",2009-04-16 13:04:58,False,73,False,12
+block_reward,11173,Mike Hearn,"50 BTC from Hearn to Satoshi, 18 April 2009 (""I sent you back 50"")",2009-04-16 16:33:26,False,165,False,28
+address,1NSwywA5Dvuyw89sfs3oLPvLiDNGf48cPD,satoshi,"He gave it to Hal Finney on 12 January 2009: ""You can send to my Bitcoin address if you want to""",,,,,
+address,12higDjoCCNXSA95xZMWUdPvXNmkAduhWv,Dustin Trammell,"Trammell reports a transfer received from Satoshi on this address, 18 January 2009",,,,,
+address,1CHE5JRfc5mr8ZtVUP7nnsS5HC4bWcXoc6,Nicholas Bohm,"Bohm quotes his screen showing a +100.00 transfer from Satoshi on this address, 1 February 2009",,,,,
+address,1GtkM4wviwohP192tec9g83hd9X5qtbk9j,satoshi,"He gave it to Nicholas Bohm on 3 February 2009: ""Sure, it's 1GtkM4w...""",,,,,
+address,1PhUXucRd8FzQved2KGK3g1eKfTHPGjgFu,satoshi,"He gave it to Mike Hearn on 14 April 2009: ""If you send to 1PhUXuc...""",,,,,
+address,1JuEjh9znXwqsy5RrnKqgzqY4Ldg7rnj5n,Mike Hearn,"Hearn, 18 April 2009: ""I sent you 32.51 coins, my bitcoin address is 1JuEjh9...""",,,,,
+address,1auaDZCFYqaGx4FKS5WenNfurk2SkoDu4h,unknown,"Used by Satoshi as an example address in a forum post, June 2010",,,,,

@@ -454,10 +454,21 @@ def load_hearn():
             except ValueError:
                 loc = None
             sat = 'satoshi' in name.lower()
+            # The export shows Central European clock time. Check: Hearn's "I sent you 32.51 coins" is stamped 15:08 and
+            # the payment is in a block timed 13:08 UTC on 18 April 2009, so the display cannot be more than two hours
+            # ahead of UTC, and Central European Summer Time (UTC+2) fits to the minute. Hearn was based in Zurich.
+            utc = None
+            if loc is not None:
+                cest = any(a <= loc < b for a, b in ((dt.datetime(2009, 3, 29, 3), dt.datetime(2009, 10, 25, 3)),
+                                                     (dt.datetime(2010, 3, 28, 3), dt.datetime(2010, 10, 31, 3)),
+                                                     (dt.datetime(2011, 3, 27, 3), dt.datetime(2011, 10, 30, 3))))
+                utc = (loc - dt.timedelta(hours=2 if cest else 1)).replace(tzinfo=UTC)
             add(key='hearn:%d.%d' % (k, j + 1), is_satoshi=sat, author='Satoshi Nakamoto' if sat else name,
                 channel='Private email', group='mike-hearn', to=to.replace('To: ', ''), subject=title, thread=title,
-                dt_local=loc, date_raw=stamp + ' (Gmail print view, timezone of the person who exported it)',
-                precision='approx', from_addr=addr, url='https://plan99.net/~mike/satoshi-emails/thread%d.html' % k,
+                dt_utc=utc, dt_local=None if utc else loc,
+                date_raw=stamp + ' (Gmail print view; converted from Central European time, see 07-wallets/tier-1-certain.md)',
+                precision='inferred' if utc else 'approx', from_addr=addr,
+                url='https://plan99.net/~mike/satoshi-emails/thread%d.html' % k,
                 source='raw/lugaxker-nakamoto-archive/src/thread%d.html' % k, text=body, order=k * 1000 + j)
             n += 1
     if VERBOSE:
@@ -865,6 +876,30 @@ for m in msgs:
 sat = sorted([m for m in msgs if m['is_satoshi']], key=lambda m: (m['sort'], m['order']))
 for i, m in enumerate(sat, 1):
     m['n'] = i
+
+# Numbers move when a message is added or re-dated. Hand-written notes cite messages as "#0123", so carry those
+# citations over to the new numbers (old numbers are read from the data file about to be replaced).
+HAND_WRITTEN = ['06-leads/README.md', '05-candidates/README.md', '00-sources/README.md']
+prev = ROOT + '/data/messages.jsonl'
+if os.path.exists(prev):
+    old_key = {}
+    for line in open(prev, encoding='utf-8'):
+        r = json.loads(line)
+        if r.get('n'):
+            old_key[r['n']] = r['key']
+    new_n = {m['key']: m['n'] for m in sat}
+    moved = {o: new_n[k] for o, k in old_key.items() if k in new_n and new_n[k] != o}
+    if moved:
+        for rel in HAND_WRITTEN:
+            p = ROOT + '/' + rel
+            if not os.path.exists(p):
+                continue
+            s = read(p)
+            s2 = re.sub(r'#(\d{4})\b', lambda mm: '#%04d' % moved.get(int(mm.group(1)), int(mm.group(1))), s)
+            if s2 != s:
+                with open(p, 'w', encoding='utf-8', newline='\n') as fh:
+                    fh.write(s2)
+        print('renumbered citations in hand-written notes: %d message numbers moved' % len(moved))
 
 # duplicates (same text posted to two places)
 seen = {}

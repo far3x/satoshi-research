@@ -27,7 +27,7 @@ He never states his age, country, job, employer, education or real name anywhere
 |---|---|---|---|
 | [#0015](../01-messages/public-lists/cryptography-list.md#m0015) | 2008-11-14 | "I'm better with code than with words though." | November 2008, on the public list. |
 | [#0096](../01-messages/private-emails/martti-malmi-2009.md#m0096) | 2009-05-02 | "My writing is not that great, I'm a much better coder." | May 2009, to Martti Malmi. |
-| [#0095](../01-messages/private-emails/mike-hearn.md#m0095) | 2009-04-27 | "I am not a lawyer and I can't possibly answer that." | April 2009, to Mike Hearn. |
+| [#0095](../01-messages/private-emails/mike-hearn.md#m0095) | 2009-04-26 | "I am not a lawyer and I can't possibly answer that." | April 2009, to Mike Hearn. |
 | [#0761](../01-messages/private-emails/martti-malmi-2010.md#m0761) | 2010-12-03 | "I trust him, he's responsible, professional, and technically much more linux capable than me." | December 2010, about Gavin Andresen. |
 | [#0279](../01-messages/forums/bitcointalk/2010-02.md#m0279) | 2010-02-27 | "I don't know how to do SVG, but I did the original very large, over 500 pixels across, so it can be scaled down." | He drew the logo himself, as a bitmap. |
 | [#0688](../01-messages/forums/bitcointalk/2010-09.md#m0688) | 2010-09-19 | "I don't know anything about any of the bug trackers." | September 2010. |

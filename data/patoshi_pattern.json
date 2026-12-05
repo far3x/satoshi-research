@@ -1,0 +1,3304 @@
+{
+ "blocks_loaded": 63562,
+ "first_height": 0,
+ "last_height": 63561,
+ "missing_heights": 0,
+ "first_time": "2009-01-03 18:15:05",
+ "last_time": "2010-06-30 23:43:19",
+ "listed_total": 21953,
+ "listed_in_data": 21953,
+ "listed_last_height": 49973,
+ "listed_last_time": "2010-04-10 12:47:06",
+ "nonce_listed": {
+  "blocks": 21953,
+  "in_range": 21953,
+  "share_in_range": 100.0,
+  "distinct_byte_values": 50
+ },
+ "nonce_other": {
+  "blocks": 28021,
+  "in_range": 5647,
+  "share_in_range": 20.15,
+  "distinct_byte_values": 256
+ },
+ "nonce_expected_if_random": 19.53,
+ "nonce_hist_listed": [
+  554,
+  519,
+  536,
+  501,
+  522,
+  533,
+  576,
+  513,
+  537,
+  425,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  280,
+  667,
+  609,
+  609,
+  656,
+  627,
+  650,
+  645,
+  662,
+  649,
+  471,
+  452,
+  402,
+  460,
+  430,
+  460,
+  460,
+  501,
+  458,
+  438,
+  352,
+  316,
+  344,
+  310,
+  296,
+  350,
+  353,
+  338,
+  333,
+  323,
+  273,
+  290,
+  306,
+  276,
+  276,
+  313,
+  292,
+  328,
+  278,
+  204,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "nonce_hist_other": [
+  113,
+  110,
+  131,
+  112,
+  108,
+  116,
+  129,
+  133,
+  121,
+  119,
+  105,
+  99,
+  116,
+  108,
+  104,
+  102,
+  105,
+  108,
+  120,
+  128,
+  141,
+  121,
+  104,
+  115,
+  121,
+  107,
+  111,
+  120,
+  134,
+  94,
+  99,
+  124,
+  120,
+  118,
+  100,
+  105,
+  106,
+  109,
+  115,
+  101,
+  108,
+  106,
+  119,
+  110,
+  120,
+  102,
+  126,
+  104,
+  102,
+  119,
+  121,
+  119,
+  109,
+  103,
+  99,
+  103,
+  105,
+  98,
+  89,
+  125,
+  91,
+  100,
+  105,
+  131,
+  110,
+  110,
+  112,
+  134,
+  100,
+  107,
+  130,
+  127,
+  109,
+  127,
+  109,
+  108,
+  105,
+  104,
+  115,
+  114,
+  115,
+  100,
+  118,
+  108,
+  86,
+  104,
+  109,
+  96,
+  102,
+  126,
+  113,
+  95,
+  114,
+  104,
+  119,
+  131,
+  111,
+  110,
+  117,
+  108,
+  112,
+  117,
+  134,
+  96,
+  101,
+  115,
+  87,
+  110,
+  100,
+  106,
+  124,
+  127,
+  98,
+  112,
+  118,
+  101,
+  99,
+  124,
+  115,
+  102,
+  105,
+  99,
+  87,
+  107,
+  118,
+  113,
+  98,
+  104,
+  101,
+  87,
+  94,
+  104,
+  117,
+  94,
+  117,
+  100,
+  113,
+  132,
+  86,
+  105,
+  110,
+  103,
+  108,
+  100,
+  124,
+  116,
+  125,
+  103,
+  112,
+  96,
+  120,
+  99,
+  101,
+  106,
+  115,
+  106,
+  109,
+  103,
+  97,
+  115,
+  129,
+  115,
+  121,
+  127,
+  115,
+  107,
+  100,
+  97,
+  103,
+  105,
+  117,
+  101,
+  110,
+  108,
+  118,
+  104,
+  111,
+  120,
+  115,
+  85,
+  94,
+  108,
+  110,
+  100,
+  104,
+  117,
+  106,
+  124,
+  115,
+  100,
+  120,
+  118,
+  100,
+  95,
+  110,
+  109,
+  110,
+  100,
+  94,
+  115,
+  111,
+  116,
+  104,
+  97,
+  109,
+  95,
+  87,
+  111,
+  107,
+  117,
+  115,
+  122,
+  114,
+  110,
+  112,
+  98,
+  118,
+  103,
+  107,
+  103,
+  100,
+  89,
+  104,
+  103,
+  115,
+  109,
+  101,
+  113,
+  91,
+  110,
+  107,
+  123,
+  119,
+  105,
+  117,
+  115,
+  106,
+  100,
+  95,
+  112,
+  103,
+  93,
+  106,
+  106,
+  106,
+  111,
+  141,
+  113,
+  105,
+  113,
+  120,
+  103,
+  111,
+  113,
+  109,
+  101
+ ],
+ "extranonce_listed": {
+  "blocks": 21953,
+  "next_higher": 21660,
+  "next_lower_restart": 286,
+  "next_equal": 6,
+  "runs": 287,
+  "median_increase_per_block_of_height": 4.0
+ },
+ "extranonce_other": {
+  "blocks": 28021,
+  "next_higher": 15327,
+  "next_lower": 12589
+ },
+ "confusion": {
+  "other_in": 5647,
+  "listed_in": 21953,
+  "other_out": 22374
+ },
+ "by_month": [
+  {
+   "month": "2009-01",
+   "blocks": 2544,
+   "listed": 2061,
+   "share": 81.0
+  },
+  {
+   "month": "2009-02",
+   "blocks": 3380,
+   "listed": 2447,
+   "share": 72.4
+  },
+  {
+   "month": "2009-03",
+   "blocks": 3466,
+   "listed": 2658,
+   "share": 76.7
+  },
+  {
+   "month": "2009-04",
+   "blocks": 3442,
+   "listed": 2613,
+   "share": 75.9
+  },
+  {
+   "month": "2009-05",
+   "blocks": 3383,
+   "listed": 2450,
+   "share": 72.4
+  },
+  {
+   "month": "2009-06",
+   "blocks": 2236,
+   "listed": 1506,
+   "share": 67.4
+  },
+  {
+   "month": "2009-07",
+   "blocks": 1925,
+   "listed": 1272,
+   "share": 66.1
+  },
+  {
+   "month": "2009-08",
+   "blocks": 1564,
+   "listed": 893,
+   "share": 57.1
+  },
+  {
+   "month": "2009-09",
+   "blocks": 2159,
+   "listed": 1442,
+   "share": 66.8
+  },
+  {
+   "month": "2009-10",
+   "blocks": 2126,
+   "listed": 644,
+   "share": 30.3
+  },
+  {
+   "month": "2009-11",
+   "blocks": 2217,
+   "listed": 729,
+   "share": 32.9
+  },
+  {
+   "month": "2009-12",
+   "blocks": 4048,
+   "listed": 866,
+   "share": 21.4
+  },
+  {
+   "month": "2010-01",
+   "blocks": 5004,
+   "listed": 782,
+   "share": 15.6
+  },
+  {
+   "month": "2010-02",
+   "blocks": 5603,
+   "listed": 701,
+   "share": 12.5
+  },
+  {
+   "month": "2010-03",
+   "blocks": 5201,
+   "listed": 730,
+   "share": 14.0
+  },
+  {
+   "month": "2010-04",
+   "blocks": 5578,
+   "listed": 159,
+   "share": 2.9
+  },
+  {
+   "month": "2010-05",
+   "blocks": 4940,
+   "listed": 0,
+   "share": 0.0
+  },
+  {
+   "month": "2010-06",
+   "blocks": 4746,
+   "listed": 0,
+   "share": 0.0
+  }
+ ],
+ "restarts": {
+  "count": 286,
+  "by_hour_utc": [
+   14,
+   9,
+   18,
+   17,
+   12,
+   9,
+   9,
+   11,
+   9,
+   8,
+   6,
+   12,
+   12,
+   14,
+   11,
+   14,
+   12,
+   7,
+   14,
+   17,
+   12,
+   11,
+   14,
+   14
+  ],
+  "first": [
+   {
+    "height": 15,
+    "time": "2009-01-10 04:45:46",
+    "extranonce_before": 62,
+    "extranonce_after": 10
+   },
+   {
+    "height": 26,
+    "time": "2009-01-10 06:54:10",
+    "extranonce_before": 65,
+    "extranonce_after": 5
+   },
+   {
+    "height": 38,
+    "time": "2009-01-10 17:11:28",
+    "extranonce_before": 87,
+    "extranonce_after": 7
+   }
+  ],
+  "last": [
+   {
+    "height": 49443,
+    "time": "2010-04-07 22:53:18",
+    "extranonce_before": 145,
+    "extranonce_after": 8
+   },
+   {
+    "height": 49797,
+    "time": "2010-04-09 19:49:41",
+    "extranonce_before": 610,
+    "extranonce_after": 14
+   },
+   {
+    "height": 49973,
+    "time": "2010-04-10 12:47:06",
+    "extranonce_before": 369,
+    "extranonce_after": 177
+   }
+  ]
+ },
+ "restart_list": [
+  {
+   "height": 15,
+   "time": "2009-01-10 04:45:46",
+   "extranonce_before": 62,
+   "extranonce_after": 10
+  },
+  {
+   "height": 26,
+   "time": "2009-01-10 06:54:10",
+   "extranonce_before": 65,
+   "extranonce_after": 5
+  },
+  {
+   "height": 38,
+   "time": "2009-01-10 17:11:28",
+   "extranonce_before": 87,
+   "extranonce_after": 7
+  },
+  {
+   "height": 73,
+   "time": "2009-01-10 23:31:28",
+   "extranonce_before": 199,
+   "extranonce_after": 1
+  },
+  {
+   "height": 79,
+   "time": "2009-01-11 03:46:47",
+   "extranonce_before": 14,
+   "extranonce_after": 3
+  },
+  {
+   "height": 128,
+   "time": "2009-01-11 13:54:51",
+   "extranonce_before": 244,
+   "extranonce_after": 9
+  },
+  {
+   "height": 166,
+   "time": "2009-01-11 23:25:29",
+   "extranonce_before": 219,
+   "extranonce_after": 1
+  },
+  {
+   "height": 184,
+   "time": "2009-01-12 06:49:09",
+   "extranonce_before": 42,
+   "extranonce_after": 2
+  },
+  {
+   "height": 276,
+   "time": "2009-01-13 02:19:56",
+   "extranonce_before": 397,
+   "extranonce_after": 2
+  },
+  {
+   "height": 660,
+   "time": "2009-01-16 02:57:53",
+   "extranonce_before": 1977,
+   "extranonce_after": 7
+  },
+  {
+   "height": 712,
+   "time": "2009-01-16 15:21:26",
+   "extranonce_before": 317,
+   "extranonce_after": 5
+  },
+  {
+   "height": 1300,
+   "time": "2009-01-22 03:15:23",
+   "extranonce_before": 2614,
+   "extranonce_after": 16
+  },
+  {
+   "height": 1400,
+   "time": "2009-01-23 15:59:13",
+   "extranonce_before": 478,
+   "extranonce_after": 7
+  },
+  {
+   "height": 1403,
+   "time": "2009-01-23 16:13:01",
+   "extranonce_before": 21,
+   "extranonce_after": 15
+  },
+  {
+   "height": 1411,
+   "time": "2009-01-23 16:53:56",
+   "extranonce_before": 63,
+   "extranonce_after": 47
+  },
+  {
+   "height": 1422,
+   "time": "2009-01-23 18:06:48",
+   "extranonce_before": 90,
+   "extranonce_after": 87
+  },
+  {
+   "height": 1429,
+   "time": "2009-01-23 18:51:31",
+   "extranonce_before": 105,
+   "extranonce_after": 93
+  },
+  {
+   "height": 1431,
+   "time": "2009-01-23 19:13:55",
+   "extranonce_before": 112,
+   "extranonce_after": 98
+  },
+  {
+   "height": 1433,
+   "time": "2009-01-23 19:32:50",
+   "extranonce_before": 113,
+   "extranonce_after": 105
+  },
+  {
+   "height": 1435,
+   "time": "2009-01-23 19:51:28",
+   "extranonce_before": 114,
+   "extranonce_after": 106
+  },
+  {
+   "height": 1437,
+   "time": "2009-01-23 20:06:20",
+   "extranonce_before": 119,
+   "extranonce_after": 118
+  },
+  {
+   "height": 1439,
+   "time": "2009-01-23 20:15:10",
+   "extranonce_before": 124,
+   "extranonce_after": 120
+  },
+  {
+   "height": 1449,
+   "time": "2009-01-23 21:30:52",
+   "extranonce_before": 156,
+   "extranonce_after": 149
+  },
+  {
+   "height": 1451,
+   "time": "2009-01-23 21:50:39",
+   "extranonce_before": 160,
+   "extranonce_after": 156
+  },
+  {
+   "height": 1453,
+   "time": "2009-01-23 22:01:28",
+   "extranonce_before": 176,
+   "extranonce_after": 158
+  },
+  {
+   "height": 1458,
+   "time": "2009-01-23 22:36:04",
+   "extranonce_before": 182,
+   "extranonce_after": 169
+  },
+  {
+   "height": 1461,
+   "time": "2009-01-23 23:04:28",
+   "extranonce_before": 222,
+   "extranonce_after": 184
+  },
+  {
+   "height": 1464,
+   "time": "2009-01-23 23:22:13",
+   "extranonce_before": 229,
+   "extranonce_after": 188
+  },
+  {
+   "height": 1466,
+   "time": "2009-01-23 23:33:14",
+   "extranonce_before": 230,
+   "extranonce_after": 196
+  },
+  {
+   "height": 1468,
+   "time": "2009-01-23 23:51:21",
+   "extranonce_before": 235,
+   "extranonce_after": 208
+  },
+  {
+   "height": 1470,
+   "time": "2009-01-23 23:59:22",
+   "extranonce_before": 238,
+   "extranonce_after": 216
+  },
+  {
+   "height": 1473,
+   "time": "2009-01-24 00:17:08",
+   "extranonce_before": 239,
+   "extranonce_after": 227
+  },
+  {
+   "height": 1475,
+   "time": "2009-01-24 00:36:21",
+   "extranonce_before": 240,
+   "extranonce_after": 229
+  },
+  {
+   "height": 1478,
+   "time": "2009-01-24 00:56:26",
+   "extranonce_before": 241,
+   "extranonce_after": 236
+  },
+  {
+   "height": 1481,
+   "time": "2009-01-24 01:08:14",
+   "extranonce_before": 246,
+   "extranonce_after": 237
+  },
+  {
+   "height": 1484,
+   "time": "2009-01-24 01:44:39",
+   "extranonce_before": 259,
+   "extranonce_after": 257
+  },
+  {
+   "height": 1489,
+   "time": "2009-01-24 02:00:04",
+   "extranonce_before": 270,
+   "extranonce_after": 268
+  },
+  {
+   "height": 1493,
+   "time": "2009-01-24 02:38:07",
+   "extranonce_before": 284,
+   "extranonce_after": 276
+  },
+  {
+   "height": 1495,
+   "time": "2009-01-24 02:50:01",
+   "extranonce_before": 295,
+   "extranonce_after": 287
+  },
+  {
+   "height": 1497,
+   "time": "2009-01-24 03:13:38",
+   "extranonce_before": 300,
+   "extranonce_after": 290
+  },
+  {
+   "height": 1499,
+   "time": "2009-01-24 03:30:09",
+   "extranonce_before": 302,
+   "extranonce_after": 293
+  },
+  {
+   "height": 1503,
+   "time": "2009-01-24 03:57:47",
+   "extranonce_before": 308,
+   "extranonce_after": 304
+  },
+  {
+   "height": 1506,
+   "time": "2009-01-24 04:25:10",
+   "extranonce_before": 312,
+   "extranonce_after": 311
+  },
+  {
+   "height": 1510,
+   "time": "2009-01-24 04:52:35",
+   "extranonce_before": 315,
+   "extranonce_after": 314
+  },
+  {
+   "height": 1517,
+   "time": "2009-01-24 05:23:54",
+   "extranonce_before": 335,
+   "extranonce_after": 318
+  },
+  {
+   "height": 1519,
+   "time": "2009-01-24 05:45:05",
+   "extranonce_before": 337,
+   "extranonce_after": 320
+  },
+  {
+   "height": 1527,
+   "time": "2009-01-24 06:26:55",
+   "extranonce_before": 344,
+   "extranonce_after": 341
+  },
+  {
+   "height": 1531,
+   "time": "2009-01-24 07:00:48",
+   "extranonce_before": 369,
+   "extranonce_after": 362
+  },
+  {
+   "height": 1533,
+   "time": "2009-01-24 07:23:55",
+   "extranonce_before": 378,
+   "extranonce_after": 372
+  },
+  {
+   "height": 1536,
+   "time": "2009-01-24 07:38:08",
+   "extranonce_before": 400,
+   "extranonce_after": 374
+  },
+  {
+   "height": 1538,
+   "time": "2009-01-24 07:49:51",
+   "extranonce_before": 405,
+   "extranonce_after": 375
+  },
+  {
+   "height": 1542,
+   "time": "2009-01-24 08:19:40",
+   "extranonce_before": 408,
+   "extranonce_after": 386
+  },
+  {
+   "height": 1544,
+   "time": "2009-01-24 08:36:22",
+   "extranonce_before": 409,
+   "extranonce_after": 399
+  },
+  {
+   "height": 1546,
+   "time": "2009-01-24 08:53:11",
+   "extranonce_before": 417,
+   "extranonce_after": 412
+  },
+  {
+   "height": 1549,
+   "time": "2009-01-24 09:08:23",
+   "extranonce_before": 420,
+   "extranonce_after": 416
+  },
+  {
+   "height": 1551,
+   "time": "2009-01-24 09:29:26",
+   "extranonce_before": 423,
+   "extranonce_after": 419
+  },
+  {
+   "height": 1554,
+   "time": "2009-01-24 09:53:05",
+   "extranonce_before": 432,
+   "extranonce_after": 427
+  },
+  {
+   "height": 1558,
+   "time": "2009-01-24 10:35:06",
+   "extranonce_before": 447,
+   "extranonce_after": 436
+  },
+  {
+   "height": 1560,
+   "time": "2009-01-24 10:45:29",
+   "extranonce_before": 460,
+   "extranonce_after": 442
+  },
+  {
+   "height": 1562,
+   "time": "2009-01-24 11:10:37",
+   "extranonce_before": 471,
+   "extranonce_after": 444
+  },
+  {
+   "height": 1564,
+   "time": "2009-01-24 11:22:29",
+   "extranonce_before": 473,
+   "extranonce_after": 450
+  },
+  {
+   "height": 1570,
+   "time": "2009-01-24 11:52:01",
+   "extranonce_before": 486,
+   "extranonce_after": 466
+  },
+  {
+   "height": 1573,
+   "time": "2009-01-24 12:15:18",
+   "extranonce_before": 487,
+   "extranonce_after": 471
+  },
+  {
+   "height": 1575,
+   "time": "2009-01-24 12:27:13",
+   "extranonce_before": 493,
+   "extranonce_after": 478
+  },
+  {
+   "height": 1578,
+   "time": "2009-01-24 12:50:42",
+   "extranonce_before": 506,
+   "extranonce_after": 482
+  },
+  {
+   "height": 1581,
+   "time": "2009-01-24 13:15:07",
+   "extranonce_before": 507,
+   "extranonce_after": 488
+  },
+  {
+   "height": 1584,
+   "time": "2009-01-24 13:33:46",
+   "extranonce_before": 511,
+   "extranonce_after": 489
+  },
+  {
+   "height": 1586,
+   "time": "2009-01-24 13:56:43",
+   "extranonce_before": 512,
+   "extranonce_after": 490
+  },
+  {
+   "height": 1588,
+   "time": "2009-01-24 14:19:13",
+   "extranonce_before": 514,
+   "extranonce_after": 493
+  },
+  {
+   "height": 1590,
+   "time": "2009-01-24 14:28:00",
+   "extranonce_before": 520,
+   "extranonce_after": 500
+  },
+  {
+   "height": 1594,
+   "time": "2009-01-24 14:56:40",
+   "extranonce_before": 523,
+   "extranonce_after": 516
+  },
+  {
+   "height": 1596,
+   "time": "2009-01-24 15:19:03",
+   "extranonce_before": 524,
+   "extranonce_after": 519
+  },
+  {
+   "height": 1602,
+   "time": "2009-01-24 15:45:11",
+   "extranonce_before": 542,
+   "extranonce_after": 529
+  },
+  {
+   "height": 1605,
+   "time": "2009-01-24 16:11:43",
+   "extranonce_before": 544,
+   "extranonce_after": 539
+  },
+  {
+   "height": 1608,
+   "time": "2009-01-24 16:31:39",
+   "extranonce_before": 547,
+   "extranonce_after": 541
+  },
+  {
+   "height": 1611,
+   "time": "2009-01-24 16:56:42",
+   "extranonce_before": 576,
+   "extranonce_after": 547
+  },
+  {
+   "height": 1613,
+   "time": "2009-01-24 17:07:20",
+   "extranonce_before": 578,
+   "extranonce_after": 549
+  },
+  {
+   "height": 1616,
+   "time": "2009-01-24 17:28:24",
+   "extranonce_before": 583,
+   "extranonce_after": 553
+  },
+  {
+   "height": 1618,
+   "time": "2009-01-24 17:46:49",
+   "extranonce_before": 587,
+   "extranonce_after": 554
+  },
+  {
+   "height": 1620,
+   "time": "2009-01-24 18:00:29",
+   "extranonce_before": 596,
+   "extranonce_after": 555
+  },
+  {
+   "height": 1623,
+   "time": "2009-01-24 18:15:53",
+   "extranonce_before": 610,
+   "extranonce_after": 569
+  },
+  {
+   "height": 1626,
+   "time": "2009-01-24 18:32:59",
+   "extranonce_before": 615,
+   "extranonce_after": 570
+  },
+  {
+   "height": 1632,
+   "time": "2009-01-24 19:18:25",
+   "extranonce_before": 634,
+   "extranonce_after": 591
+  },
+  {
+   "height": 1634,
+   "time": "2009-01-24 19:32:11",
+   "extranonce_before": 636,
+   "extranonce_after": 596
+  },
+  {
+   "height": 1636,
+   "time": "2009-01-24 19:56:27",
+   "extranonce_before": 638,
+   "extranonce_after": 603
+  },
+  {
+   "height": 1638,
+   "time": "2009-01-24 20:12:53",
+   "extranonce_before": 640,
+   "extranonce_after": 605
+  },
+  {
+   "height": 1640,
+   "time": "2009-01-24 20:31:37",
+   "extranonce_before": 644,
+   "extranonce_after": 606
+  },
+  {
+   "height": 1642,
+   "time": "2009-01-24 20:43:07",
+   "extranonce_before": 650,
+   "extranonce_after": 612
+  },
+  {
+   "height": 1645,
+   "time": "2009-01-24 21:08:47",
+   "extranonce_before": 655,
+   "extranonce_after": 642
+  },
+  {
+   "height": 1649,
+   "time": "2009-01-24 21:43:48",
+   "extranonce_before": 670,
+   "extranonce_after": 668
+  },
+  {
+   "height": 1655,
+   "time": "2009-01-24 22:16:21",
+   "extranonce_before": 687,
+   "extranonce_after": 678
+  },
+  {
+   "height": 1658,
+   "time": "2009-01-24 22:37:57",
+   "extranonce_before": 699,
+   "extranonce_after": 683
+  },
+  {
+   "height": 1662,
+   "time": "2009-01-24 22:51:24",
+   "extranonce_before": 707,
+   "extranonce_after": 687
+  },
+  {
+   "height": 1666,
+   "time": "2009-01-24 23:12:17",
+   "extranonce_before": 718,
+   "extranonce_after": 689
+  },
+  {
+   "height": 1669,
+   "time": "2009-01-24 23:29:22",
+   "extranonce_before": 725,
+   "extranonce_after": 690
+  },
+  {
+   "height": 1671,
+   "time": "2009-01-24 23:56:11",
+   "extranonce_before": 733,
+   "extranonce_after": 710
+  },
+  {
+   "height": 1676,
+   "time": "2009-01-25 00:18:54",
+   "extranonce_before": 739,
+   "extranonce_after": 712
+  },
+  {
+   "height": 1679,
+   "time": "2009-01-25 00:34:33",
+   "extranonce_before": 740,
+   "extranonce_after": 730
+  },
+  {
+   "height": 1681,
+   "time": "2009-01-25 00:44:13",
+   "extranonce_before": 757,
+   "extranonce_after": 733
+  },
+  {
+   "height": 1683,
+   "time": "2009-01-25 01:06:17",
+   "extranonce_before": 759,
+   "extranonce_after": 734
+  },
+  {
+   "height": 1688,
+   "time": "2009-01-25 01:38:59",
+   "extranonce_before": 774,
+   "extranonce_after": 765
+  },
+  {
+   "height": 1692,
+   "time": "2009-01-25 02:14:48",
+   "extranonce_before": 785,
+   "extranonce_after": 767
+  },
+  {
+   "height": 1695,
+   "time": "2009-01-25 02:34:56",
+   "extranonce_before": 792,
+   "extranonce_after": 775
+  },
+  {
+   "height": 1697,
+   "time": "2009-01-25 02:54:18",
+   "extranonce_before": 793,
+   "extranonce_after": 782
+  },
+  {
+   "height": 1700,
+   "time": "2009-01-25 03:11:06",
+   "extranonce_before": 799,
+   "extranonce_after": 785
+  },
+  {
+   "height": 1703,
+   "time": "2009-01-25 03:34:19",
+   "extranonce_before": 800,
+   "extranonce_after": 789
+  },
+  {
+   "height": 1706,
+   "time": "2009-01-25 03:53:20",
+   "extranonce_before": 816,
+   "extranonce_after": 799
+  },
+  {
+   "height": 1708,
+   "time": "2009-01-25 04:12:32",
+   "extranonce_before": 824,
+   "extranonce_after": 804
+  },
+  {
+   "height": 1710,
+   "time": "2009-01-25 04:21:43",
+   "extranonce_before": 830,
+   "extranonce_after": 805
+  },
+  {
+   "height": 1712,
+   "time": "2009-01-25 04:36:08",
+   "extranonce_before": 843,
+   "extranonce_after": 814
+  },
+  {
+   "height": 1715,
+   "time": "2009-01-25 04:42:23",
+   "extranonce_before": 847,
+   "extranonce_after": 816
+  },
+  {
+   "height": 1718,
+   "time": "2009-01-25 05:05:38",
+   "extranonce_before": 848,
+   "extranonce_after": 819
+  },
+  {
+   "height": 1721,
+   "time": "2009-01-25 05:14:45",
+   "extranonce_before": 849,
+   "extranonce_after": 820
+  },
+  {
+   "height": 1725,
+   "time": "2009-01-25 05:48:33",
+   "extranonce_before": 857,
+   "extranonce_after": 824
+  },
+  {
+   "height": 1727,
+   "time": "2009-01-25 06:03:06",
+   "extranonce_before": 858,
+   "extranonce_after": 827
+  },
+  {
+   "height": 1730,
+   "time": "2009-01-25 06:19:56",
+   "extranonce_before": 862,
+   "extranonce_after": 828
+  },
+  {
+   "height": 1732,
+   "time": "2009-01-25 06:35:28",
+   "extranonce_before": 868,
+   "extranonce_after": 839
+  },
+  {
+   "height": 1734,
+   "time": "2009-01-25 06:58:39",
+   "extranonce_before": 869,
+   "extranonce_after": 841
+  },
+  {
+   "height": 1738,
+   "time": "2009-01-25 07:21:16",
+   "extranonce_before": 875,
+   "extranonce_after": 846
+  },
+  {
+   "height": 1740,
+   "time": "2009-01-25 07:46:07",
+   "extranonce_before": 879,
+   "extranonce_after": 848
+  },
+  {
+   "height": 1742,
+   "time": "2009-01-25 08:11:31",
+   "extranonce_before": 882,
+   "extranonce_after": 854
+  },
+  {
+   "height": 1745,
+   "time": "2009-01-25 08:35:23",
+   "extranonce_before": 891,
+   "extranonce_after": 862
+  },
+  {
+   "height": 1747,
+   "time": "2009-01-25 08:51:50",
+   "extranonce_before": 904,
+   "extranonce_after": 878
+  },
+  {
+   "height": 1749,
+   "time": "2009-01-25 09:05:14",
+   "extranonce_before": 911,
+   "extranonce_after": 880
+  },
+  {
+   "height": 1753,
+   "time": "2009-01-25 09:27:18",
+   "extranonce_before": 930,
+   "extranonce_after": 885
+  },
+  {
+   "height": 1756,
+   "time": "2009-01-25 09:55:32",
+   "extranonce_before": 946,
+   "extranonce_after": 898
+  },
+  {
+   "height": 1759,
+   "time": "2009-01-25 10:18:32",
+   "extranonce_before": 948,
+   "extranonce_after": 904
+  },
+  {
+   "height": 1763,
+   "time": "2009-01-25 10:44:19",
+   "extranonce_before": 955,
+   "extranonce_after": 916
+  },
+  {
+   "height": 1766,
+   "time": "2009-01-25 11:09:29",
+   "extranonce_before": 966,
+   "extranonce_after": 917
+  },
+  {
+   "height": 1768,
+   "time": "2009-01-25 11:32:22",
+   "extranonce_before": 971,
+   "extranonce_after": 923
+  },
+  {
+   "height": 1772,
+   "time": "2009-01-25 11:53:41",
+   "extranonce_before": 980,
+   "extranonce_after": 927
+  },
+  {
+   "height": 1775,
+   "time": "2009-01-25 12:16:08",
+   "extranonce_before": 988,
+   "extranonce_after": 939
+  },
+  {
+   "height": 1778,
+   "time": "2009-01-25 12:40:13",
+   "extranonce_before": 989,
+   "extranonce_after": 957
+  },
+  {
+   "height": 1781,
+   "time": "2009-01-25 12:59:35",
+   "extranonce_before": 996,
+   "extranonce_after": 961
+  },
+  {
+   "height": 1783,
+   "time": "2009-01-25 13:16:57",
+   "extranonce_before": 997,
+   "extranonce_after": 970
+  },
+  {
+   "height": 1785,
+   "time": "2009-01-25 13:32:24",
+   "extranonce_before": 1003,
+   "extranonce_after": 973
+  },
+  {
+   "height": 1787,
+   "time": "2009-01-25 13:49:26",
+   "extranonce_before": 1009,
+   "extranonce_after": 981
+  },
+  {
+   "height": 1789,
+   "time": "2009-01-25 14:05:59",
+   "extranonce_before": 1011,
+   "extranonce_after": 983
+  },
+  {
+   "height": 1792,
+   "time": "2009-01-25 14:22:42",
+   "extranonce_before": 1013,
+   "extranonce_after": 991
+  },
+  {
+   "height": 1795,
+   "time": "2009-01-25 15:03:52",
+   "extranonce_before": 1039,
+   "extranonce_after": 1008
+  },
+  {
+   "height": 1797,
+   "time": "2009-01-25 15:18:15",
+   "extranonce_before": 1047,
+   "extranonce_after": 1017
+  },
+  {
+   "height": 1800,
+   "time": "2009-01-25 15:42:50",
+   "extranonce_before": 1054,
+   "extranonce_after": 1020
+  },
+  {
+   "height": 1804,
+   "time": "2009-01-25 16:25:00",
+   "extranonce_before": 1075,
+   "extranonce_after": 1044
+  },
+  {
+   "height": 1807,
+   "time": "2009-01-25 16:54:23",
+   "extranonce_before": 1078,
+   "extranonce_after": 1070
+  },
+  {
+   "height": 1810,
+   "time": "2009-01-25 17:19:33",
+   "extranonce_before": 1089,
+   "extranonce_after": 1080
+  },
+  {
+   "height": 1812,
+   "time": "2009-01-25 17:43:01",
+   "extranonce_before": 1093,
+   "extranonce_after": 1082
+  },
+  {
+   "height": 1814,
+   "time": "2009-01-25 18:05:42",
+   "extranonce_before": 1099,
+   "extranonce_after": 1083
+  },
+  {
+   "height": 1816,
+   "time": "2009-01-25 18:15:02",
+   "extranonce_before": 1106,
+   "extranonce_after": 1105
+  },
+  {
+   "height": 1818,
+   "time": "2009-01-25 18:40:21",
+   "extranonce_before": 1112,
+   "extranonce_after": 1108
+  },
+  {
+   "height": 1821,
+   "time": "2009-01-25 18:47:19",
+   "extranonce_before": 1119,
+   "extranonce_after": 1111
+  },
+  {
+   "height": 1825,
+   "time": "2009-01-25 19:09:51",
+   "extranonce_before": 1121,
+   "extranonce_after": 1115
+  },
+  {
+   "height": 1828,
+   "time": "2009-01-25 19:30:50",
+   "extranonce_before": 1125,
+   "extranonce_after": 1118
+  },
+  {
+   "height": 1830,
+   "time": "2009-01-25 19:50:22",
+   "extranonce_before": 1138,
+   "extranonce_after": 1119
+  },
+  {
+   "height": 1832,
+   "time": "2009-01-25 20:12:23",
+   "extranonce_before": 1139,
+   "extranonce_after": 1120
+  },
+  {
+   "height": 1834,
+   "time": "2009-01-25 20:31:40",
+   "extranonce_before": 1141,
+   "extranonce_after": 1123
+  },
+  {
+   "height": 1838,
+   "time": "2009-01-25 20:56:46",
+   "extranonce_before": 1145,
+   "extranonce_after": 1125
+  },
+  {
+   "height": 1842,
+   "time": "2009-01-25 21:10:12",
+   "extranonce_before": 1148,
+   "extranonce_after": 1134
+  },
+  {
+   "height": 1848,
+   "time": "2009-01-25 22:00:43",
+   "extranonce_before": 1181,
+   "extranonce_after": 1172
+  },
+  {
+   "height": 1850,
+   "time": "2009-01-25 22:21:21",
+   "extranonce_before": 1188,
+   "extranonce_after": 1173
+  },
+  {
+   "height": 1852,
+   "time": "2009-01-25 22:43:44",
+   "extranonce_before": 1195,
+   "extranonce_after": 1178
+  },
+  {
+   "height": 1854,
+   "time": "2009-01-25 22:49:58",
+   "extranonce_before": 1196,
+   "extranonce_after": 1179
+  },
+  {
+   "height": 1856,
+   "time": "2009-01-25 23:01:27",
+   "extranonce_before": 1200,
+   "extranonce_after": 1184
+  },
+  {
+   "height": 1859,
+   "time": "2009-01-25 23:23:44",
+   "extranonce_before": 1202,
+   "extranonce_after": 1195
+  },
+  {
+   "height": 1862,
+   "time": "2009-01-25 23:51:15",
+   "extranonce_before": 1215,
+   "extranonce_after": 1213
+  },
+  {
+   "height": 1866,
+   "time": "2009-01-26 00:17:43",
+   "extranonce_before": 1230,
+   "extranonce_after": 1224
+  },
+  {
+   "height": 1868,
+   "time": "2009-01-26 00:26:10",
+   "extranonce_before": 1238,
+   "extranonce_after": 1234
+  },
+  {
+   "height": 1870,
+   "time": "2009-01-26 00:49:17",
+   "extranonce_before": 1247,
+   "extranonce_after": 1238
+  },
+  {
+   "height": 1875,
+   "time": "2009-01-26 01:21:53",
+   "extranonce_before": 1276,
+   "extranonce_after": 1247
+  },
+  {
+   "height": 1878,
+   "time": "2009-01-26 01:46:25",
+   "extranonce_before": 1283,
+   "extranonce_after": 1255
+  },
+  {
+   "height": 1880,
+   "time": "2009-01-26 02:08:10",
+   "extranonce_before": 1285,
+   "extranonce_after": 1256
+  },
+  {
+   "height": 1883,
+   "time": "2009-01-26 02:33:52",
+   "extranonce_before": 1293,
+   "extranonce_after": 1266
+  },
+  {
+   "height": 1885,
+   "time": "2009-01-26 02:58:35",
+   "extranonce_before": 1305,
+   "extranonce_after": 1273
+  },
+  {
+   "height": 1888,
+   "time": "2009-01-26 03:21:12",
+   "extranonce_before": 1308,
+   "extranonce_after": 1278
+  },
+  {
+   "height": 1890,
+   "time": "2009-01-26 03:31:35",
+   "extranonce_before": 1312,
+   "extranonce_after": 1286
+  },
+  {
+   "height": 1892,
+   "time": "2009-01-26 03:43:50",
+   "extranonce_before": 1318,
+   "extranonce_after": 1292
+  },
+  {
+   "height": 1894,
+   "time": "2009-01-26 03:55:18",
+   "extranonce_before": 1321,
+   "extranonce_after": 1303
+  },
+  {
+   "height": 1899,
+   "time": "2009-01-26 04:37:59",
+   "extranonce_before": 1338,
+   "extranonce_after": 1318
+  },
+  {
+   "height": 1903,
+   "time": "2009-01-26 05:01:08",
+   "extranonce_before": 1361,
+   "extranonce_after": 1346
+  },
+  {
+   "height": 1907,
+   "time": "2009-01-26 05:42:45",
+   "extranonce_before": 1364,
+   "extranonce_after": 1359
+  },
+  {
+   "height": 1911,
+   "time": "2009-01-26 06:06:53",
+   "extranonce_before": 1403,
+   "extranonce_after": 1386
+  },
+  {
+   "height": 1921,
+   "time": "2009-01-26 15:11:39",
+   "extranonce_before": 1418,
+   "extranonce_after": 5
+  },
+  {
+   "height": 2128,
+   "time": "2009-01-28 15:51:25",
+   "extranonce_before": 1036,
+   "extranonce_after": 1
+  },
+  {
+   "height": 2173,
+   "time": "2009-01-29 01:48:44",
+   "extranonce_before": 228,
+   "extranonce_after": 4
+  },
+  {
+   "height": 2398,
+   "time": "2009-01-30 22:44:02",
+   "extranonce_before": 956,
+   "extranonce_after": 6
+  },
+  {
+   "height": 2416,
+   "time": "2009-01-31 02:13:15",
+   "extranonce_before": 61,
+   "extranonce_after": 6
+  },
+  {
+   "height": 2924,
+   "time": "2009-02-04 00:16:26",
+   "extranonce_before": 1956,
+   "extranonce_after": 8
+  },
+  {
+   "height": 3037,
+   "time": "2009-02-04 22:36:05",
+   "extranonce_before": 470,
+   "extranonce_after": 3
+  },
+  {
+   "height": 3713,
+   "time": "2009-02-10 04:57:14",
+   "extranonce_before": 2615,
+   "extranonce_after": 3
+  },
+  {
+   "height": 4307,
+   "time": "2009-02-14 21:26:05",
+   "extranonce_before": 2236,
+   "extranonce_after": 4
+  },
+  {
+   "height": 4548,
+   "time": "2009-02-16 20:41:47",
+   "extranonce_before": 923,
+   "extranonce_after": 26
+  },
+  {
+   "height": 5173,
+   "time": "2009-02-22 02:06:14",
+   "extranonce_before": 2614,
+   "extranonce_after": 9
+  },
+  {
+   "height": 5749,
+   "time": "2009-02-27 08:20:10",
+   "extranonce_before": 2613,
+   "extranonce_after": 9
+  },
+  {
+   "height": 6295,
+   "time": "2009-03-04 12:21:18",
+   "extranonce_before": 2614,
+   "extranonce_after": 10
+  },
+  {
+   "height": 6882,
+   "time": "2009-03-09 18:11:35",
+   "extranonce_before": 2615,
+   "extranonce_after": 2
+  },
+  {
+   "height": 7444,
+   "time": "2009-03-14 19:05:27",
+   "extranonce_before": 2607,
+   "extranonce_after": 8
+  },
+  {
+   "height": 8047,
+   "time": "2009-03-19 20:44:00",
+   "extranonce_before": 2614,
+   "extranonce_after": 6
+  },
+  {
+   "height": 8650,
+   "time": "2009-03-25 13:12:12",
+   "extranonce_before": 2616,
+   "extranonce_after": 13
+  },
+  {
+   "height": 9207,
+   "time": "2009-03-30 09:56:14",
+   "extranonce_before": 2612,
+   "extranonce_after": 7
+  },
+  {
+   "height": 9781,
+   "time": "2009-04-04 11:18:29",
+   "extranonce_before": 2608,
+   "extranonce_after": 4
+  },
+  {
+   "height": 10356,
+   "time": "2009-04-09 16:33:49",
+   "extranonce_before": 2615,
+   "extranonce_after": 4
+  },
+  {
+   "height": 11007,
+   "time": "2009-04-15 07:12:39",
+   "extranonce_before": 2613,
+   "extranonce_after": 8
+  },
+  {
+   "height": 11628,
+   "time": "2009-04-20 12:03:32",
+   "extranonce_before": 2614,
+   "extranonce_after": 3
+  },
+  {
+   "height": 11968,
+   "time": "2009-04-23 14:53:14",
+   "extranonce_before": 1495,
+   "extranonce_after": 1
+  },
+  {
+   "height": 12529,
+   "time": "2009-04-28 14:50:21",
+   "extranonce_before": 2581,
+   "extranonce_after": 2
+  },
+  {
+   "height": 13166,
+   "time": "2009-05-03 20:21:15",
+   "extranonce_before": 2609,
+   "extranonce_after": 18
+  },
+  {
+   "height": 13812,
+   "time": "2009-05-09 00:05:58",
+   "extranonce_before": 2615,
+   "extranonce_after": 2
+  },
+  {
+   "height": 14445,
+   "time": "2009-05-14 18:45:14",
+   "extranonce_before": 2616,
+   "extranonce_after": 3
+  },
+  {
+   "height": 15074,
+   "time": "2009-05-20 03:40:21",
+   "extranonce_before": 2596,
+   "extranonce_after": 2
+  },
+  {
+   "height": 15699,
+   "time": "2009-05-27 01:56:04",
+   "extranonce_before": 2610,
+   "extranonce_after": 1
+  },
+  {
+   "height": 16014,
+   "time": "2009-05-30 01:24:52",
+   "extranonce_before": 1329,
+   "extranonce_after": 13
+  },
+  {
+   "height": 16564,
+   "time": "2009-06-06 07:50:02",
+   "extranonce_before": 2552,
+   "extranonce_after": 2
+  },
+  {
+   "height": 17030,
+   "time": "2009-06-12 21:03:44",
+   "extranonce_before": 1652,
+   "extranonce_after": 2
+  },
+  {
+   "height": 17079,
+   "time": "2009-06-13 13:51:30",
+   "extranonce_before": 189,
+   "extranonce_after": 3
+  },
+  {
+   "height": 17158,
+   "time": "2009-06-14 15:14:50",
+   "extranonce_before": 266,
+   "extranonce_after": 2
+  },
+  {
+   "height": 17336,
+   "time": "2009-06-16 21:27:19",
+   "extranonce_before": 760,
+   "extranonce_after": 31
+  },
+  {
+   "height": 17553,
+   "time": "2009-06-19 13:02:03",
+   "extranonce_before": 773,
+   "extranonce_after": 3
+  },
+  {
+   "height": 17659,
+   "time": "2009-06-20 20:30:55",
+   "extranonce_before": 460,
+   "extranonce_after": 4
+  },
+  {
+   "height": 17876,
+   "time": "2009-06-23 14:19:01",
+   "extranonce_before": 875,
+   "extranonce_after": 6
+  },
+  {
+   "height": 18033,
+   "time": "2009-06-25 15:24:55",
+   "extranonce_before": 440,
+   "extranonce_after": 1
+  },
+  {
+   "height": 18124,
+   "time": "2009-06-26 15:46:03",
+   "extranonce_before": 414,
+   "extranonce_after": 7
+  },
+  {
+   "height": 18265,
+   "time": "2009-06-28 16:54:07",
+   "extranonce_before": 642,
+   "extranonce_after": 5
+  },
+  {
+   "height": 18510,
+   "time": "2009-07-01 16:49:10",
+   "extranonce_before": 1068,
+   "extranonce_after": 1
+  },
+  {
+   "height": 19113,
+   "time": "2009-07-09 08:08:59",
+   "extranonce_before": 2762,
+   "extranonce_after": 3
+  },
+  {
+   "height": 19371,
+   "time": "2009-07-12 12:42:06",
+   "extranonce_before": 1227,
+   "extranonce_after": 8
+  },
+  {
+   "height": 19978,
+   "time": "2009-07-22 13:24:55",
+   "extranonce_before": 3272,
+   "extranonce_after": 11
+  },
+  {
+   "height": 20008,
+   "time": "2009-07-23 00:09:29",
+   "extranonce_before": 108,
+   "extranonce_after": 1
+  },
+  {
+   "height": 20442,
+   "time": "2009-08-04 03:57:45",
+   "extranonce_before": 1548,
+   "extranonce_after": 1
+  },
+  {
+   "height": 21134,
+   "time": "2009-08-12 11:29:26",
+   "extranonce_before": 3270,
+   "extranonce_after": 2
+  },
+  {
+   "height": 21467,
+   "time": "2009-08-24 21:04:33",
+   "extranonce_before": 928,
+   "extranonce_after": 13
+  },
+  {
+   "height": 21728,
+   "time": "2009-08-29 13:33:31",
+   "extranonce_before": 2337,
+   "extranonce_after": 1
+  },
+  {
+   "height": 21812,
+   "time": "2009-08-30 14:30:23",
+   "extranonce_before": 593,
+   "extranonce_after": 18
+  },
+  {
+   "height": 22164,
+   "time": "2009-09-04 08:14:07",
+   "extranonce_before": 3022,
+   "extranonce_after": 8
+  },
+  {
+   "height": 22464,
+   "time": "2009-09-08 11:44:20",
+   "extranonce_before": 2745,
+   "extranonce_after": 11
+  },
+  {
+   "height": 22528,
+   "time": "2009-09-09 14:30:55",
+   "extranonce_before": 543,
+   "extranonce_after": 7
+  },
+  {
+   "height": 22794,
+   "time": "2009-09-13 13:15:52",
+   "extranonce_before": 2501,
+   "extranonce_after": 36
+  },
+  {
+   "height": 23138,
+   "time": "2009-09-18 09:39:54",
+   "extranonce_before": 3013,
+   "extranonce_after": 13
+  },
+  {
+   "height": 23510,
+   "time": "2009-09-24 11:07:40",
+   "extranonce_before": 3018,
+   "extranonce_after": 3
+  },
+  {
+   "height": 23677,
+   "time": "2009-09-26 07:17:02",
+   "extranonce_before": 1146,
+   "extranonce_after": 7
+  },
+  {
+   "height": 24014,
+   "time": "2009-09-30 00:30:52",
+   "extranonce_before": 2850,
+   "extranonce_after": 3
+  },
+  {
+   "height": 24231,
+   "time": "2009-10-02 15:14:33",
+   "extranonce_before": 1567,
+   "extranonce_after": 17
+  },
+  {
+   "height": 24262,
+   "time": "2009-10-03 04:25:45",
+   "extranonce_before": 126,
+   "extranonce_after": 5
+  },
+  {
+   "height": 25031,
+   "time": "2009-10-15 07:38:35",
+   "extranonce_before": 3036,
+   "extranonce_after": 1
+  },
+  {
+   "height": 25539,
+   "time": "2009-10-21 18:04:59",
+   "extranonce_before": 1772,
+   "extranonce_after": 5
+  },
+  {
+   "height": 25622,
+   "time": "2009-10-22 17:37:17",
+   "extranonce_before": 260,
+   "extranonce_after": 10
+  },
+  {
+   "height": 25811,
+   "time": "2009-10-25 03:49:24",
+   "extranonce_before": 319,
+   "extranonce_after": 3
+  },
+  {
+   "height": 25993,
+   "time": "2009-10-27 18:24:02",
+   "extranonce_before": 676,
+   "extranonce_after": 71
+  },
+  {
+   "height": 26251,
+   "time": "2009-11-02 02:07:49",
+   "extranonce_before": 1081,
+   "extranonce_after": 17
+  },
+  {
+   "height": 26342,
+   "time": "2009-11-03 22:24:36",
+   "extranonce_before": 422,
+   "extranonce_after": 10
+  },
+  {
+   "height": 26605,
+   "time": "2009-11-08 02:59:29",
+   "extranonce_before": 1390,
+   "extranonce_after": 20
+  },
+  {
+   "height": 26730,
+   "time": "2009-11-09 22:01:28",
+   "extranonce_before": 676,
+   "extranonce_after": 26
+  },
+  {
+   "height": 26798,
+   "time": "2009-11-10 21:30:04",
+   "extranonce_before": 243,
+   "extranonce_after": 12
+  },
+  {
+   "height": 27308,
+   "time": "2009-11-17 03:42:48",
+   "extranonce_before": 2359,
+   "extranonce_after": 107
+  },
+  {
+   "height": 27405,
+   "time": "2009-11-18 05:37:03",
+   "extranonce_before": 691,
+   "extranonce_after": 23
+  },
+  {
+   "height": 27449,
+   "time": "2009-11-18 19:08:17",
+   "extranonce_before": 219,
+   "extranonce_after": 4
+  },
+  {
+   "height": 28752,
+   "time": "2009-12-05 10:23:44",
+   "extranonce_before": 6539,
+   "extranonce_after": 7
+  },
+  {
+   "height": 29347,
+   "time": "2009-12-11 05:40:03",
+   "extranonce_before": 2305,
+   "extranonce_after": 8
+  },
+  {
+   "height": 29552,
+   "time": "2009-12-13 02:44:36",
+   "extranonce_before": 744,
+   "extranonce_after": 19
+  },
+  {
+   "height": 29666,
+   "time": "2009-12-14 03:33:24",
+   "extranonce_before": 521,
+   "extranonce_after": 14
+  },
+  {
+   "height": 30129,
+   "time": "2009-12-17 19:04:23",
+   "extranonce_before": 1665,
+   "extranonce_after": 5
+  },
+  {
+   "height": 32533,
+   "time": "2010-01-01 07:53:13",
+   "extranonce_before": 6522,
+   "extranonce_after": 11
+  },
+  {
+   "height": 34804,
+   "time": "2010-01-15 10:01:53",
+   "extranonce_before": 6547,
+   "extranonce_after": 22
+  },
+  {
+   "height": 35511,
+   "time": "2010-01-20 19:25:00",
+   "extranonce_before": 2102,
+   "extranonce_after": 13
+  },
+  {
+   "height": 36191,
+   "time": "2010-01-25 02:32:37",
+   "extranonce_before": 2399,
+   "extranonce_after": 7
+  },
+  {
+   "height": 37738,
+   "time": "2010-02-02 11:58:19",
+   "extranonce_before": 3209,
+   "extranonce_after": 55
+  },
+  {
+   "height": 39629,
+   "time": "2010-02-11 14:31:08",
+   "extranonce_before": 6517,
+   "extranonce_after": 45
+  },
+  {
+   "height": 41190,
+   "time": "2010-02-19 06:16:36",
+   "extranonce_before": 6532,
+   "extranonce_after": 148
+  },
+  {
+   "height": 42537,
+   "time": "2010-02-25 15:34:01",
+   "extranonce_before": 6529,
+   "extranonce_after": 8
+  },
+  {
+   "height": 43383,
+   "time": "2010-03-02 11:30:52",
+   "extranonce_before": 6441,
+   "extranonce_after": 87
+  },
+  {
+   "height": 43507,
+   "time": "2010-03-03 04:30:49",
+   "extranonce_before": 1004,
+   "extranonce_after": 876
+  },
+  {
+   "height": 44131,
+   "time": "2010-03-06 19:42:17",
+   "extranonce_before": 6526,
+   "extranonce_after": 133
+  },
+  {
+   "height": 44798,
+   "time": "2010-03-11 04:18:41",
+   "extranonce_before": 6543,
+   "extranonce_after": 9
+  },
+  {
+   "height": 44838,
+   "time": "2010-03-11 12:50:26",
+   "extranonce_before": 574,
+   "extranonce_after": 59
+  },
+  {
+   "height": 45310,
+   "time": "2010-03-15 00:58:47",
+   "extranonce_before": 6461,
+   "extranonce_after": 15
+  },
+  {
+   "height": 45941,
+   "time": "2010-03-19 16:57:33",
+   "extranonce_before": 6381,
+   "extranonce_after": 364
+  },
+  {
+   "height": 46684,
+   "time": "2010-03-23 16:00:51",
+   "extranonce_before": 6346,
+   "extranonce_after": 4
+  },
+  {
+   "height": 46776,
+   "time": "2010-03-24 02:38:47",
+   "extranonce_before": 495,
+   "extranonce_after": 61
+  },
+  {
+   "height": 46844,
+   "time": "2010-03-24 13:16:23",
+   "extranonce_before": 947,
+   "extranonce_after": 319
+  },
+  {
+   "height": 47671,
+   "time": "2010-03-28 23:07:19",
+   "extranonce_before": 6534,
+   "extranonce_after": 74
+  },
+  {
+   "height": 47825,
+   "time": "2010-03-29 18:34:47",
+   "extranonce_before": 1575,
+   "extranonce_after": 29
+  },
+  {
+   "height": 48063,
+   "time": "2010-03-30 21:48:45",
+   "extranonce_before": 1037,
+   "extranonce_after": 34
+  },
+  {
+   "height": 48252,
+   "time": "2010-03-31 19:21:41",
+   "extranonce_before": 988,
+   "extranonce_after": 36
+  },
+  {
+   "height": 48871,
+   "time": "2010-04-04 12:44:49",
+   "extranonce_before": 6510,
+   "extranonce_after": 251
+  },
+  {
+   "height": 49415,
+   "time": "2010-04-07 19:02:44",
+   "extranonce_before": 6504,
+   "extranonce_after": 4
+  },
+  {
+   "height": 49443,
+   "time": "2010-04-07 22:53:18",
+   "extranonce_before": 145,
+   "extranonce_after": 8
+  },
+  {
+   "height": 49797,
+   "time": "2010-04-09 19:49:41",
+   "extranonce_before": 610,
+   "extranonce_after": 14
+  },
+  {
+   "height": 49973,
+   "time": "2010-04-10 12:47:06",
+   "extranonce_before": 369,
+   "extranonce_after": 177
+  }
+ ],
+ "pauses": [
+  {
+   "hours": 239.5,
+   "from_height": 21308,
+   "from_time": "2009-08-14 21:37:24",
+   "to_height": 21467,
+   "to_time": "2009-08-24 21:04:33",
+   "blocks_by_others_between": 158
+  },
+  {
+   "hours": 129.5,
+   "from_height": 20342,
+   "from_time": "2009-07-29 18:30:18",
+   "to_height": 20442,
+   "to_time": "2009-08-04 03:57:45",
+   "blocks_by_others_between": 99
+  },
+  {
+   "hours": 61.3,
+   "from_height": 37311,
+   "from_time": "2010-01-30 22:43:13",
+   "to_height": 37738,
+   "to_time": "2010-02-02 11:58:19",
+   "blocks_by_others_between": 426
+  },
+  {
+   "hours": 57.4,
+   "from_height": 35203,
+   "from_time": "2010-01-18 10:01:31",
+   "to_height": 35511,
+   "to_time": "2010-01-20 19:25:00",
+   "blocks_by_others_between": 307
+  },
+  {
+   "hours": 48.2,
+   "from_height": 26185,
+   "from_time": "2009-10-31 01:54:23",
+   "to_height": 26251,
+   "to_time": "2009-11-02 02:07:49",
+   "blocks_by_others_between": 65
+  },
+  {
+   "hours": 40.4,
+   "from_height": 49483,
+   "from_time": "2010-04-08 03:22:45",
+   "to_height": 49797,
+   "to_time": "2010-04-09 19:49:41",
+   "blocks_by_others_between": 313
+  },
+  {
+   "hours": 39.9,
+   "from_height": 20186,
+   "from_time": "2009-07-25 09:33:15",
+   "to_height": 20211,
+   "to_time": "2009-07-27 01:28:38",
+   "blocks_by_others_between": 24
+  },
+  {
+   "hours": 35.9,
+   "from_height": 28692,
+   "from_time": "2009-12-03 22:30:19",
+   "to_height": 28752,
+   "to_time": "2009-12-05 10:23:44",
+   "blocks_by_others_between": 59
+  },
+  {
+   "hours": 35.5,
+   "from_height": 19721,
+   "from_time": "2009-07-17 16:39:00",
+   "to_height": 19727,
+   "to_time": "2009-07-19 04:06:25",
+   "blocks_by_others_between": 5
+  },
+  {
+   "hours": 35.4,
+   "from_height": 23411,
+   "from_time": "2009-09-22 01:01:41",
+   "to_height": 23435,
+   "to_time": "2009-09-23 12:26:28",
+   "blocks_by_others_between": 23
+  },
+  {
+   "hours": 33.1,
+   "from_height": 25716,
+   "from_time": "2009-10-23 18:46:02",
+   "to_height": 25811,
+   "to_time": "2009-10-25 03:49:24",
+   "blocks_by_others_between": 94
+  },
+  {
+   "hours": 25.1,
+   "from_height": 15323,
+   "from_time": "2009-05-22 13:35:06",
+   "to_height": 15324,
+   "to_time": "2009-05-23 14:43:58",
+   "blocks_by_others_between": 0
+  },
+  {
+   "hours": 25.1,
+   "from_height": 16563,
+   "from_time": "2009-06-05 06:43:32",
+   "to_height": 16564,
+   "to_time": "2009-06-06 07:50:02",
+   "blocks_by_others_between": 0
+  },
+  {
+   "hours": 24.2,
+   "from_height": 14,
+   "from_time": "2009-01-09 04:33:09",
+   "to_height": 15,
+   "to_time": "2009-01-10 04:45:46",
+   "blocks_by_others_between": 0
+  },
+  {
+   "hours": 20.5,
+   "from_height": 16591,
+   "from_time": "2009-06-06 23:07:57",
+   "to_height": 16592,
+   "to_time": "2009-06-07 19:37:39",
+   "blocks_by_others_between": 0
+  }
+ ],
+ "block_hours_listed": [
+  905,
+  902,
+  914,
+  930,
+  940,
+  919,
+  926,
+  923,
+  892,
+  884,
+  910,
+  907,
+  888,
+  862,
+  912,
+  907,
+  933,
+  922,
+  963,
+  928,
+  916,
+  926,
+  916,
+  928
+ ],
+ "block_hours_other": [
+  1189,
+  1179,
+  1197,
+  1178,
+  1185,
+  1194,
+  1128,
+  1062,
+  1107,
+  1115,
+  1115,
+  1176,
+  1146,
+  1158,
+  1184,
+  1158,
+  1189,
+  1238,
+  1192,
+  1167,
+  1122,
+  1228,
+  1177,
+  1237
+ ],
+ "truth_blocks": [
+  {
+   "height": 9,
+   "on_list": true,
+   "time": "2009-01-09 03:54:39",
+   "nonce_byte": 40,
+   "nonce_byte_in_range": true,
+   "extranonce": 52,
+   "owner": "satoshi",
+   "why": "First transaction: 10 BTC to Hal Finney, 12 January 2009"
+  },
+  {
+   "height": 320,
+   "on_list": false,
+   "time": "2009-01-13 11:30:18",
+   "nonce_byte": 212,
+   "nonce_byte_in_range": false,
+   "extranonce": 87,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 329,
+   "on_list": false,
+   "time": "2009-01-13 13:11:46",
+   "nonce_byte": 12,
+   "nonce_byte_in_range": false,
+   "extranonce": 96,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 357,
+   "on_list": false,
+   "time": "2009-01-13 18:20:08",
+   "nonce_byte": 54,
+   "nonce_byte_in_range": true,
+   "extranonce": 124,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins from work to home, January 2009 (\"I sent myself 100.00\")"
+  },
+  {
+   "height": 407,
+   "on_list": false,
+   "time": "2009-01-14 04:33:00",
+   "nonce_byte": 172,
+   "nonce_byte_in_range": false,
+   "extranonce": 22,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 461,
+   "on_list": false,
+   "time": "2009-01-14 14:37:56",
+   "nonce_byte": 207,
+   "nonce_byte_in_range": false,
+   "extranonce": 76,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 509,
+   "on_list": false,
+   "time": "2009-01-14 23:18:32",
+   "nonce_byte": 181,
+   "nonce_byte_in_range": false,
+   "extranonce": 125,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins from work to home, January 2009 (\"I sent myself 100.00\")"
+  },
+  {
+   "height": 541,
+   "on_list": false,
+   "time": "2009-01-15 05:02:27",
+   "nonce_byte": 204,
+   "nonce_byte_in_range": false,
+   "extranonce": 158,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 607,
+   "on_list": false,
+   "time": "2009-01-15 17:59:53",
+   "nonce_byte": 131,
+   "nonce_byte_in_range": false,
+   "extranonce": 15,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 666,
+   "on_list": false,
+   "time": "2009-01-16 04:10:36",
+   "nonce_byte": 173,
+   "nonce_byte_in_range": false,
+   "extranonce": 43,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 688,
+   "on_list": true,
+   "time": "2009-01-16 09:40:02",
+   "nonce_byte": 53,
+   "nonce_byte_in_range": true,
+   "extranonce": 152,
+   "owner": "satoshi",
+   "why": "19.01 BTC back to Nicholas Bohm, 3 February 2009 (\"I'll send back +0.01\")"
+  },
+  {
+   "height": 730,
+   "on_list": false,
+   "time": "2009-01-16 19:34:09",
+   "nonce_byte": 22,
+   "nonce_byte_in_range": true,
+   "extranonce": 16,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 767,
+   "on_list": false,
+   "time": "2009-01-17 03:51:19",
+   "nonce_byte": 16,
+   "nonce_byte_in_range": false,
+   "extranonce": 53,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 809,
+   "on_list": false,
+   "time": "2009-01-17 13:46:32",
+   "nonce_byte": 146,
+   "nonce_byte_in_range": false,
+   "extranonce": 95,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 814,
+   "on_list": false,
+   "time": "2009-01-17 14:33:19",
+   "nonce_byte": 247,
+   "nonce_byte_in_range": false,
+   "extranonce": 100,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 940,
+   "on_list": false,
+   "time": "2009-01-18 19:27:33",
+   "nonce_byte": 221,
+   "nonce_byte_in_range": false,
+   "extranonce": 226,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 945,
+   "on_list": false,
+   "time": "2009-01-18 20:13:57",
+   "nonce_byte": 47,
+   "nonce_byte_in_range": true,
+   "extranonce": 232,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 999,
+   "on_list": false,
+   "time": "2009-01-19 06:27:23",
+   "nonce_byte": 242,
+   "nonce_byte_in_range": false,
+   "extranonce": 286,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1096,
+   "on_list": false,
+   "time": "2009-01-20 02:48:44",
+   "nonce_byte": 56,
+   "nonce_byte_in_range": true,
+   "extranonce": 385,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1119,
+   "on_list": false,
+   "time": "2009-01-20 07:04:35",
+   "nonce_byte": 161,
+   "nonce_byte_in_range": false,
+   "extranonce": 408,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1125,
+   "on_list": false,
+   "time": "2009-01-20 08:10:45",
+   "nonce_byte": 218,
+   "nonce_byte_in_range": false,
+   "extranonce": 414,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1139,
+   "on_list": false,
+   "time": "2009-01-20 11:37:45",
+   "nonce_byte": 113,
+   "nonce_byte_in_range": false,
+   "extranonce": 428,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1144,
+   "on_list": false,
+   "time": "2009-01-20 12:38:14",
+   "nonce_byte": 117,
+   "nonce_byte_in_range": false,
+   "extranonce": 433,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1192,
+   "on_list": false,
+   "time": "2009-01-20 23:45:25",
+   "nonce_byte": 56,
+   "nonce_byte_in_range": true,
+   "extranonce": 13,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1240,
+   "on_list": false,
+   "time": "2009-01-21 09:44:52",
+   "nonce_byte": 179,
+   "nonce_byte_in_range": false,
+   "extranonce": 62,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1285,
+   "on_list": false,
+   "time": "2009-01-21 18:51:00",
+   "nonce_byte": 116,
+   "nonce_byte_in_range": false,
+   "extranonce": 20,
+   "owner": "Nicholas Bohm",
+   "why": "19 BTC from Bohm to Satoshi, 3 February 2009"
+  },
+  {
+   "height": 1296,
+   "on_list": false,
+   "time": "2009-01-22 00:05:34",
+   "nonce_byte": 7,
+   "nonce_byte_in_range": true,
+   "extranonce": 119,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1299,
+   "on_list": false,
+   "time": "2009-01-22 02:43:52",
+   "nonce_byte": 177,
+   "nonce_byte_in_range": false,
+   "extranonce": 122,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1333,
+   "on_list": false,
+   "time": "2009-01-22 12:07:03",
+   "nonce_byte": 244,
+   "nonce_byte_in_range": false,
+   "extranonce": 156,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1342,
+   "on_list": false,
+   "time": "2009-01-22 14:18:18",
+   "nonce_byte": 32,
+   "nonce_byte_in_range": true,
+   "extranonce": 165,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1383,
+   "on_list": false,
+   "time": "2009-01-22 23:36:39",
+   "nonce_byte": 153,
+   "nonce_byte_in_range": false,
+   "extranonce": 206,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1390,
+   "on_list": false,
+   "time": "2009-01-23 07:33:55",
+   "nonce_byte": 44,
+   "nonce_byte_in_range": true,
+   "extranonce": 214,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1396,
+   "on_list": false,
+   "time": "2009-01-23 11:05:27",
+   "nonce_byte": 236,
+   "nonce_byte_in_range": false,
+   "extranonce": 220,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1397,
+   "on_list": false,
+   "time": "2009-01-23 11:10:19",
+   "nonce_byte": 249,
+   "nonce_byte_in_range": false,
+   "extranonce": 221,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1398,
+   "on_list": false,
+   "time": "2009-01-23 14:41:28",
+   "nonce_byte": 244,
+   "nonce_byte_in_range": false,
+   "extranonce": 222,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1399,
+   "on_list": false,
+   "time": "2009-01-23 15:13:44",
+   "nonce_byte": 80,
+   "nonce_byte_in_range": false,
+   "extranonce": 223,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1513,
+   "on_list": false,
+   "time": "2009-01-24 05:02:22",
+   "nonce_byte": 18,
+   "nonce_byte_in_range": false,
+   "extranonce": 338,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1520,
+   "on_list": false,
+   "time": "2009-01-24 05:46:40",
+   "nonce_byte": 103,
+   "nonce_byte_in_range": false,
+   "extranonce": 345,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1576,
+   "on_list": false,
+   "time": "2009-01-24 12:34:03",
+   "nonce_byte": 69,
+   "nonce_byte_in_range": false,
+   "extranonce": 401,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1579,
+   "on_list": false,
+   "time": "2009-01-24 12:56:21",
+   "nonce_byte": 227,
+   "nonce_byte_in_range": false,
+   "extranonce": 404,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1591,
+   "on_list": false,
+   "time": "2009-01-24 14:30:58",
+   "nonce_byte": 140,
+   "nonce_byte_in_range": false,
+   "extranonce": 417,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1598,
+   "on_list": false,
+   "time": "2009-01-24 15:27:26",
+   "nonce_byte": 157,
+   "nonce_byte_in_range": false,
+   "extranonce": 424,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1621,
+   "on_list": false,
+   "time": "2009-01-24 18:07:24",
+   "nonce_byte": 169,
+   "nonce_byte_in_range": false,
+   "extranonce": 447,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1713,
+   "on_list": false,
+   "time": "2009-01-25 04:39:56",
+   "nonce_byte": 145,
+   "nonce_byte_in_range": false,
+   "extranonce": 539,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1720,
+   "on_list": false,
+   "time": "2009-01-25 05:11:58",
+   "nonce_byte": 85,
+   "nonce_byte_in_range": false,
+   "extranonce": 546,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1735,
+   "on_list": false,
+   "time": "2009-01-25 07:04:21",
+   "nonce_byte": 143,
+   "nonce_byte_in_range": false,
+   "extranonce": 561,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1743,
+   "on_list": false,
+   "time": "2009-01-25 08:12:35",
+   "nonce_byte": 7,
+   "nonce_byte_in_range": true,
+   "extranonce": 569,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1826,
+   "on_list": false,
+   "time": "2009-01-25 19:19:15",
+   "nonce_byte": 168,
+   "nonce_byte_in_range": false,
+   "extranonce": 653,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1836,
+   "on_list": false,
+   "time": "2009-01-25 20:44:42",
+   "nonce_byte": 248,
+   "nonce_byte_in_range": false,
+   "extranonce": 663,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1900,
+   "on_list": false,
+   "time": "2009-01-26 04:42:17",
+   "nonce_byte": 3,
+   "nonce_byte_in_range": true,
+   "extranonce": 727,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1904,
+   "on_list": false,
+   "time": "2009-01-26 05:02:23",
+   "nonce_byte": 147,
+   "nonce_byte_in_range": false,
+   "extranonce": 731,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1938,
+   "on_list": false,
+   "time": "2009-01-26 19:17:48",
+   "nonce_byte": 50,
+   "nonce_byte_in_range": true,
+   "extranonce": 764,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 1996,
+   "on_list": false,
+   "time": "2009-01-27 08:09:05",
+   "nonce_byte": 70,
+   "nonce_byte_in_range": false,
+   "extranonce": 824,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 2038,
+   "on_list": false,
+   "time": "2009-01-27 18:48:10",
+   "nonce_byte": 249,
+   "nonce_byte_in_range": false,
+   "extranonce": 866,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 2078,
+   "on_list": false,
+   "time": "2009-01-28 05:58:13",
+   "nonce_byte": 179,
+   "nonce_byte_in_range": false,
+   "extranonce": 906,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 2108,
+   "on_list": false,
+   "time": "2009-01-28 11:42:35",
+   "nonce_byte": 2,
+   "nonce_byte_in_range": true,
+   "extranonce": 936,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 2116,
+   "on_list": false,
+   "time": "2009-01-28 13:29:30",
+   "nonce_byte": 92,
+   "nonce_byte_in_range": false,
+   "extranonce": 944,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 2127,
+   "on_list": false,
+   "time": "2009-01-28 15:20:53",
+   "nonce_byte": 153,
+   "nonce_byte_in_range": false,
+   "extranonce": 955,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 2154,
+   "on_list": false,
+   "time": "2009-01-28 21:25:35",
+   "nonce_byte": 206,
+   "nonce_byte_in_range": false,
+   "extranonce": 982,
+   "owner": "Dustin Trammell",
+   "why": "Trammell moving his own coins to the same address, January 2009"
+  },
+  {
+   "height": 2459,
+   "on_list": true,
+   "time": "2009-01-31 10:43:56",
+   "nonce_byte": 27,
+   "nonce_byte_in_range": true,
+   "extranonce": 160,
+   "owner": "satoshi",
+   "why": "100 BTC to Nicholas Bohm, 1 February 2009 (\"I sent a transfer to your Bitcoin address\")"
+  },
+  {
+   "height": 2485,
+   "on_list": true,
+   "time": "2009-01-31 14:51:41",
+   "nonce_byte": 56,
+   "nonce_byte_in_range": true,
+   "extranonce": 238,
+   "owner": "satoshi",
+   "why": "100 BTC to Nicholas Bohm, 1 February 2009 (\"I sent a transfer to your Bitcoin address\")"
+  },
+  {
+   "height": 5326,
+   "on_list": true,
+   "time": "2009-02-23 10:05:15",
+   "nonce_byte": 23,
+   "nonce_byte_in_range": true,
+   "extranonce": 618,
+   "owner": "satoshi",
+   "why": "50 BTC to Mike Hearn, 18 April 2009 (\"I sent back 32.51 and 50.00\")"
+  },
+  {
+   "height": 11157,
+   "on_list": false,
+   "time": "2009-04-16 13:04:58",
+   "nonce_byte": 73,
+   "nonce_byte_in_range": false,
+   "extranonce": 12,
+   "owner": "Mike Hearn",
+   "why": "32.51 BTC from Hearn to Satoshi, 18 April 2009 (\"I sent you 32.51 coins\")"
+  },
+  {
+   "height": 11173,
+   "on_list": false,
+   "time": "2009-04-16 16:33:26",
+   "nonce_byte": 165,
+   "nonce_byte_in_range": false,
+   "extranonce": 28,
+   "owner": "Mike Hearn",
+   "why": "50 BTC from Hearn to Satoshi, 18 April 2009 (\"I sent you back 50\")"
+  }
+ ],
+ "truth_summary": {
+  "satoshi_blocks": 5,
+  "satoshi_on_list": 5,
+  "satoshi_nonce_in_range": 5,
+  "other_blocks": 59,
+  "other_on_list": 0,
+  "other_nonce_in_range": 12
+ },
+ "case_30178": {
+  "height": 30178,
+  "on_list": true,
+  "time": "2009-12-18 00:56:39",
+  "nonce_byte": 53,
+  "nonce_byte_in_range": true,
+  "extranonce": 123,
+  "prev_listed": {
+   "height": 30169,
+   "on_list": true,
+   "time": "2009-12-17 23:58:14",
+   "nonce_byte": 24,
+   "nonce_byte_in_range": true,
+   "extranonce": 113
+  },
+  "next_listed": {
+   "height": 30218,
+   "on_list": true,
+   "time": "2009-12-18 06:28:22",
+   "nonce_byte": 7,
+   "nonce_byte_in_range": true,
+   "extranonce": 137
+  }
+ }
+}

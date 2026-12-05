@@ -14,6 +14,7 @@ Status: first pass, 5 December 2026. The message archive is complete against the
 | Hard numbers measured from his messages (hours, clock, spelling, spacing) | [`02-facts/measured-from-corpus.md`](02-facts/measured-from-corpus.md) |
 | Coins and addresses proven to be his | [`04-artifacts/onchain-transfers-with-bohm.md`](04-artifacts/onchain-transfers-with-bohm.md) |
 | Who dealt with him and what they said | [`03-people/README.md`](03-people/README.md) |
+| How to tell which coins are his, and the mining pattern measured | [`07-wallets/README.md`](07-wallets/README.md) |
 | Open questions and details worth chasing | [`06-leads/README.md`](06-leads/README.md) |
 
 ## Tree
@@ -55,11 +56,20 @@ satoshi-research/
 │   └── README.md                names other people have put forward, the stated basis and the stated objection
 ├── 06-leads/
 │   └── README.md                gaps in the record, details worth a closer look, next steps
+├── 07-wallets/
+│   ├── README.md                the tiers of evidence and a procedure for checking any address or coin
+│   ├── tier-1-certain.md        payments documented in his emails matched to the chain; coins of his that still sit unspent
+│   ├── mining-pattern.md        the two-part miner fingerprint measured on 63,562 blocks and tested against known blocks
+│   └── claims-and-labels.md     what does not count as evidence, and what would
 ├── data/
 │   ├── messages.jsonl           every message with full text and headers (one JSON object per line)
 │   ├── messages.csv             the same list without text, for spreadsheets
 │   ├── commits.csv              all commits in the SourceForge repository
-│   └── summary.json             counts used in the READMEs
+│   ├── summary.json             counts used in the READMEs
+│   ├── wallet_trace.json        the traced payments (input of 07-wallets)
+│   ├── patoshi_pattern.json     every number in the mining pattern file
+│   ├── tier1_coins.csv          proven blocks and addresses, his and other people's
+│   └── early_blocks.csv         every block to June 2010 with nonce byte, extraNonce and list membership
 ├── raw/                         untouched source files (never edited by hand)
 │   ├── nakamoto-institute/      data files from the Satoshi Nakamoto Institute repository
 │   ├── lugaxker-nakamoto-archive/  community archive: original files with hashes, plus transcriptions
@@ -68,7 +78,7 @@ satoshi-research/
 │   ├── wayback-sourceforge/     2009 captures of the old project site and wiki
 │   ├── registry/                public registry records for his domains and the SourceForge project
 │   ├── copa-trial-mirror/       cleaned copy of Nicholas Bohm's court exhibit (64 emails)
-│   ├── chain/                   block chain lookups and the published Patoshi block list
+│   ├── chain/                   block chain lookups, daily block files for 2009 to mid-2010, the published miner list
 │   └── artifacts/               primary files saved for 04-artifacts
 └── scripts/
     ├── build_corpus.py          raw/ -> 01-messages/ and data/
@@ -76,7 +86,11 @@ satoshi-research/
     ├── measure.py               data/ -> 02-facts/measured-from-corpus.md
     ├── build_statements.py      checks every quote and writes 02-facts/said-about-himself.md
     ├── references.py            data/ -> 02-facts/references-he-used.md
-    └── urls.py                  data/ -> 02-facts/urls-he-mentioned.md
+    ├── urls.py                  data/ -> 02-facts/urls-he-mentioned.md
+    ├── trace_wallets.py         follows the payments his emails document back to the blocks they came from
+    ├── patoshi_pattern.py       measures the miner fingerprint on the raw block files
+    ├── build_wallets.py         writes 07-wallets/ from the two results above
+    └── show_trace.py            prints the traced payments as a tree
 ```
 
 ## The archive in numbers
@@ -87,7 +101,7 @@ satoshi-research/
 | Words | about 98,000 |
 | First message | 20 August 2008, email to Adam Back |
 | Last verified message | 26 April 2011, email to Gavin Andresen |
-| Messages with a timestamp to the minute | 785 |
+| Messages with a timestamp to the minute | 801 |
 | Messages from other people kept as context | 197 |
 | Code commits | 159, from 21 October 2009 to 15 December 2010 |
 
@@ -115,6 +129,9 @@ python -I scripts/measure.py          <path to this folder>
 python -I scripts/build_statements.py <path to this folder>
 python -I scripts/references.py       <path to this folder>
 python -I scripts/urls.py             <path to this folder>
+python -I scripts/trace_wallets.py    <path to this folder>   (uses the network on first run)
+python -I scripts/patoshi_pattern.py  <path to this folder>
+python -I scripts/build_wallets.py    <path to this folder>
 ```
 
 Python 3.9 or later, standard library only. `-I` runs Python in isolated mode because the raw files are downloads.

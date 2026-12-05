@@ -1,0 +1,1631 @@
+{
+ "fetched": "2026-12-05",
+ "addresses": [
+  {
+   "address": "1NSwywA5Dvuyw89sfs3oLPvLiDNGf48cPD",
+   "owner": "satoshi",
+   "basis": "He gave it to Hal Finney on 12 January 2009: \"You can send to my Bitcoin address if you want to\"",
+   "tx_count": 12,
+   "received": 0.05364186,
+   "spent": 0.0,
+   "balance": 0.05364186,
+   "window": [
+    "2009-01-01",
+    "2010-12-31"
+   ],
+   "early": [],
+   "later_txs": 12
+  },
+  {
+   "address": "12higDjoCCNXSA95xZMWUdPvXNmkAduhWv",
+   "owner": "Dustin Trammell",
+   "basis": "Trammell reports a transfer received from Satoshi on this address, 18 January 2009",
+   "tx_count": 120,
+   "received": 77644.48881248,
+   "spent": 77644.48845537,
+   "balance": 0.00035711,
+   "window": [
+    "2009-01-12",
+    "2009-01-31"
+   ],
+   "early": [
+    {
+     "txid": "6f7cf9580f1c2dfb3c4d5d043cdbb128c640e3f20161245aa7372e9666168516",
+     "block": 728,
+     "time": "2009-01-16 19:18",
+     "inputs": [
+      {
+       "txid": "ff3dc8b461305acc5900d31602f2dafebfc406e5b050b14a352294f0965e0bf6",
+       "vout": 0,
+       "value": 50.0,
+       "block": 509,
+       "time": "2009-01-14 23:18",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04c9560dc538db21476083a5c65a34c7cc219960b1e6f27a87571cd91edfd00dac16dca4b4a7c4ab536f85bc263b3035b762c5576dc6772492b8fb54af23abff6d",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "2db69558056d0132d9848851fd20329be9cd590fa5ae2b3c55f58931f42e27f7",
+       "vout": 0,
+       "value": 50.0,
+       "block": 357,
+       "time": "2009-01-13 18:20",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "043987a76015929873f06823f4e8d93abaaf7bcf55c6a564bed5b7f6e728e6c4cb4e2c420fe14d976f7e641d8b791c652dfeee9da584305ae544eafa4f7be6f777",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 100.0,
+       "type": "p2pkh",
+       "address": "12higDjoCCNXSA95xZMWUdPvXNmkAduhWv",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "12e753ef5cc30925a6eee2c457aa7f53022443ca013ea81882a6b59b69e342a6",
+       "spent_time": "2011-06-05 19:31"
+      }
+     ]
+    },
+    {
+     "txid": "90ff15e5a80593977fb2f6666de2860584d39ebc3a41f65a0a1fdc3a851aefda",
+     "block": 1056,
+     "time": "2009-01-19 19:12",
+     "inputs": [
+      {
+       "txid": "0b086abe2602f870a2d93ed496b0558d5fc349c4504eb0d474cc4ca99b4b1308",
+       "vout": 0,
+       "value": 50.0,
+       "block": 407,
+       "time": "2009-01-14 04:33",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04d29fcb55e10798ce0ef6f027e1bacc60f6a5681126a1226fa1a17ee2c47987760543b508595edc61d57bb9c0bbf0c8659640ea14ae7acbb0b2e1e81b4cc8f335",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "a32363cff5c5663ee7625ec038d78fedd2060a25782f67d0608b9558dce43963",
+       "vout": 0,
+       "value": 50.0,
+       "block": 666,
+       "time": "2009-01-16 04:10",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0488867e03051f2948aa6ad8f331cd095c9ae6ed2f8d5d605e8130de3480bd3cd1a790c6ccc97168d23ed4580055557fe046cc7e520937e4fd610122688d3066a9",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "e36f06a8dfe44c3d64be2d3fe56c77f91f6a39da4a5ffc086ecb5db9664e8583",
+       "vout": 1,
+       "value": 25.0,
+       "block": 593,
+       "time": "2009-01-15 15:51",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0406fbce9111c572added1d16b36132b04bb5c577a1e4194815a20608d2be99b98fbfd045c48c95c1e37d415d1b1c46a172653fb563ed1aa18a45864edd2322c64",
+       "coinbase": false,
+       "from": [
+        {
+         "txid": "04256336e9287f3b46508888cf3539dc0ab2fc8803cbe9668749fd18fc5dee85",
+         "vout": 0,
+         "value": 50.0,
+         "block": 329,
+         "time": "2009-01-13 13:11",
+         "type": "p2pk",
+         "address": null,
+         "pubkey": "0406fbce9111c572added1d16b36132b04bb5c577a1e4194815a20608d2be99b98fbfd045c48c95c1e37d415d1b1c46a172653fb563ed1aa18a45864edd2322c64",
+         "coinbase": true,
+         "from": []
+        }
+       ]
+      },
+      {
+       "txid": "3f5d810e62022ae5c3cd46131a2bc64cf92a5a9b3b9ac316a814bb47507616dc",
+       "vout": 0,
+       "value": 50.0,
+       "block": 541,
+       "time": "2009-01-15 05:02",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "041df30e9c3b590eeac26f6bf99615e6a1b642484e1d4266c44d39535281336d8f857cc16182230e703404c529861a8cbd0a7f424db52cbec8c83aaf37dac5d888",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "312eacd1cf17e131b33a3ad35c89a517bbf640a9ae06fdcf7977d06941cb2cae",
+       "vout": 0,
+       "value": 50.0,
+       "block": 730,
+       "time": "2009-01-16 19:34",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0483ba09e9b8b39f95acadfcf0b562e91195f4f1dc9727cb274a294dd37896c094354285826f5996e9d95faad39bfb2e5c29dd58e56d049a05c99e5c99b9ff35f0",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "1704b85b190683be893af88515c6f3900aaef4c02067112f1d0d50fb39aa0999",
+       "vout": 0,
+       "value": 50.0,
+       "block": 814,
+       "time": "2009-01-17 14:33",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04376ebbd9581f69375d8135168555dc922fbb4574e499f6add67790b19d9159da0fc7164c1e4ed976aafa7d7a94d6b9f955d0d95eb0d4c2f30edcb24d57c2d3ee",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 275.0,
+       "type": "p2pkh",
+       "address": "12higDjoCCNXSA95xZMWUdPvXNmkAduhWv",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "56c8af224253620dfa048f32ac4c5ebbba5008a1cd6d2e39e17c488ee569c56c",
+       "spent_time": "2011-06-10 22:13"
+      }
+     ]
+    },
+    {
+     "txid": "59bf8acbc9d60dfae841abecc3882b4181f2bdd8ac6c1d94001165ab3aef50b0",
+     "block": 1296,
+     "time": "2009-01-22 00:05",
+     "inputs": [
+      {
+       "txid": "6a71cea2c4e66ea163932b1ea199c1056f6728f3e1287946ed2a0892b918bf0e",
+       "vout": 0,
+       "value": 50.0,
+       "block": 320,
+       "time": "2009-01-13 11:30",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04bb22a7645f95e06934024492c2428419b2160bb8379f2fec41bb2966be07b463340d1f9178934672cad9d4fb31067627e8e28566c3793f064a16970d1da4bc9e",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "3ab4a68cf8813e8ec54958512ffd7ad7e89a81841b1b4cade296eccd1ed49169",
+       "vout": 0,
+       "value": 50.0,
+       "block": 940,
+       "time": "2009-01-18 19:27",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04c56e9f64b4f695752ec855d9d88273cae88d2e23f428cceff74074414093f2da3a294ef5716f2c20459d572aef64082758bc3996bc97c1bd5733c38227032408",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "d70b999f1459dc4bfeaa7918460a233886d9641ab439275dc3cfabac37080d6a",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1096,
+       "time": "2009-01-20 02:48",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "045e4458d04bc2877efce5cdd10b60a9ed3e8ae5844e540213e24faa85690ae11493d046b2407757fe9b94ae79282e08f1ebd510da78b1f4fa51adcd137c9b4c7b",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "9e01daccf3280ab1663fbbb34e7b798acf488d23eb4d60f0176b6c9c86ffcd6b",
+       "vout": 0,
+       "value": 50.0,
+       "block": 461,
+       "time": "2009-01-14 14:37",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04553ddda3a799da48cd6146bc36cb1c0cac7b8988b968fe2f8ba63feec7ff24cf651ac6e307986c24163d4e420f3e580d7e4b392c257ae5064b3589dc058c3bd4",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "8327792a69129226e32f0a0ef0cf7bcbef94210e013edd717a3ccc335e1e26af",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1125,
+       "time": "2009-01-20 08:10",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04259b978c73c91c0c9e200aa98da0e525642c777261d56a559b80cc75979d6cae933e55b894df03e7fc66257a105a987dc4832e243f2fb9bca9c3d8d12b400b46",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "e1b3de1de2b276e51fb7b662efb7131c451c9728a22da9be538e66e801becfb7",
+       "vout": 0,
+       "value": 50.0,
+       "block": 809,
+       "time": "2009-01-17 13:46",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04c91fe95513c85eebe589e5b39ee2c77b13d9e95c5f7592008e094c47b54362c6425be5b84607179aa716b327525a2bc25a1898b6d05b69b40dd532d03e4e9290",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "03879c45c753febae19949a033fe18d6ac998994e8fe012fc381e2558c5891cb",
+       "vout": 0,
+       "value": 50.0,
+       "block": 999,
+       "time": "2009-01-19 06:27",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "046c734ee6851fe4929b312386b5a772991e50bafac7837abec5d2c19444c8afbec3828688152b9adc12e785cf21ee30bb3f8fc222315a3f70b78f179d7f2db572",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "7cc34aa0594d8610d198d79e9a8ed026a66ed0aeb309a5d338169c632b9f03e8",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1139,
+       "time": "2009-01-20 11:37",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0427d582784cd4bf85e28497b640728a7eb1b7e01c988010d55b67bbe32fe1dcb24cd2bb4804f3ed0aec1246f98ecef6074da6352b5119d5b6a3be8e0bbb23da74",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "cbc5671b20107f5d48114ee7b82c88bf6765b9c5ad038a98a396850de141f5ec",
+       "vout": 0,
+       "value": 50.0,
+       "block": 945,
+       "time": "2009-01-18 20:13",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04fff1370714864bacc0b10b2aad5cc64e456477d76ef21431ca75dc9b44a81354ba88d1191c9594ab79d0c298d26df37b4b9dfadabcba92a7aee9932e1172195b",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "a58181beead631b49c6f87569aa3a1cd516f7019eae250213461a801517625f2",
+       "vout": 0,
+       "value": 50.0,
+       "block": 767,
+       "time": "2009-01-17 03:51",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04e08f9173935abbd548d2cb4924c1e74608021dc0663c55e6072318b073bce6bcb8e1abd4ab0104fd9eff87904061f38daba8cbdbfb581a4d1fa864cdda5a7e98",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 500.0,
+       "type": "p2pkh",
+       "address": "12higDjoCCNXSA95xZMWUdPvXNmkAduhWv",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "c197a68a409c44589baf93df12a29417cf508059a40f0bacdb427ea8582aa24e",
+       "spent_time": "2011-06-10 15:40"
+      }
+     ]
+    },
+    {
+     "txid": "8ed5a0af151cdbc8c0c546cde29334f15b4472bba105394a1221a7f088246846",
+     "block": 1454,
+     "time": "2009-01-23 22:10",
+     "inputs": [
+      {
+       "txid": "93e6ca940b4d5547230df9b9e1ca02408cbaa036ea69c517ad9890f9ddc92369",
+       "vout": 0,
+       "value": 50.0,
+       "block": 607,
+       "time": "2009-01-15 17:59",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "046ce6e0dbe701bbb55e8abef5904d6db50a0f0ac0825a04c224d4851e8921d730d0045650fc19703f2bd67a6ad45cbd22a8b99c3e38ab939e228e84471d197a54",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "9faa93334f9561ef4133a97b29235f1c28de9c077e0d8fc39643c4d8baf44138",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1296,
+       "time": "2009-01-22 00:05",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04c6d0969c2d98a5c19ba7c36c7937c5edbd60ff2a01397c4afe54f16cd641667ea0049ba6f9e1796ba3c8e49e1b504c532ebbaaa1010c3f7d9b83a8ea7fd800e2",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "68fa37a23804116f89ee68441f7a4b91abcf519bd371513f9a65b1c67fd0b772",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1240,
+       "time": "2009-01-21 09:44",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0435221b798d04e0862277512750c8499115774ab2dad2763c5e91f1b1eb7c258b5d6fb503a911536d8e6a84222c233e2fab6c834b05245cd6f16a777a3a5950a1",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "99b9e7b009e2adfba59c3219a623ba8e0d566feb94cb8debfd6e11cf93bc9008",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1192,
+       "time": "2009-01-20 23:45",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04ec967c9bcbd015a02057f033aa1323f954751540387c223fede4dd77b8d931e197341abe18fd9092dc73e7e55809c8abe61c7eeee6a24540141eb1e7ddd517e0",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "af8bb49c5e31c5533b512fb47655ab9fd31ec979829b98fbec729b924561fb79",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1299,
+       "time": "2009-01-22 02:43",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "042f54053d9287ac5907157accb4d0bf4568296185f96a63656892feed3c7499f1feee7f7a4116990406a9d0e65a3635b7d167285744d7f1cde96d8cadb3e366f0",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "a00b47a483616c7b6a843292bd4e7b1daf2d4d99b5528ee1b1dedacfa4f2cd1a",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1333,
+       "time": "2009-01-22 12:07",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0478e163e9064b49cc242022a25e98b506805fde9e8bd061f439d84ebe340d7184b4bfb6946f656a848b822ceaa0332651433311c8899cccf6b3c8715eb3decabb",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 300.0,
+       "type": "p2pkh",
+       "address": "12higDjoCCNXSA95xZMWUdPvXNmkAduhWv",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "dd51a5381506e0b985b8c741044b7e1e58cbc652e6499b57dd8282cd5ba22eed",
+       "spent_time": "2011-06-08 18:29"
+      }
+     ]
+    },
+    {
+     "txid": "5559270f3e12c0b9136cb6caf147322669394d2c9b90fd7a363f3e685e7c2407",
+     "block": 1945,
+     "time": "2009-01-26 21:09",
+     "inputs": [
+      {
+       "txid": "5bb5df544ad5976ea1c1e9fe17d27137e144bf0f823c90b09759deca07d23809",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1144,
+       "time": "2009-01-20 12:38",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04c2844e9687957267686167d2b11c79e99086be92be0f9421c361d104d198f36e5b3a2530ed432d3f1b21fa6a93d2184035f43cc2f339290bf28bcf5bc19627fd",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "d736415cfbe80616fad7419a34502130a72c556064aff4960cc12be9e1e8a425",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1119,
+       "time": "2009-01-20 07:04",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "044aa1d7ec73b6b893918e3872ab2045f0ec30475cbb18bd752ea38b8983a42b2d3adaf16741f3a4b7ca3bf0095b90a3b5c9e8d5fb51514c6abec409814360b9a4",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "e237b2a6f735625b2e44e13c0ab1785dff9d42ec544e2500d5b17f3b84121aa0",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1513,
+       "time": "2009-01-24 05:02",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0459de9bb179edee30e1d715e9792bbeee830a8a4295e3c4d0609445d1d6254af381f6ec7dff5daa87948be7267d723960ebe603739a89b0c529c50eaa9f382b37",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "a261b036db6dc7611b15c8910b84bd550001a688b184c6c85607e17e17d7c529",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1520,
+       "time": "2009-01-24 05:46",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0409c5bb26a14d3635af1d065ae33305ad598d6253d7ad2bec62d4b41008d160bb3779c7e063b9e653ef83f042f3cc871fd7c1df9888e3efa1979ac83326002b63",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "1ea7582f645a225fbb0b4ab429033ba9c50b27fadb734bf5572f72b81dae2391",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1621,
+       "time": "2009-01-24 18:07",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0422a1535937acad6a4aae90e8d860a3ce7921644fbd5efa9bfde5c51832dc7acc451d166f1adf58faf0103badb59384952fa08bb7e51ba4a2e539fc87da300d54",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "81760cb66a9e7d83d876a3fbe31625141b4084316f3e4ab26746a33798e5e7f0",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1576,
+       "time": "2009-01-24 12:34",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0416b2b217c7789c5cba73975cbbc7e3bd0d11d84df709a2133e203eda91180a8e1b686cfb6d64599bee7cbdd07d8253eabafa9cf6998d49a407413437f30ab7c8",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "6951b21476bf50a026a8e209be370402b2293765bad93a28b99fd071c954e7f5",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1579,
+       "time": "2009-01-24 12:56",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "049fbbe439ad2213551e95fae6a741e0c71a7ce493a779a3e5c2db2593af6f8be98ee38f618176f25ad796df6ddd5559c3f6b9be1a2934bfdcdcf3dc12b6ecd3b8",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "0d916c9c1805607fa7f25c299fa05bda94bb7937ac5cd2273c919e62657ef8f7",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1591,
+       "time": "2009-01-24 14:30",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "049a40daaa2bf367c9a354c64d31c741fa3dcbf3fdc422e05bd20bf7018aea214a8479d41daf1046c18e97b9953706e5d8e08ef3b9e4d51c08c69192a3e3fff83d",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "77182d9b0408dba082453ea1a89a0c2b31a49ebe7db23d9a4c6bc1a5af1dd156",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1735,
+       "time": "2009-01-25 07:04",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04d2f0a3b5cadb7acae07be8e96ac3bc01e67531a545682d7b00f7d3e88dd5b1649d420b9d7984781f2429579c233cb8ed66b7e962e4d8b414a8fde9750a83c71d",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "288c39b5fa36773af221bd6646ac8a0aad72c62afec63fdccac465e71ac7c038",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1713,
+       "time": "2009-01-25 04:39",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04cb2846fbc7206b16d6f733a7996fa947b3e7a647e43e960899dbdaf64fa9419a53e599b9ed3699933a00269e1db53b259d5d9a3d4b10afc581a0ff02deb5c7c2",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "ae19b3936a39b512ae82dc5cf21520771b552407da29c615b5096003dda3010a",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1720,
+       "time": "2009-01-25 05:11",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0461fd3eccdb40bd593d17d2bdbbce87628667ff76d4148893eaba94ad1a36247aff55a69f06d7448d52e245260f3b73d1559bef80a0773343c2788583430713fa",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "d925eebb456176b4ba7b677ce923b1c0caa25d48700ce22e9d4da4db4cc2a96f",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1743,
+       "time": "2009-01-25 08:12",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "044d640062b9921ff9b80e677be4e2543f6839738ef907205d4f7c72732ce32db798ff156e9dbe4cf81dd99e7e5dbd5aab377864aed8e04a2667a18ca3e4bd4678",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "d7554936d215b11d38769ca92ba0468e01b79a08ed54117ceb4a6d4419118ebe",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1342,
+       "time": "2009-01-22 14:18",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "046476a5d6c06434bfe34d2445d3dc71310c00a55019bae549c62d7899160f88e4539de1c5d2883c5be037d266172a47324d9ae9035460d9c91df645e1917efda8",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "0c94bc056cba83f3639affefcdc358fa38503d5a4216172db74efa5494d840ca",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1383,
+       "time": "2009-01-22 23:36",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "045ce23bd9eddcf96bd09074a60bd7495e9bb40c760f374caea06734fd85eaf57b5c8bf930c08c7c0ac32d56e014a9b2ec8e1b09b54152481ef1a067f4f6fbaf7f",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "badeae9db2b8d01af5f70a46c83d20e0b85dd1d06960484c9a7dd600a4ba0b92",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1399,
+       "time": "2009-01-23 15:13",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04e1b65ca24eb3b1f8541a3bbf2ccf0586d0f22c1e0739d50684a8fb9db074859c2b27fb497d67ae479fb7e702733efe7c075ed8c7ebd8a2f852748ee5f384453b",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "bd3dadc040f022ada19730429fd91f86502887788782f09b7cd252f37b57f40c",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1398,
+       "time": "2009-01-23 14:41",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04195037ee299d6fe236da9fe1ebc81052e43df6a4e1f9f14b99b7c7aeb491184396c482778a0e3dbbf65979d85618a46400539d8659014f871baf9e689c5b7b18",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "3465704ac2228398088db6c764047c0497fc5ff12ada5c574b9a22fb95ca4496",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1396,
+       "time": "2009-01-23 11:05",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "042334b1ef6d155b364537fed08c7a4755123f324e6207e600d3ee923757b1473167c3ebeef67f63648b8c4d0eccf64cbb8bc15016d2e5122892fda96e96b4cddc",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "fbec1c21ca91d4e5baf55f305b05d294755b4fd069d149344b2104b708e42873",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1397,
+       "time": "2009-01-23 11:10",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "046c7c61f28c49a11872024f9b5d53f17b34a3ef01e0db7ec971a286b1a4e37b88766f49daf1f922e7284508e102045b302be8c2b0c64e1d1122704e3aff3b98d2",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "cc5413e5adea9838734b674c6a36764c01676b87d8c9f65505648e79fa7da9b7",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1390,
+       "time": "2009-01-23 07:33",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04e1529529c430863fe801b23e07b4643110545481d50e02c2dca8ee58b902c83d407a7c25b98531de42c041048cfef69c50f0ae7291b9d9a829521094653c2fb9",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "ef7ed3f0065cb65e11c296396a7fb6dfb08c24f31385e71f90fae187a7f0b889",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1598,
+       "time": "2009-01-24 15:27",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04aacd11375cbbc25678cad7564faf5deed8439c2ce7423fff7d5e80e3e36cf418ecfbc9b3f0b35ef1ee114af08e34911c5d90bb12fdf7fe48f0030bb495ee7059",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 1000.0,
+       "type": "p2pkh",
+       "address": "12higDjoCCNXSA95xZMWUdPvXNmkAduhWv",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "6db71e70bd0e5b9f2cc0678ff2bdb47215e2adc68dc72bdac973d93c76a54b7b",
+       "spent_time": "2011-06-14 17:38"
+      }
+     ]
+    },
+    {
+     "txid": "0da3014156ed70f8274a968a2000840c5740254d98835d0690c65efa5f10912e",
+     "block": 2277,
+     "time": "2009-01-29 21:36",
+     "inputs": [
+      {
+       "txid": "45c1ee26b751a205ab95bb7c68f2496c90b19a86ffdb0faa337114513d75de09",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2108,
+       "time": "2009-01-28 11:42",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0485838928ccdeadbaec7a3b639bbfff08edd937f69a01630a39918a9f68e0106f7855654be72e36a5079f6e4f973b670fe4415265552af439f68457a2aadf287f",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "4565320246cefca135975502834835497bcddb1f3bb0057b547ace4f2a39f7e7",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2116,
+       "time": "2009-01-28 13:29",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04b40802bdf6b66c3838e0105c846a8a4bdfee3af58031b58924655b3cc183e16a0d737aa320b3be999cc32e5396d442e4f89e734565557360335a2075fab0ffae",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "1e6b8fb9ace8e230a6842071ae6831ab09e69bb5c2730c2e77f98e8b17264577",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1904,
+       "time": "2009-01-26 05:02",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04ba52443427070f8c37d1cae7c832d6c6c07363cecbf6392ab1fcaef96727b015d2ebe9de7bb530589da2b2d0dc4bb1da1396295f6cdd184f3e128b0c0ac7b954",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "8af29c0eeeb9ff3ec1572aec5baab0f50f9d67eb5bd160bb8d09f50df381dcf9",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1900,
+       "time": "2009-01-26 04:42",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "044b9a28b9bd81b8ced667f2c29e490e7f2bff4b07576303da6b6ff46634ccb5ec583ec1d0ab5281c1bb24d54ab7e927a7794ae7eae92c5bf02f17578ed788d00d",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "fefff8fa65eb66d7bbff8dc61c793b855944bb99b89aaaab3cd54f2dfe15de5a",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2078,
+       "time": "2009-01-28 05:58",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0425ee6e53d94599c8915f858be5962d16e2318cd521ecd97884a6c9c4b39afa9f9a86040597b0a829a1076bc803bf2d1ca248dbe7a005b8e007ca4d4e3bd24436",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "3ad53b96a282727e7673b8228252b5b2c683eec6b0afd84c21267ada2e40f928",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1826,
+       "time": "2009-01-25 19:19",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "044d032a4e8719d93f909cc5c92a0e11a0dec09d31e88b60c2de3660ac8a8111cc2323a1a723efb478e8992c697bc6ac948f4cf9648b88ed00484fbd267ccb64b1",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "d3d28f3f74eed18debb53ebb0b131601a02841dcd15280ec3ddc59c8a7f6b269",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1836,
+       "time": "2009-01-25 20:44",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04ef41b8ecb6b9d377e34441044d2733f9198af65978972a02d2148b2287c3ae80236f07477a09d7f8c5d8ff6a20b6a53109c80d51a82d1463b6c55742c1c98412",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "8ef3d10a554637cd1c8f364be4587b48c26ea80cbc49659f6d2c5121e1245f84",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1938,
+       "time": "2009-01-26 19:17",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "043231c44ca0f8ac984003ffd6e66cd29ee3558fd4d67853edc26d1dc4dd4c241e1b0effbfdb43b4b01d7a8a46e53ef1c19ad1541bb260199686eed27860ef7853",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "97d76423435aeebd4dd5de83e7f4c90ab1364c3ce03ea5c2b77891409516c17f",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2127,
+       "time": "2009-01-28 15:20",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04f2eb8fdab35c043285d0d599e52d02c0f5eb77b82243ea22b201fd14f6cc207f53ac33d21bd34d25cc4463ba9774fa9d87c37271d52a6800164747389a12a1da",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "a327e772d25987aaae8176f8bbe2d4d1e546f7d9a6fdc2838c4690167b534c15",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2154,
+       "time": "2009-01-28 21:25",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04dd46602ec2c9ff1bc383abcb083b7774f8d304763d1d02ccb2b4081ed7944cb8e64debde643bff105260596eda6a9f9fffe169d9a2f6c7178cdfda7db62ab8bc",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "64ce9f97f4a8e95574068cf4ba9959911d47be86e1a50b81d78f7d366b2d05a4",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1996,
+       "time": "2009-01-27 08:09",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "041c7ebbb3466b624c21e3d147356c26c030de84bbb22a79c825d436a83c1066788a699ac63dc5394145b1ba823f212ba8ac761383e826c621b23f3171c324ab10",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "c90384f5cc083a25bd977a51bba71066575590fead0bf5b455ccfb1e96f20cca",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2038,
+       "time": "2009-01-27 18:48",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04d7e712d7b86fa372ebe9932d647aeba6b38656473839d203e7817166d0da4a9692927dce1fe47f079f0a2e76652de7cb6226fd43430983e636a3a4a4b5526d45",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 600.0,
+       "type": "p2pkh",
+       "address": "12higDjoCCNXSA95xZMWUdPvXNmkAduhWv",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "6db71e70bd0e5b9f2cc0678ff2bdb47215e2adc68dc72bdac973d93c76a54b7b",
+       "spent_time": "2011-06-14 17:38"
+      }
+     ]
+    }
+   ],
+   "later_txs": 114
+  },
+  {
+   "address": "1CHE5JRfc5mr8ZtVUP7nnsS5HC4bWcXoc6",
+   "owner": "Nicholas Bohm",
+   "basis": "Bohm quotes his screen showing a +100.00 transfer from Satoshi on this address, 1 February 2009",
+   "tx_count": 8,
+   "received": 134.892,
+   "spent": 134.892,
+   "balance": 0.0,
+   "window": [
+    "2009-01-25",
+    "2009-07-31"
+   ],
+   "early": [
+    {
+     "txid": "7d73200eac9b66ea105fe63378c69f5d68663f925297117ed178deaddb6fc3d5",
+     "block": 2616,
+     "time": "2009-02-01 16:25",
+     "inputs": [
+      {
+       "txid": "f3bac26d501476d6e29a5048866b4653b9ae79f2b6cc29c3312ca0b8ac2b7896",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2485,
+       "time": "2009-01-31 14:51",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0449beba546b46a5b6832c4a6b93476a750c637c457b646303a7fa9d1ec7a9239b6f51035361ad14fc1e12464b21e682812ff82531b847d7c24b6ec65ddbb0c00b",
+       "coinbase": true,
+       "from": []
+      },
+      {
+       "txid": "53b4225429b987d2cb636653aa234a1630cb934c2069c76b8b6b77628df98798",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2459,
+       "time": "2009-01-31 10:43",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04c94e9201bc666a688e7dbdc4e5b32728012782b9a0d6b6051290caf69386600b9fe136f6ac3051b516a924e439d3e9985db08900d27fc65c55a84d1837f31fad",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 100.0,
+       "type": "p2pkh",
+       "address": "1CHE5JRfc5mr8ZtVUP7nnsS5HC4bWcXoc6",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "af0e5a6961f3a7caab90cfb9299e17180177d8585af1c7e0c860e45c803b78b7",
+       "spent_time": "2011-06-19 11:07"
+      }
+     ]
+    },
+    {
+     "txid": "66ac54c1a3196e839c32c7700fbd91ee37b1ed4a53332e491bf5ddcd3901d0b1",
+     "block": 2915,
+     "time": "2009-02-03 23:04",
+     "inputs": [
+      {
+       "txid": "4b96658d39f7fd4241442e6dc9877c8ee0fe0d82477e6014e1681d1efe052c8d",
+       "vout": 0,
+       "value": 50.0,
+       "block": 2754,
+       "time": "2009-02-02 18:21",
+       "type": "p2pkh",
+       "address": "18jANvQ6AuVGJnea4EhmXiAf6bHR5qKjPB",
+       "pubkey": null,
+       "coinbase": false,
+       "from": [
+        {
+         "txid": "0030800bdbc219ac7089af0798459a209446750f7322a212b496bdfe842184cd",
+         "vout": 0,
+         "value": 50.0,
+         "block": 688,
+         "time": "2009-01-16 09:40",
+         "type": "p2pk",
+         "address": null,
+         "pubkey": "045e2fe4e8b458a8fc3c75b781bcfba7f119390490cb8eeced31008ee76e4318be9e9d619fb3f419a2db7996dbcbc1565211ec426c7b4475faa40ecca032337fa5",
+         "coinbase": true,
+         "from": []
+        }
+       ]
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 19.01,
+       "type": "p2pkh",
+       "address": "1CHE5JRfc5mr8ZtVUP7nnsS5HC4bWcXoc6",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "2fb22dac6391ab9e4f5de68f9e786dfe8da74b4285495845d2bf3937075e3004",
+       "spent_time": "2011-06-12 09:45"
+      },
+      {
+       "n": 1,
+       "value": 30.99,
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04f9f7d18f6262010cd24bc8414bbd15a61396ef817bc7f3c64a200db3c9aec9f4bbf891b7e520386862f0c17aae7d0bdb65d005e19295bdf1aef6834ddd36edc8",
+       "spent": false,
+       "spent_by": null,
+       "spent_time": null
+      }
+     ]
+    }
+   ],
+   "later_txs": 6
+  },
+  {
+   "address": "1GtkM4wviwohP192tec9g83hd9X5qtbk9j",
+   "owner": "satoshi",
+   "basis": "He gave it to Nicholas Bohm on 3 February 2009: \"Sure, it's 1GtkM4w...\"",
+   "tx_count": 2,
+   "received": 19.00001761,
+   "spent": 0.0,
+   "balance": 19.00001761,
+   "window": [
+    "2009-01-01",
+    "2010-12-31"
+   ],
+   "early": [
+    {
+     "txid": "d85a3b216f8d8fb27c83d340649966e0b1ae3124bcd8373ffb6284dd775c49e8",
+     "block": 2914,
+     "time": "2009-02-03 22:55",
+     "inputs": [
+      {
+       "txid": "0346da4634e1d9a66f9cd107f05f828285455c3bfba72b223f808ef01ecaabb3",
+       "vout": 0,
+       "value": 50.0,
+       "block": 1285,
+       "time": "2009-01-21 18:51",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04e7218ae15f02b6a93dad227137f184b4e7834ff7a37c43e254395b60856d229aaeb57325f52bddd832d577ef22218264d942f4aa9451f459a2f0259c93fbf77a",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 19.0,
+       "type": "p2pkh",
+       "address": "1GtkM4wviwohP192tec9g83hd9X5qtbk9j",
+       "pubkey": null,
+       "spent": false,
+       "spent_by": null,
+       "spent_time": null
+      },
+      {
+       "n": 1,
+       "value": 31.0,
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04e7218ae15f02b6a93dad227137f184b4e7834ff7a37c43e254395b60856d229aaeb57325f52bddd832d577ef22218264d942f4aa9451f459a2f0259c93fbf77a",
+       "spent": true,
+       "spent_by": "5df47f5a3e0996e5b13cf5edc650b1b51d07c89176524ac858672168337a3afa",
+       "spent_time": "2011-06-18 10:29"
+      }
+     ]
+    }
+   ],
+   "later_txs": 1
+  },
+  {
+   "address": "1PhUXucRd8FzQved2KGK3g1eKfTHPGjgFu",
+   "owner": "satoshi",
+   "basis": "He gave it to Mike Hearn on 14 April 2009: \"If you send to 1PhUXuc...\"",
+   "tx_count": 14,
+   "received": 82.51686573,
+   "spent": 32.51,
+   "balance": 50.00686573,
+   "window": [
+    "2009-01-01",
+    "2010-12-31"
+   ],
+   "early": [
+    {
+     "txid": "ed7eec75f884fbc0539178fb16b4101f6619ee875efca7cda4a2058268f88514",
+     "block": 11395,
+     "time": "2009-04-18 13:08",
+     "inputs": [
+      {
+       "txid": "11505f53822f372f1980464f1df6a6c3ca6e4fe699ad5c175e6a23c69d88532d",
+       "vout": 0,
+       "value": 50.0,
+       "block": 11157,
+       "time": "2009-04-16 13:04",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0402247b23c5dfa2efd1009b2cb6dea1093b323a0ea991b61d168bdf9743967e4cfe472ed1e7ce5fa9b0eade6346958a834409d9984063fe502adccaa60a27b562",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 32.51,
+       "type": "p2pkh",
+       "address": "1PhUXucRd8FzQved2KGK3g1eKfTHPGjgFu",
+       "pubkey": null,
+       "spent": true,
+       "spent_by": "6a679898780f5d99f0ffa12573b855e0dc470956406eb8b82690b688fa19200f",
+       "spent_time": "2009-04-18 15:55"
+      },
+      {
+       "n": 1,
+       "value": 17.49,
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0402247b23c5dfa2efd1009b2cb6dea1093b323a0ea991b61d168bdf9743967e4cfe472ed1e7ce5fa9b0eade6346958a834409d9984063fe502adccaa60a27b562",
+       "spent": false,
+       "spent_by": null,
+       "spent_time": null
+      }
+     ]
+    },
+    {
+     "txid": "6a679898780f5d99f0ffa12573b855e0dc470956406eb8b82690b688fa19200f",
+     "block": 11408,
+     "time": "2009-04-18 15:55",
+     "inputs": [
+      {
+       "txid": "ed7eec75f884fbc0539178fb16b4101f6619ee875efca7cda4a2058268f88514",
+       "vout": 0,
+       "value": 32.51,
+       "block": 11395,
+       "time": "2009-04-18 13:08",
+       "type": "p2pkh",
+       "address": "1PhUXucRd8FzQved2KGK3g1eKfTHPGjgFu",
+       "pubkey": null,
+       "coinbase": false,
+       "from": [
+        {
+         "txid": "11505f53822f372f1980464f1df6a6c3ca6e4fe699ad5c175e6a23c69d88532d",
+         "vout": 0,
+         "value": 50.0,
+         "block": 11157,
+         "time": "2009-04-16 13:04",
+         "type": "p2pk",
+         "address": null,
+         "pubkey": "0402247b23c5dfa2efd1009b2cb6dea1093b323a0ea991b61d168bdf9743967e4cfe472ed1e7ce5fa9b0eade6346958a834409d9984063fe502adccaa60a27b562",
+         "coinbase": true,
+         "from": []
+        }
+       ]
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 32.51,
+       "type": "p2pkh",
+       "address": "1JuEjh9znXwqsy5RrnKqgzqY4Ldg7rnj5n",
+       "pubkey": null,
+       "spent": false,
+       "spent_by": null,
+       "spent_time": null
+      }
+     ]
+    },
+    {
+     "txid": "2c230fa752edc2291e7b1d77deaaaaff907ef07f1d8f4fc879c77096e763b17f",
+     "block": 11426,
+     "time": "2009-04-18 19:34",
+     "inputs": [
+      {
+       "txid": "59714bebdb6c8db313d89f46ec050574d3e4d499b2375cb4dcb1cc14088f4588",
+       "vout": 0,
+       "value": 50.0,
+       "block": 11173,
+       "time": "2009-04-16 16:33",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "04efa0b18f692c2f52d95b4e5797cb2d178b8f2f3292d321d559f3e5bac63b08bf55c2adde28f901eca9c18483a7b7845177d6b081d7e6f198407f61539bf9adfd",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 50.0,
+       "type": "p2pkh",
+       "address": "1PhUXucRd8FzQved2KGK3g1eKfTHPGjgFu",
+       "pubkey": null,
+       "spent": false,
+       "spent_by": null,
+       "spent_time": null
+      }
+     ]
+    }
+   ],
+   "later_txs": 11
+  },
+  {
+   "address": "1JuEjh9znXwqsy5RrnKqgzqY4Ldg7rnj5n",
+   "owner": "Mike Hearn",
+   "basis": "Hearn, 18 April 2009: \"I sent you 32.51 coins, my bitcoin address is 1JuEjh9...\"",
+   "tx_count": 9,
+   "received": 82.51004952,
+   "spent": 0.0,
+   "balance": 82.51004952,
+   "window": [
+    "2009-04-01",
+    "2009-06-30"
+   ],
+   "early": [
+    {
+     "txid": "ea84d39ef6f7b3b23fbf899e11a9bb18478a19413579a69f3005359da7a62c49",
+     "block": 11408,
+     "time": "2009-04-18 15:55",
+     "inputs": [
+      {
+       "txid": "000d50bc8ed090e7d07ac8a4807d3483c7df47661f3e1dc156593e2781645bfd",
+       "vout": 0,
+       "value": 50.0,
+       "block": 5326,
+       "time": "2009-02-23 10:05",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "043c61e73fd7c59761b531306a8420a078f3d37735a55bd6aaf14c743ad7cfa2f10a756067bbbe2dd9a181909ab5fea960c448ecb2e5d6d4618dd60a3131ba9e4b",
+       "coinbase": true,
+       "from": []
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 50.0,
+       "type": "p2pkh",
+       "address": "1JuEjh9znXwqsy5RrnKqgzqY4Ldg7rnj5n",
+       "pubkey": null,
+       "spent": false,
+       "spent_by": null,
+       "spent_time": null
+      }
+     ]
+    },
+    {
+     "txid": "6a679898780f5d99f0ffa12573b855e0dc470956406eb8b82690b688fa19200f",
+     "block": 11408,
+     "time": "2009-04-18 15:55",
+     "inputs": [
+      {
+       "txid": "ed7eec75f884fbc0539178fb16b4101f6619ee875efca7cda4a2058268f88514",
+       "vout": 0,
+       "value": 32.51,
+       "block": 11395,
+       "time": "2009-04-18 13:08",
+       "type": "p2pkh",
+       "address": "1PhUXucRd8FzQved2KGK3g1eKfTHPGjgFu",
+       "pubkey": null,
+       "coinbase": false,
+       "from": [
+        {
+         "txid": "11505f53822f372f1980464f1df6a6c3ca6e4fe699ad5c175e6a23c69d88532d",
+         "vout": 0,
+         "value": 50.0,
+         "block": 11157,
+         "time": "2009-04-16 13:04",
+         "type": "p2pk",
+         "address": null,
+         "pubkey": "0402247b23c5dfa2efd1009b2cb6dea1093b323a0ea991b61d168bdf9743967e4cfe472ed1e7ce5fa9b0eade6346958a834409d9984063fe502adccaa60a27b562",
+         "coinbase": true,
+         "from": []
+        }
+       ]
+      }
+     ],
+     "coinbase": false,
+     "outputs": [
+      {
+       "n": 0,
+       "value": 32.51,
+       "type": "p2pkh",
+       "address": "1JuEjh9znXwqsy5RrnKqgzqY4Ldg7rnj5n",
+       "pubkey": null,
+       "spent": false,
+       "spent_by": null,
+       "spent_time": null
+      }
+     ]
+    }
+   ],
+   "later_txs": 7
+  },
+  {
+   "address": "1auaDZCFYqaGx4FKS5WenNfurk2SkoDu4h",
+   "owner": "unknown",
+   "basis": "Used by Satoshi as an example address in a forum post, June 2010",
+   "invalid": true
+  }
+ ],
+ "first_tx": {
+  "txid": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16",
+  "block": 170,
+  "time": "2009-01-12 03:30",
+  "inputs": [
+   {
+    "txid": "0437cd7f8525ceed2324359c2d0ba26006d92d856a9c20fa0241106ee5a597c9",
+    "vout": 0,
+    "value": 50.0,
+    "block": 9,
+    "time": "2009-01-09 03:54",
+    "type": "p2pk",
+    "address": null,
+    "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+    "coinbase": true,
+    "from": []
+   }
+  ],
+  "coinbase": false,
+  "outputs": [
+   {
+    "n": 0,
+    "value": 10.0,
+    "type": "p2pk",
+    "address": null,
+    "pubkey": "04ae1a62fe09c5f51b13905f07f06b99a2f7159b2225f374cd378d71302fa28414e7aab37397f554a7df5f142c21c1b7303b8a0626f1baded5c72a704f7e6cd84c",
+    "spent": true,
+    "spent_by": "ea44e97271691990157559d0bdd9959e02790c34db6c006d779e82fa5aee708e",
+    "spent_time": "2010-11-16 20:39"
+   },
+   {
+    "n": 1,
+    "value": 40.0,
+    "type": "p2pk",
+    "address": null,
+    "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+    "spent": true,
+    "spent_by": "a16f3ce4dd5deb92d98ef5cf8afeaf0775ebca408f708b2146c4fb42b41e14be",
+    "spent_time": "2009-01-12 06:02"
+   }
+  ]
+ },
+ "first_tx_change_chain": [
+  {
+   "txid": "a16f3ce4dd5deb92d98ef5cf8afeaf0775ebca408f708b2146c4fb42b41e14be",
+   "block": 181,
+   "time": "2009-01-12 06:02",
+   "inputs": [
+    {
+     "txid": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16",
+     "vout": 1,
+     "value": 40.0,
+     "block": 170,
+     "time": "2009-01-12 03:30",
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "coinbase": false,
+     "from": [
+      {
+       "txid": "0437cd7f8525ceed2324359c2d0ba26006d92d856a9c20fa0241106ee5a597c9",
+       "vout": 0,
+       "value": 50.0,
+       "block": 9,
+       "time": "2009-01-09 03:54",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+       "coinbase": true,
+       "from": []
+      }
+     ]
+    }
+   ],
+   "coinbase": false,
+   "outputs": [
+    {
+     "n": 0,
+     "value": 10.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "04b5abd412d4341b45056d3e376cd446eca43fa871b51961330deebd84423e740daa520690e1d9e074654c59ff87b408db903649623e86f1ca5412786f61ade2bf",
+     "spent": false,
+     "spent_by": null,
+     "spent_time": null
+    },
+    {
+     "n": 1,
+     "value": 30.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "spent": true,
+     "spent_by": "591e91f809d716912ca1d4a9295e70c3e78bab077683f79350f101da64588073",
+     "spent_time": "2009-01-12 06:12"
+    }
+   ]
+  },
+  {
+   "txid": "591e91f809d716912ca1d4a9295e70c3e78bab077683f79350f101da64588073",
+   "block": 182,
+   "time": "2009-01-12 06:12",
+   "inputs": [
+    {
+     "txid": "a16f3ce4dd5deb92d98ef5cf8afeaf0775ebca408f708b2146c4fb42b41e14be",
+     "vout": 1,
+     "value": 30.0,
+     "block": 181,
+     "time": "2009-01-12 06:02",
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "coinbase": false,
+     "from": [
+      {
+       "txid": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16",
+       "vout": 1,
+       "value": 40.0,
+       "block": 170,
+       "time": "2009-01-12 03:30",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+       "coinbase": false,
+       "from": [
+        {
+         "txid": "0437cd7f8525ceed2324359c2d0ba26006d92d856a9c20fa0241106ee5a597c9",
+         "vout": 0,
+         "value": 50.0,
+         "block": 9,
+         "time": "2009-01-09 03:54",
+         "type": "p2pk",
+         "address": null,
+         "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+         "coinbase": true,
+         "from": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "coinbase": false,
+   "outputs": [
+    {
+     "n": 0,
+     "value": 1.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0401518fa1d1e1e3e162852d68d9be1c0abad5e3d6297ec95f1f91b909dc1afe616d6876f92918451ca387c4387609ae1a895007096195a824baf9c38ea98c09c3",
+     "spent": true,
+     "spent_by": "298ca2045d174f8a158961806ffc4ef96fad02d71a6b84d9fa0491813a776160",
+     "spent_time": "2009-01-12 14:21"
+    },
+    {
+     "n": 1,
+     "value": 29.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "spent": true,
+     "spent_by": "12b5633bad1f9c167d523ad1aa1947b2732a865bf5414eab2f9e5ae5d5c191ba",
+     "spent_time": "2009-01-12 06:34"
+    }
+   ]
+  },
+  {
+   "txid": "12b5633bad1f9c167d523ad1aa1947b2732a865bf5414eab2f9e5ae5d5c191ba",
+   "block": 183,
+   "time": "2009-01-12 06:34",
+   "inputs": [
+    {
+     "txid": "591e91f809d716912ca1d4a9295e70c3e78bab077683f79350f101da64588073",
+     "vout": 1,
+     "value": 29.0,
+     "block": 182,
+     "time": "2009-01-12 06:12",
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "coinbase": false,
+     "from": [
+      {
+       "txid": "a16f3ce4dd5deb92d98ef5cf8afeaf0775ebca408f708b2146c4fb42b41e14be",
+       "vout": 1,
+       "value": 30.0,
+       "block": 181,
+       "time": "2009-01-12 06:02",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+       "coinbase": false,
+       "from": [
+        {
+         "txid": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16",
+         "vout": 1,
+         "value": 40.0,
+         "block": 170,
+         "time": "2009-01-12 03:30",
+         "type": "p2pk",
+         "address": null,
+         "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+         "coinbase": false,
+         "from": [
+          {
+           "txid": "0437cd7f8525ceed2324359c2d0ba26006d92d856a9c20fa0241106ee5a597c9",
+           "vout": 0,
+           "value": 50.0,
+           "block": 9,
+           "time": "2009-01-09 03:54",
+           "type": "p2pk",
+           "address": null,
+           "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+           "coinbase": true,
+           "from": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "coinbase": false,
+   "outputs": [
+    {
+     "n": 0,
+     "value": 1.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "04baa9d36653155627c740b3409a734d4eaf5dcca9fb4f736622ee18efcf0aec2b758b2ec40db18fbae708f691edb2d4a2a3775eb413d16e2e3c0f8d4c69119fd1",
+     "spent": true,
+     "spent_by": "4385fcf8b14497d0659adccfe06ae7e38e0b5dc95ff8a13d7c62035994a0cd79",
+     "spent_time": "2009-01-12 07:16"
+    },
+    {
+     "n": 1,
+     "value": 28.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "spent": true,
+     "spent_by": "828ef3b079f9c23829c56fe86e85b4a69d9e06e5b54ea597eef5fb3ffef509fe",
+     "spent_time": "2009-01-12 20:04"
+    }
+   ]
+  },
+  {
+   "txid": "828ef3b079f9c23829c56fe86e85b4a69d9e06e5b54ea597eef5fb3ffef509fe",
+   "block": 248,
+   "time": "2009-01-12 20:04",
+   "inputs": [
+    {
+     "txid": "12b5633bad1f9c167d523ad1aa1947b2732a865bf5414eab2f9e5ae5d5c191ba",
+     "vout": 1,
+     "value": 28.0,
+     "block": 183,
+     "time": "2009-01-12 06:34",
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "coinbase": false,
+     "from": [
+      {
+       "txid": "591e91f809d716912ca1d4a9295e70c3e78bab077683f79350f101da64588073",
+       "vout": 1,
+       "value": 29.0,
+       "block": 182,
+       "time": "2009-01-12 06:12",
+       "type": "p2pk",
+       "address": null,
+       "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+       "coinbase": false,
+       "from": [
+        {
+         "txid": "a16f3ce4dd5deb92d98ef5cf8afeaf0775ebca408f708b2146c4fb42b41e14be",
+         "vout": 1,
+         "value": 30.0,
+         "block": 181,
+         "time": "2009-01-12 06:02",
+         "type": "p2pk",
+         "address": null,
+         "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+         "coinbase": false,
+         "from": [
+          {
+           "txid": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16",
+           "vout": 1,
+           "value": 40.0,
+           "block": 170,
+           "time": "2009-01-12 03:30",
+           "type": "p2pk",
+           "address": null,
+           "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+           "coinbase": false,
+           "from": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "coinbase": false,
+   "outputs": [
+    {
+     "n": 0,
+     "value": 10.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "04bed827d37474beffb37efe533701ac1f7c600957a4487be8b371346f016826ee6f57ba30d88a472a0e4ecd2f07599a795f1f01de78d791b382e65ee1c58b4508",
+     "spent": true,
+     "spent_by": "a3b0e9e7cddbbe78270fa4182a7675ff00b92872d8df7d14265a2b1e379a9d33",
+     "spent_time": "2009-01-14 20:40"
+    },
+    {
+     "n": 1,
+     "value": 18.0,
+     "type": "p2pk",
+     "address": null,
+     "pubkey": "0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3",
+     "spent": false,
+     "spent_by": null,
+     "spent_time": null
+    }
+   ]
+  }
+ ],
+ "senders": {
+  "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16": [
+   "satoshi",
+   "First transaction: 10 BTC to Hal Finney, 12 January 2009"
+  ],
+  "7d73200eac9b66ea105fe63378c69f5d68663f925297117ed178deaddb6fc3d5": [
+   "satoshi",
+   "100 BTC to Nicholas Bohm, 1 February 2009 (\"I sent a transfer to your Bitcoin address\")"
+  ],
+  "66ac54c1a3196e839c32c7700fbd91ee37b1ed4a53332e491bf5ddcd3901d0b1": [
+   "satoshi",
+   "19.01 BTC back to Nicholas Bohm, 3 February 2009 (\"I'll send back +0.01\")"
+  ],
+  "ea84d39ef6f7b3b2": [
+   "satoshi",
+   "50 BTC to Mike Hearn, 18 April 2009 (\"I sent back 32.51 and 50.00\")"
+  ],
+  "d85a3b216f8d8fb27c83d340649966e0b1ae3124bcd8373ffb6284dd775c49e8": [
+   "Nicholas Bohm",
+   "19 BTC from Bohm to Satoshi, 3 February 2009"
+  ],
+  "ed7eec75f884fbc0": [
+   "Mike Hearn",
+   "32.51 BTC from Hearn to Satoshi, 18 April 2009 (\"I sent you 32.51 coins\")"
+  ],
+  "2c230fa752edc229": [
+   "Mike Hearn",
+   "50 BTC from Hearn to Satoshi, 18 April 2009 (\"I sent you back 50\")"
+  ],
+  "6f7cf9580f1c2dfb": [
+   "Dustin Trammell",
+   "Trammell moving his own coins from work to home, January 2009 (\"I sent myself 100.00\")"
+  ],
+  "90ff15e5a8059397": [
+   "Dustin Trammell",
+   "Trammell moving his own coins to the same address, January 2009"
+  ],
+  "59bf8acbc9d60dfa": [
+   "Dustin Trammell",
+   "Trammell moving his own coins to the same address, January 2009"
+  ],
+  "8ed5a0af151cdbc8": [
+   "Dustin Trammell",
+   "Trammell moving his own coins to the same address, January 2009"
+  ],
+  "5559270f3e12c0b9": [
+   "Dustin Trammell",
+   "Trammell moving his own coins to the same address, January 2009"
+  ],
+  "0da3014156ed70f8": [
+   "Dustin Trammell",
+   "Trammell moving his own coins to the same address, January 2009"
+  ]
+ }
+}

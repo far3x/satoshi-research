@@ -44,7 +44,7 @@ Every message by Satoshi Nakamoto that is public and can be traced to a source: 
 ## How to read the entries
 
 - **Numbering.** `#0001` is the earliest message by Satoshi. Numbers follow time, across all channels. If a new message is found and added, later numbers shift, so quote the date and source along with the number.
-- **Dates.** UTC when the source gives a full timestamp (785 of 804). `~` marks a time converted from the recipient's clock (Hal Finney's emails, US Pacific). `local*` marks a time shown on the recipient's clock with no known timezone (Mike Hearn, Wei Dai, Jon Matonis).
+- **Dates.** UTC when the source gives a full timestamp (801 of 804). `~` marks a time converted from the recipient's clock (Hal Finney's emails, US Pacific). `local*` marks a time shown on the recipient's clock with no known timezone (Mike Hearn, Wei Dai, Jon Matonis).
 - **Date as recorded** is the raw string from the source. For emails written in his own mail program it includes the clock offset of his computer. See [`../02-facts/measured-from-corpus.md`](../02-facts/measured-from-corpus.md).
 - **Text** is not edited. Emails are shown in a fixed-width block exactly as archived. Forum posts are converted from the forum HTML: quotes of other users become `>` blocks and are not his words.
 - **Local source** points to the untouched file under `raw/` that the entry was parsed from.

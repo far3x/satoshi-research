@@ -19,6 +19,7 @@ Nothing under `raw/` is edited. The message files in `01-messages/` are generate
 | `raw/registry/` | Public registry records (RDAP) for `bitcoin.org`, `bitcoin.net` and his mail providers' domains, and SourceForge's public record for the `bitcoin` project | <https://rdap.org/domain/bitcoin.org> (same pattern for the others), <https://sourceforge.net/rest/p/bitcoin> | fetched 2026-12-05 |
 | `raw/copa-trial-mirror/` | `bohm-exhibit-nb1.json`: the 64 emails in exhibit NB1 to Nicholas Bohm's witness statement (COPA v Wright), cleaned by `scripts/prepare_bohm.py` (duplicates, print footers and his signature block with home address removed) | <https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw>, a third-party text extraction of the trial bundle | dataset last modified 2024-07-08, fetched 2026-12-05 |
 | `raw/chain/` | Blockstream explorer responses for the February 2009 transfers with Bohm, and the published list of blocks attributed to the Satoshi miner | <https://blockstream.info/api/>, <https://github.com/bensig/patoshi-addresses> | fetched 2026-12-05 |
+| `raw/chain/blockchair-blocks/` | One file per day, 3 January 2009 to 30 June 2010, with every block's height, time, nonce and reward-transaction data | <https://gz.blockchair.com/bitcoin/blocks/> (Blockchair database dumps) | fetched 2026-12-05 |
 | `raw/artifacts/` | Primary files saved while documenting artifacts (see `04-artifacts/`) | listed per file in `04-artifacts/` | fetched 2026-12-05 |
 
 The table of every file in `raw/lugaxker-nakamoto-archive/src/` with its hash and origin is in
