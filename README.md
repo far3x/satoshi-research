@@ -99,7 +99,9 @@ satoshi-research/
    published emails include his 2010 postal address and some old site passwords (he says they are no longer valid).
    Our generated copies leave the address out; his original file under `raw/` is kept as he published it.
    Nicholas Bohm's court exhibit carries his home address and phone numbers in every signature; the copy under
-   `raw/copa-trial-mirror/` has those blocks removed and the full download is not kept here.
+   `raw/copa-trial-mirror/` has those blocks removed and the full download is not kept here. He also posted with
+   that signature on the public bitcoin-list in 2009, so it is present in the two third-party list archives under
+   `raw/`, which are kept byte for byte. None of it appears in `01-messages/`, `data/` or any file we wrote.
 4. **Record, do not accuse.** `05-candidates/` lists what others have claimed. Any comparison we make ourselves is
    written up as similarity, not identity. A wrong name hurts a real person, as it did in 2014.
 5. **Raw stays raw.** Files under `raw/` are never edited. Everything in `01-messages/` and `data/` is generated from

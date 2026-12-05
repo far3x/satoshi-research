@@ -22,7 +22,10 @@ for off in (0, 100, 200):
     rows += [r['row'] for r in json.load(open('%s/rows-%d.json' % (SRC, off), encoding='utf-8'))['rows']]
 docs = [r for r in rows if r['folder name'].startswith('Nicholas Bohm Witness Statement - Exhibit')]
 
-PRIVATE = re.compile(r'Salkyns|Great Can.?.?eld|Bishop.s Stor|CM22|^\s*Phone\s+0\d|^\s*Mobile\s+0\d|PGP public key ID: 0x899DD7FF|^\s*5248 1320')
+# A signature block is found by its shape, so that no part of the address has to be written in this script:
+# a line holding only "--", followed within a few lines by phone numbers or a key fingerprint.
+SIG_TAIL = re.compile(r'^\s*(Phone|Mobile)\b|PGP public key ID|^\s*[0-9A-F]{4}( [0-9A-F]{4}){3,}')
+PHONE = re.compile(r'\(\+44 \d{4} \d{6}\)|\b0\d{4} \d{6}\b')
 LIG = {'\ufb01': 'fi', '\ufb00': 'ff', '\ufb02': 'fl', '\ufb03': 'ffi', '\ufb04': 'ffl'}
 
 seen = {}
@@ -50,17 +53,21 @@ for r in sorted(docs, key=lambda r: r['file name']):
     # page footer: "<subject> mailbox:///...\n<n> of <m> dd/mm/yyyy, hh:mm"
     body = re.sub(r'(?:%s)? ?mailbox:///\S*\s*\n\d+ of \d+ \d\d/\d\d/\d{4}, \d\d:\d\d\n?' % re.escape(hdr.get('subject', '\x00')), '\n', body)
     body = re.sub(r'[^\n]*mailbox:///\S*\s*\n\d+ of \d+ \d\d/\d\d/\d{4}, \d\d:\d\d\n?', '\n', body)
-    out, cut = [], False
-    for ln in body.split('\n'):
-        if PRIVATE.search(ln):
-            if not cut:
-                if out and out[-1].strip() in ('--', '-- '):
-                    out.pop()
+    L = body.split('\n')
+    out, i = [], 0
+    while i < len(L):
+        if L[i].strip() == '--':
+            j, last = i + 1, None
+            while j < len(L) and j <= i + 8 and L[j].strip():
+                if SIG_TAIL.search(L[j]) or PHONE.search(L[j]):
+                    last = j
+                j += 1
+            if last is not None:
                 out.append('[signature block removed: home address, phone numbers, key fingerprint]')
-            cut = True
-            continue
-        cut = False
-        out.append(ln)
+                i = last + 1
+                continue
+        out.append(L[i])
+        i += 1
     body = '\n'.join(out).strip('\n')
     seen[key] = {'file': r['file name'], 'date8': m.group(1), 'id': m.group(3), 'subject': hdr.get('subject', ''),
                  'from': hdr.get('from', ''), 'to': hdr.get('to', ''), 'cc': hdr.get('cc', ''),
@@ -71,16 +78,14 @@ meta = {
     'what': 'Emails in exhibit NB1 to the witness statement of Nicholas Bohm, COPA v Wright (UK High Court, 2024)',
     'origin': 'https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw (third-party text extraction of the trial bundle PDFs)',
     'fetched': '2026-12-05',
-    'changes': 'duplicates dropped; print footers removed; f-ligature characters expanded; Bohm signature block removed '
-               '(home address, phone numbers, key fingerprint). Characters lost by the PDF extraction are left as U+FFFD.',
+    'changes': 'duplicates dropped; print footers removed; f-ligature characters expanded; doubled backslashes halved; '
+               'Bohm signature block removed (home address, phone numbers, key fingerprint). '
+               'Characters lost by the PDF extraction are left as U+FFFD.',
     'emails': items,
 }
 with open(ROOT + '/raw/copa-trial-mirror/bohm-exhibit-nb1.json', 'w', encoding='utf-8', newline='\n') as fh:
     json.dump(meta, fh, ensure_ascii=False, indent=1)
-leak = [d['file'] for d in items if re.search(r'CM22|Salkyns|01279|07715|899DD7FF', d['body'])]
+leak = [d['file'] for d in items if PHONE.search(d['body']) or 'PGP public key ID' in d['body']]
 print('emails kept', len(items), '| from satoshi', sum(1 for d in items if 'satoshi' in d['from'].lower()),
       '| to or cc list', sum(1 for d in items if 'bitcoin-list' in (d['to'] + d['cc']).lower()),
-      '| personal markers left', len(leak), leak[:3])
-for d in items:
-    if 'satoshi' in d['from'].lower():
-        print(d['date8'], d['date_display'], '|', d['from'][:34], '| cc', d['cc'][:22], '|', d['subject'][:44], '|', len(d['body']))
+      '| signature lines left', len(leak), leak[:3])

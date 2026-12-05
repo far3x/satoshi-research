@@ -2,7 +2,7 @@
  "what": "Emails in exhibit NB1 to the witness statement of Nicholas Bohm, COPA v Wright (UK High Court, 2024)",
  "origin": "https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw (third-party text extraction of the trial bundle PDFs)",
  "fetched": "2026-12-05",
- "changes": "duplicates dropped; print footers removed; f-ligature characters expanded; Bohm signature block removed (home address, phone numbers, key fingerprint). Characters lost by the PDF extraction are left as U+FFFD.",
+ "changes": "duplicates dropped; print footers removed; f-ligature characters expanded; doubled backslashes halved; Bohm signature block removed (home address, phone numbers, key fingerprint). Characters lost by the PDF extraction are left as U+FFFD.",
  "emails": [
   {
    "file": "20090125-Problems-60394(75056972.1).pdf",
