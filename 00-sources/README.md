@@ -14,6 +14,8 @@ Nothing under `raw/` is edited. The message files in `01-messages/` are generate
 | `raw/nakamoto-institute/` | `emails.json`, `forum_posts.json` and thread lists behind "The Complete Satoshi", plus his PGP public key | <https://github.com/NakamotoInstitute/nakamotoinstitute.org> (site: <https://satoshi.nakamotoinstitute.org/>) | commit `602fb8c658171d47f58670f6da1c5816a4efe736`, 2026-12-04 |
 | `raw/lugaxker-nakamoto-archive/` | Community archive of his writings and productions: original source files (`src/`) with SHA256 and origin URL for each, and transcriptions (`doc/`) | <https://github.com/lugaxker/nakamoto-archive> | commit `8405b13482ae1a1bc55d6fe5bb3a5f2f46a58ffc`, 2026-09-03 |
 | `raw/bitcointalk/` | His BitcoinTalk profile page and the forum's 27 "show posts" pages for user 3, saved 2026-12-05, plus `listed_posts.json` (the 539 post IDs and boards parsed from them) | <https://bitcointalk.org/index.php?action=profile;u=3> | fetched 2026-12-05 |
+| `raw/extra/` | The two disputed 2015 emails to the bitcoin-dev list, as raw messages with all headers | <https://mirror.b10c.me/lists/bitcoindev/> (public mirror of the list) | fetched 2026-12-05 |
+| `raw/wayback-sourceforge/` | Four 2009 captures of the old project site and wiki, plus the Wayback Machine index listing for `bitcoin.sourceforge.net` | <https://web.archive.org/web/2009*/bitcoin.sourceforge.net*> | fetched 2026-12-05 |
 | `raw/artifacts/` | Primary files saved while documenting artifacts (see `04-artifacts/`) | listed per file in `04-artifacts/` | fetched 2026-12-05 |
 
 The table of every file in `raw/lugaxker-nakamoto-archive/src/` with its hash and origin is in

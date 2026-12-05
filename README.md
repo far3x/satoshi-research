@@ -60,6 +60,7 @@ satoshi-research/
 │   ├── lugaxker-nakamoto-archive/  community archive: original files with hashes, plus transcriptions
 │   ├── bitcointalk/             his profile page and the forum's own list of his posts, saved 2026-12-05
 │   ├── extra/                   the two 2015 mailing list emails in raw form
+│   ├── wayback-sourceforge/     2009 captures of the old project site and wiki
 │   └── artifacts/               primary files saved for 04-artifacts
 └── scripts/
     ├── build_corpus.py          raw/ -> 01-messages/ and data/

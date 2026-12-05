@@ -1,0 +1,29 @@
+20090511173000 http://bitcoin.sourceforge.net:80/ 200
+20110530185742 http://bitcoin.sourceforge.net/?page_id=5 200
+20110623010047 http://bitcoin.sourceforge.net/?page_id=8 200
+20130622070643 http://bitcoin.sourceforge.net/bitcoin.pdf 200
+20251008170208 https://bitcoin.sourceforge.net/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=9883cc9cbf1ae5fb 200
+20241210164643 https://bitcoin.sourceforge.net/cdn-cgi/images/browser-bar.png?1376755637 200
+20241210164643 https://bitcoin.sourceforge.net/cdn-cgi/images/cf-no-screenshot-error.png 200
+20241210164643 https://bitcoin.sourceforge.net/cdn-cgi/styles/cf.errors.css 200
+20110530185435 http://bitcoin.sourceforge.net/favicon.ico 200
+20120114145240 http://bitcoin.sourceforge.net:80/gavinandresen.txt 200
+20120114081153 http://bitcoin.sourceforge.net:80/genjix.gpg 200
+20110530185743 http://bitcoin.sourceforge.net/img/bg-body.png 200
+20110530185744 http://bitcoin.sourceforge.net/img/bg-footer.png 200
+20110530185743 http://bitcoin.sourceforge.net/img/bitcoin-press.png 200
+20110530185743 http://bitcoin.sourceforge.net/img/gavin.png 200
+20110530185743 http://bitcoin.sourceforge.net/img/genjix.png 200
+20110530185744 http://bitcoin.sourceforge.net/img/ico-osx-uni.png 200
+20110530185744 http://bitcoin.sourceforge.net/img/ico-tux.png 200
+20110530185743 http://bitcoin.sourceforge.net/img/ico-win.png 200
+20110530185743 http://bitcoin.sourceforge.net/img/logo.png 200
+20110530185743 http://bitcoin.sourceforge.net/img/martti.png 200
+20120114081158 http://bitcoin.sourceforge.net:80/jgarzik-exmulti.asc 200
+20130709034747 http://bitcoin.sourceforge.net/mmalmi.asc 200
+20100107091109 http://bitcoin.sourceforge.net:80/uploads/bitcoin.pdf 200
+20091207104653 http://bitcoin.sourceforge.net:80/wiki/index.php? 200
+20090621074343 http://bitcoin.sourceforge.net:80/wiki/index.php?page=Bitcoin 200
+20091213212152 http://bitcoin.sourceforge.net:80/wiki/index.php?page=FAQ 200
+
+HTTP 200
