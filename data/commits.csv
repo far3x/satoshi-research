@@ -1,0 +1,383 @@
+rev,author,date_utc,files_changed,message
+1,sirius-m,2009-08-30 03:46:39,48,First commit
+2,sirius-m,2009-08-30 03:50:53,1,Added changelog.txt
+8,sirius-m,2009-09-16 13:26:04,2,No dll's here
+10,sirius-m,2009-09-24 04:09:56,15,tray icon + ask before closing
+11,sirius-m,2009-10-02 10:14:05,4,startup shortcut works
+12,sirius-m,2009-10-03 11:52:21,2,Startup folder shortcut opens the program minimized. Restoring a minimized-to-tray window works correctly.
+13,sirius-m,2009-10-03 17:02:59,1,Added NSIS installer generation script
+14,sirius-m,2009-10-04 11:38:29,6,Fixed the installer script and made the autostart registry based.
+15,s_nakamoto,2009-10-21 01:08:05,20,"flush wallet.dat, multi-proc, reorg options, revert to startup folder shortcut"
+16,sirius-m,2009-10-24 16:50:39,1,Removed autorun regkey creation
+17,s_nakamoto,2009-10-25 04:35:01,4,"fix display of new generated coins, fix assertion in bitcoinminer"
+18,s_nakamoto,2009-10-29 02:52:48,19,"addr relaying fixes, proxy option and privacy patches, detect connect to self, non-final tx locktime changes, fix hide unconfirmed generated"
+19,s_nakamoto,2009-10-29 05:55:56,3,CCriticalSection using wxWidgets instead of Windows OS calls
+20,s_nakamoto,2009-10-29 20:10:46,10,"better wallet.dat flush, consolidated QueryPerformanceCounter, PRI64d printf portability"
+21,sirius-m,2009-10-30 00:45:35,1,setup script removes startup shortcut and runs with highest exec level
+22,s_nakamoto,2009-10-30 00:57:05,1,make CheckDiskSpace portable
+23,sirius-m,2009-10-31 09:11:43,6,Linux alternatives for the Windows headers and PerformanceCounter. Some typedefs and #defines for the Linux build. Fixed GetDataDir.
+24,sirius-m,2009-10-31 09:52:24,1,added wx/stdpaths.h
+25,s_nakamoto,2009-11-01 01:16:51,12,"move debug.log and db.log to data dir, portable GetDataDir, optimize GetBalance, fix repaint bogdown, -addnode and -? switches"
+28,s_nakamoto,2009-11-04 04:58:46,1,renamed build.txt to build-msw.txt
+32,s_nakamoto,2009-11-05 04:41:36,24,"unix build merged in, bitmap resources from xpm instead of rc, better addr relay, better selection of addrs by time last seen for faster connect"
+33,s_nakamoto,2009-11-06 05:50:05,12,"got rid of CheckForShutdown, replaced some thread-unsafe wxWidgets calls, Linux fixes, socket send MSG_NOSIGNAL, bind INADDR_ANY, works reliably on Linux now except if wxMessageBox is used in a thread other than the GUI thread"
+34,s_nakamoto,2009-11-06 18:53:26,7,"UIThreadCall, ThreadSafeMessageBox"
+35,s_nakamoto,2009-11-07 05:05:03,11,"UI tweaks, use BindListenPort to detect instance already running, setsockopt(SO_REUSEADDR) so can bind during TIME_WAIT after exit and restart"
+36,s_nakamoto,2009-11-07 18:51:41,8,"ui tweaks, multiple xpm icon sizes"
+37,s_nakamoto,2009-11-08 04:24:52,5,"Get local host IP on Linux, Shutdown() a little cleaner -- linux-0.1.6-test1 waypoint"
+38,s_nakamoto,2009-11-13 01:23:08,16,"monitor ThreadSocketHandler and terminate and restart if hung, convert _beginthread to CreateThread wrapper, disconnect inactive connections, ping, break up long messages to speed up initial download, better priorities for initiating connections, track how many nodes have requested our blocks and transactions, status #/offline and warning message on unsent blocks, minimize on close as separate option -- linux-test5"
+39,s_nakamoto,2009-11-14 18:04:08,1,misc compile error
+40,s_nakamoto,2009-11-18 19:19:41,23,"bugfix Db::open/close and zombie sockets bugs fix double-close of socket handle,
+keep databases open,
+close db cursors,
+initial block download in batches of 500 blocks,
+fix misc warnings,
+subver linux-test8"
+41,s_nakamoto,2009-11-24 21:04:50,3,minor fix to batched initial download in case requester has more than 500 block non-main branch
+42,s_nakamoto,2009-12-06 00:29:09,3,"fix transaction fee bug in CreateTransaction, higher size cutoff for free transactions in GetMinFee"
+43,s_nakamoto,2009-12-06 00:38:11,1,misc
+44,s_nakamoto,2009-12-11 16:49:21,13,"retry IRC if name in use, 
+resize to fit ubuntu's giant default font, 
+scroll debug.log, 
+pause gen during initial block download"
+45,s_nakamoto,2009-12-11 17:19:51,1,misc
+46,s_nakamoto,2009-12-13 00:13:16,5,"misc exit code, updated setup.nsi"
+47,s_nakamoto,2009-12-13 02:13:43,2,restrict file permissions on linux to the user only
+48,s_nakamoto,2009-12-13 02:34:45,1,misc
+49,s_nakamoto,2009-12-14 02:12:01,5,filter out duplicate getblocks and don't relay inv messages during initial block download -- 0.2 rc2
+51,s_nakamoto,2009-12-17 18:15:50,1,a few header changes for freebsd from madhatter
+52,s_nakamoto,2009-12-17 23:16:27,1,command line switch -noui
+53,s_nakamoto,2010-01-28 00:31:00,11,"simplify AddAddress, 
+readcompactsize limit, 
+fixed a 64-bit compile error in serialize.h, 
+change status ""# blocks"" to ""# confirmations"" and widen the column."
+54,s_nakamoto,2010-01-28 21:49:20,8,"now compiles on 64-bit Ubuntu Karmic with wxWidgets-2.9.0,
+fixes for wxWidgets-2.9.0, 
+added superfluous GetEventHandler()'s, 
+there's still a bug on wx2.9.0 that the status number is mashed up for some reason otherwise seems to run fine"
+55,s_nakamoto,2010-02-03 22:58:40,12,"update fSpent flag on wallet transactions if they're seen spent in case copy of wallet.dat was used elsewhere or restored from backup, 
+better error dialog box if try to spend already spent coins, 
+got rid of unused notebook with only one tab on main dialog, 
+nicer looking About dialog, 
+resize About dialog better on linux"
+56,sirius-m,2010-02-04 15:31:46,7,"Added some basic IPC functionality using wxServer, wxClient and wxConnection.
+Added the -blockamount command line option for an example of usage."
+57,s_nakamoto,2010-02-10 19:33:04,7,"revert revision 56, going in different direction with boost::asio and JSON-RPC"
+58,s_nakamoto,2010-02-10 19:41:22,14,"JSON Spirit library from http://www.codeproject.com/KB/recipes/JSON_Spirit.aspx, MIT license"
+59,s_nakamoto,2010-02-10 19:46:04,1,"better error message in check_type(), tell the types by name instead of by number"
+60,s_nakamoto,2010-02-12 20:38:44,23,"command line and JSON-RPC first draft, requires Boost 1.35 or higher for boost::asio, 
+added SetBitcoinAddress and GetBitcoinAddress methods on CScript, 
+critsect interlocks around mapAddressBook, 
+added some random delays in tx broadcast to improve privacy, 
+now compiles with MSVC 8.0"
+61,s_nakamoto,2010-02-13 02:09:07,1,updated build-unix.txt
+62,s_nakamoto,2010-02-14 00:08:27,6,Workaround for bug on wxWidgets 2.9.0 Ubuntu 9.10 64-bit where first character of the hidden columns were displayed so status column had three numbers overprinted.  Fixed by adding a leading space to the hidden columns.  64-bit compile with wxWidgets 2.9.0 seems to be fully working normally now.
+63,s_nakamoto,2010-02-14 22:27:13,5,renamed a few rpc methods
+64,s_nakamoto,2010-02-15 04:03:07,18,"strip out unfinished product, review and market stuff, 
+enable _() instead of wxT() in uiproject.fbp so it uses wxGetTranslation for the wxFormBuilder generated part of the UI"
+65,s_nakamoto,2010-02-15 20:36:55,1,"fix mingw makefile to use correct wxWidgets include, 
+this is the last version of makefile and makefile.vc for wxWidgets-2.8"
+66,s_nakamoto,2010-02-17 17:22:01,19,"all builds are now with wxWidgets-2.9.0, we are now using UTF-8, 
+added support for language translation file locale/<lang>/LC_MESSAGES/bitcoin.mo 
+-- version 0.2.2"
+67,s_nakamoto,2010-02-17 23:55:43,3,safer wxGetTranslation wrapper
+68,s_nakamoto,2010-02-20 21:59:59,10,"Address Book with tabs instead of separate Your Address book, 
+with live update of default address in main window, 
+New... button on main window for creating new receiving address, 
+made receiving address labels more visible, 
+ask user before paying transaction fee, 
+when sending to bitcoin address also use a bitcoin address for the change, 
+added some event.Skip() to fix UI glitches 
+-- version 0.2.4"
+69,s_nakamoto,2010-02-21 21:42:01,9,"transaction filter tabs instead of view->show generated 
+-- version 0.2.5"
+70,s_nakamoto,2010-02-23 22:01:39,7,"run as daemon without GUI,
+hooked wxApp::Initialize to ignore gtk-init-check failure if no GUI,
+fork to daemonize,
+rpc getinfo, getconnectioncount, getbalance, getgenerate, setgenerate,
+-- version 0.2.6"
+71,s_nakamoto,2010-02-25 21:55:27,14,"GUI-less build target bitcoind that links to wxBase and shouldn't need GTK,
+split init and shutdown from ui.cpp into init.cpp,
+support wxUSE_GUI=0
+-- version 0.2.7"
+72,s_nakamoto,2010-02-26 16:09:43,1,wx/utils.h and wx/clipbrd.h not needed on bitcoind wxbase build
+73,s_nakamoto,2010-02-28 15:00:32,3,fix unsafe string handling in wxGetTranslation
+74,s_nakamoto,2010-03-05 01:13:27,1,fixed runaway memory alloc bug on 64-bit in ParseString found by sirius-m
+75,s_nakamoto,2010-03-05 02:55:09,1,misc
+76,s_nakamoto,2010-05-19 00:26:56,12,"Mac OS build fixes by laszlo
+-- version 0.2.8"
+77,s_nakamoto,2010-05-25 23:58:27,2,build-osx.txt build instructions and makefile.osx from Laszlo
+78,s_nakamoto,2010-05-26 00:05:26,13,"better prevention of inventory relaying during initial download,
+message checksum between nodes with 0.2.9 or higher,
+optimization level up from -O0 to -O2,
+rpc functions: setlabel, getlabel, getaddressesbylabel, getreceivedbyaddress, getreceivedbylabel, listreceivedbyaddress, listreceivedbylabel
+ -- version 0.2.9"
+79,s_nakamoto,2010-05-27 14:11:03,4,Italian translation by Joozero
+80,s_nakamoto,2010-06-02 22:10:06,4,Dutch translation by Xunie (93% complete)
+81,s_nakamoto,2010-06-10 23:10:30,16,"automatically change displayed address whenever it receives anything,
+added help and -? for daemon command line rpc commands,
+only relay addr messages to 5 random nodes to save bandwidth,
+started setting wtx.fFromMe flag,
+trickle out tx inventory messages to protect privacy
+ -- version 0.2.10"
+82,s_nakamoto,2010-06-14 22:34:33,1,"revert makefile.unix from -02 back to -00 to fix compile on linux, -02 doesn't really help on linux anyway"
+83,s_nakamoto,2010-06-15 18:26:32,4,"more addr message error checking
+-- version 0.2.11"
+84,s_nakamoto,2010-06-16 16:35:34,4,German translation by DataWraith
+85,s_nakamoto,2010-06-18 03:14:24,4,"use seed nodes as fallback if IRC fails or with TOR
+-- version 0.2.12"
+86,s_nakamoto,2010-06-21 01:33:44,23,"fixed colors on ubuntu lucid,
+enabled -O2 in makefile.unix,
+boost removed -mt from their library names in 1.40,
+updated bitcoin icon,
+hashmeter,
+generated and hashmeter log entries
+-- version 0.2.13"
+87,s_nakamoto,2010-06-21 17:11:26,3,"80x80 xpm icon for ubuntu, alignment tweaked to scale nicely to 20x20 and 16x16"
+88,s_nakamoto,2010-06-21 18:41:34,2,fix system tray icon on windows
+89,s_nakamoto,2010-06-22 03:45:37,2,"re-enable hiding taskbar button on minimize on linux, though it doesn't work cleanly"
+90,s_nakamoto,2010-06-22 16:28:15,7,"added new files to setup.nsi, updated version numbers"
+91,s_nakamoto,2010-06-22 17:59:00,1,version 0.3 rc1
+92,s_nakamoto,2010-06-23 22:51:31,1,"added instructions to build-unix.txt for building wxBase, which is needed to compile bitcoind"
+93,s_nakamoto,2010-06-24 16:07:51,1,updated build-unix.txt instructions: sudo apt-get install libboost-all-dev
+94,s_nakamoto,2010-06-26 00:23:16,1,build-unix.txt: updated a few version numbers
+95,s_nakamoto,2010-06-26 15:47:45,3,version 0.3 rc2
+96,s_nakamoto,2010-07-02 23:43:29,6,reduced max outbound connections from 15 to 8 --version 0.3 rc4
+97,s_nakamoto,2010-07-04 06:15:06,2,version 0.3 release
+99,s_nakamoto,2010-07-08 16:14:56,17,"Laszlo's fix to make generate threads idle priority on Linux,
+replaced some wxBase dependencies: wxMutex, wxFileExists, wxStandardPaths, wxGetLocalTimeMillis"
+100,s_nakamoto,2010-07-08 18:07:14,4,Portuguese translation by Tiago Faria
+101,s_nakamoto,2010-07-09 02:11:50,5,Gavin Andresen: implementation of autostart on system startup option on Linux
+102,s_nakamoto,2010-07-09 15:29:48,4,"switched from wxStandardPaths to GetDefaultDataDir, fixes bug reported by m0mchil when username contains non-lower-ASCII characters
+-- version 0.3.1"
+103,s_nakamoto,2010-07-15 00:18:45,7,"fix openssl linkage problems,
+disable minimize to tray on Linux because it has too many problems including a CPU peg bug"
+104,s_nakamoto,2010-07-15 16:46:46,3,version 0.3.1 rc1
+105,s_nakamoto,2010-07-15 19:11:51,8,"Spanish translation by milkiway,
+French translation by aidos"
+106,s_nakamoto,2010-07-16 23:12:58,1,version 0.3.1 release
+107,s_nakamoto,2010-07-17 23:51:16,3,"security safeguards,
+limited addr messages
+-- version 0.3.2"
+108,s_nakamoto,2010-07-18 20:47:29,19,"minor UI tweaks, removed some outdated txt files, 
+(and json-rpc password -rpcpw= switch, which we're going to revert)"
+109,s_nakamoto,2010-07-25 16:45:21,18,"Gavin Andresen's JSON-RPC HTTP authentication,
+faster initial block download
+-- version 0.3.3"
+110,s_nakamoto,2010-07-25 21:29:07,1,Lachesis: remove newlines every 64 characters in EncodeBase64
+111,s_nakamoto,2010-07-25 21:49:21,1,Gavin: BIO_FLAGS_BASE64_NO_NL
+112,s_nakamoto,2010-07-26 17:15:18,18,bitcoind now compiles without wxWidgets or wxBase
+113,s_nakamoto,2010-07-27 01:14:33,1,"tcatm's cached SHA256 state idea, about 70% faster generating"
+114,s_nakamoto,2010-07-27 18:14:32,25,"added a subset of Crypto++ 5.6.0 with 48% faster ASM SHA-256, combined speedup 2.5x faster vs 0.3.3, thanks BlackEye for figuring out the alignment problem"
+115,s_nakamoto,2010-07-27 19:43:04,1,better IsInitialBlockDownload
+116,s_nakamoto,2010-07-28 21:11:09,1,fixed makefile.vc
+117,s_nakamoto,2010-07-28 21:17:35,1,fixed makefile.osx
+118,s_nakamoto,2010-07-29 15:34:48,4,"Fredrik Roubert: simplified makefile.unix with wx-config,
+misc"
+119,s_nakamoto,2010-07-29 20:27:12,6,reverted makefile.unix wx-config -- version 0.3.6
+120,s_nakamoto,2010-07-30 23:22:55,2,"simplified makefile.unix, updated build-unix.txt instructions to include boost 1.37"
+121,s_nakamoto,2010-07-31 19:15:48,6,"fixed segfault in bignum.h,
+additional security limits,
+refactoring
+-- version 0.3.7"
+122,s_nakamoto,2010-08-03 18:25:05,8,"new safety feature displays a warning message and locks down RPC if it detects a problem that may require an upgrade
+-- version 0.3.8"
+123,laszloh,2010-08-04 04:15:38,2,"correct typo for mac compile, update makefile to use llvm"
+124,s_nakamoto,2010-08-09 19:54:40,5,enable SSE2 in all builds to fix crypto++ SHA-256 on 64-bit
+125,s_nakamoto,2010-08-09 20:00:17,4,"always make 8 outbound connections even if have inbound,
+limit one outbound connection per a.b.?.? range,
+switch -maxconnections=#"
+126,s_nakamoto,2010-08-10 19:21:17,4,"json-spirit print reals with 8 decimal places,
+bitcoind help <command> instead of bitcoind <command> -?"
+127,s_nakamoto,2010-08-10 22:55:23,4,gethashespersec and added version and hashespersec to getinfo
+128,s_nakamoto,2010-08-10 23:43:37,1,disable SSE2 on 32-bit
+129,s_nakamoto,2010-08-11 01:38:24,1,"fix build, thanks jgarzik"
+130,s_nakamoto,2010-08-12 21:13:43,20,"fix -datadir=./subdir relative path,
+autostart off by default except on windows,
+fix occasional ""vector iterator not dereferencable"" assertion with msvc,
+fix readlink compile warning on linux build,
+use sys/param.h and BSD define instead of __BSD__,
+-paytxfee switch"
+131,s_nakamoto,2010-08-15 21:05:16,8,misc changes
+132,s_nakamoto,2010-08-15 21:35:24,3,fix for block 74638 overflow output transaction
+133,s_nakamoto,2010-08-15 22:21:03,2,scanback check to prevent adding to the 74638 overflow chain
+134,s_nakamoto,2010-08-15 22:46:58,2,"makefile.unix to build with option to enable tcatm's 4-way SSE2 SHA-256 with -4way switch on Linux
+-- version 0.3.10 release"
+135,s_nakamoto,2010-08-16 13:11:32,1,added -march=amdfam10 to sha256.cpp in makefile.unix
+136,s_nakamoto,2010-08-16 13:37:00,1,wrap sha256.cpp in FOURWAYSSE2 #ifdef
+137,s_nakamoto,2010-08-16 17:05:50,6,"blocks-1,
+verify block chain on load, so wouldn't have needed to delete blk*.dat, it would have done a reorg automatically"
+138,s_nakamoto,2010-08-16 17:51:10,1,erase the bad chain after disconnecting it
+139,s_nakamoto,2010-08-16 18:46:02,3,do an extra CheckBlock in ConnectBlock
+140,s_nakamoto,2010-08-19 22:43:19,5,"block index checking on load, extra redundant checks, misc refactoring"
+141,s_nakamoto,2010-08-20 16:55:14,6,warning message if clock is too far off
+142,s_nakamoto,2010-08-25 00:05:37,8,"alert system
+-- version 0.3.11"
+143,s_nakamoto,2010-08-25 14:18:56,1,more rpc methods allowed in safe mode
+144,s_nakamoto,2010-08-25 16:33:38,1,change switch name to -disablesafemode
+145,s_nakamoto,2010-08-25 17:53:09,1,"added -testsafemode switch
+-- version 0.3.11 release"
+146,s_nakamoto,2010-08-29 16:58:15,65,propset svn:eol-style native
+147,s_nakamoto,2010-09-06 21:03:04,4,"Gavin Andresen: json-rpc return standard error objects with error code numbers,
+json-rpc command line client return exit code,
+added rpc backupwallet command"
+148,s_nakamoto,2010-09-07 01:12:53,18,"cleanup,
+catch some recoverable exceptions and continue
+-- version 0.3.12 release"
+149,s_nakamoto,2010-09-08 19:24:32,5,Gavin Andresen: clean shutdown on SIGTERM
+150,s_nakamoto,2010-09-09 01:00:40,4,try to auto-detect whether to use 128-bit 4-way SSE2
+151,s_nakamoto,2010-09-10 16:58:59,3,fix problem sending the last cent with sub-cent fractional change
+152,s_nakamoto,2010-09-10 18:07:48,1,"fix build on non-intel architectures, thanks teknohog"
+153,s_nakamoto,2010-09-12 17:30:15,2,dropped DB_PRIVATE from dbenv.open
+154,s_nakamoto,2010-09-13 22:14:24,4,reorganize BitcoinMiner to make it easier to add different SHA256 routines
+155,s_nakamoto,2010-09-15 22:10:13,5,config option -rpcallowip= to accept json-rpc connections from another machine
+156,s_nakamoto,2010-09-19 21:20:34,3,only accept transactions sent by IP address if -allowreceivebyip is specified
+157,s_nakamoto,2010-09-23 16:01:44,3,changed free transactions per block threshold
+158,s_nakamoto,2010-09-30 16:23:07,22,"don't count or spend payments until they have 1 confirmation,
+misc cleanup,
+changed internal version number from 312 to 31300
+-- version 0.3.13"
+159,s_nakamoto,2010-09-30 23:54:15,2,"fixed linux build,
+dkaparis: _WIN32_WINNT 0x500
+-- version 0.3.13 release"
+160,s_nakamoto,2010-10-04 01:40:50,5,Russian translation by eurekafag
+161,s_nakamoto,2010-10-06 02:19:47,4,recursive function to determine if own unconfirmed transaction can be spent
+162,s_nakamoto,2010-10-06 15:43:04,2,updated Russian translation
+163,s_nakamoto,2010-10-09 19:33:35,8,key pool for safer wallet backup
+164,s_nakamoto,2010-10-11 15:12:17,2,dkaparis: boost::bind build fix for c++0x
+165,gavinandresen,2010-10-11 18:23:41,5,"-rpcssl=1 option, allowing secure HTTPS JSON-RPC connections on OSX/Unix."
+166,gavinandresen,2010-10-11 18:32:33,1,Fixed description of -rpcuser/-rpcpassword options.
+167,gavinandresen,2010-10-14 13:33:03,1,makefile.unix tweak from Xunie so bitcoind links on Ubuntu 10.04 x86_64
+168,s_nakamoto,2010-10-19 17:16:51,14,"Gavin's TEST network as -testnet switch, misc fixes"
+169,gavinandresen,2010-10-20 15:58:16,2,validateaddress RPC command
+170,s_nakamoto,2010-10-20 16:12:23,5,"Gavin Andresen: multiple instance check, -testnet use port 18333"
+171,s_nakamoto,2010-10-21 16:47:16,3,-- version 0.3.14 release
+172,gavinandresen,2010-10-22 15:15:20,5,testnet and keypoololdest added to RPC getinfo output.  And RPC now sends proper HTTP Date headers.
+173,s_nakamoto,2010-10-23 17:43:53,8,"bugfixes from Dean Gores,
+addr system changes,
+make sure no gen before block 74000"
+174,gavinandresen,2010-11-03 23:40:43,1,Prevent double-sends from quick double-button-clicks
+175,gavinandresen,2010-11-04 00:23:00,1,Fix IsInitialBlockDownload if running on testnet
+176,s_nakamoto,2010-11-08 22:06:07,6,"-paytxfee is now per KB,
+BitcoinMiner prioritise transactions by how old their dependencies are"
+177,s_nakamoto,2010-11-09 19:47:07,2,SelectCoins first pass tries not to use coins with less than 6 confirmations
+178,gavinandresen,2010-11-10 16:43:31,1,Add paytxfee to getinfo output
+179,s_nakamoto,2010-11-14 00:06:10,2,-- version 0.3.15 release
+180,gavinandresen,2010-11-15 21:37:33,2,Update websites used for GetMyExternalIP
+181,gavinandresen,2010-11-16 02:32:36,1,Re-open debug.log every ten minutes instead of every printf; fixes performance problem with Mac FileVault.
+182,gavinandresen,2010-11-16 17:41:44,1,Make OutputDebugStringF thread-safe again (thanks ArtForz for catching)
+183,gavinandresen,2010-11-18 00:11:33,1,"OutputDebugStringF fix for Mac FileVault problem, take 3
+(cannot use a CRITICAL_BLOCK because of undefined order calling static destructors;
+instead, keep debug.log open, and tell people to use copytruncate when doing
+log rotation)"
+184,s_nakamoto,2010-11-19 20:22:46,3,efficiently sort transaction dependencies in one pass
+185,s_nakamoto,2010-11-19 23:37:05,3,require some minimal priority for free transactions to slow down transaction spam
+186,s_nakamoto,2010-11-20 02:12:03,2,small bugfix
+187,s_nakamoto,2010-11-21 22:46:19,6,"added transaction fee setting in UI options menu,
+cut free transaction area from 50KB to 26KB"
+188,gavinandresen,2010-11-22 15:53:20,5,"Depracate ""label"" API, replacing with account
+New RPC methods: move, sendfrom
+Change to getbalance (now takes optional [account] argument)
+Renamed methods with ""label"" in their names.
+sendtoaddress returns hexadecimal transaction ID instead of ""sent""."
+189,s_nakamoto,2010-11-23 19:16:36,10,new getwork
+190,s_nakamoto,2010-11-25 16:40:25,2,"still working on account-based commands getbalance, move and sendfrom, they're only for testing for now"
+191,s_nakamoto,2010-11-25 20:41:57,5,-- version 0.3.17 release
+192,s_nakamoto,2010-11-27 23:12:41,2,added boost tuples to serialize.h
+193,gavinandresen,2010-11-30 18:58:11,6,"JSON methods: listtransactions, gettransaction, move, sendfrom and getbalance <account>"
+194,gavinandresen,2010-12-03 19:38:09,7,All boolean options/flags now work the same way.
+195,s_nakamoto,2010-12-05 09:29:30,6,"preps for future client-only mode,
+jgarzik's initial download speedup"
+196,s_nakamoto,2010-12-06 15:59:28,3,fix wallet.dat compatibility problem if you downgrade from 0.3.17 and then upgrade again
+197,gavinandresen,2010-12-07 13:43:31,6,IsStandard() check for CScripts: only relay/include in blocks CScripts we can understand.
+198,s_nakamoto,2010-12-08 23:23:48,5,-- version 0.3.18 release
+199,s_nakamoto,2010-12-12 18:20:36,3,"added some DoS limits, removed safe mode"
+200,s_nakamoto,2010-12-12 18:38:02,3,correction
+201,s_nakamoto,2010-12-13 16:26:14,22,-- version 0.3.19 release
+202,s_nakamoto,2010-12-15 22:43:51,5,get external ip from irc
+203,gavinandresen,2010-12-16 01:06:03,7,New RPC command: listaccounts.  New RPC setting -rpctimeout.  And listtransactions '*'
+204,gavinandresen,2010-12-16 18:17:26,1,"listtransactions was reporting address instead of account for 'receive'
+setgenerate true 0  is now the same as setgenerate false
+And return transaction time"
+205,gavinandresen,2010-12-17 20:16:27,1,Missed a int64_t cast when I added transaction time output
+206,gavinandresen,2011-02-07 14:42:39,1,Added changelog.txt
+207,gavinandresen,2011-02-07 14:42:47,1,Add branch README.md
+208,gavinandresen,2011-02-07 14:42:54,1,Update README.md
+209,gavinandresen,2011-02-07 14:43:01,1,Update README now that main svn has -testnet built in
+210,gavinandresen,2011-02-07 14:43:08,1,Straw-man for dev process
+211,gavinandresen,2011-02-07 14:43:14,1,EndModal fix for Mac from piotrp
+212,gavinandresen,2011-02-07 14:43:23,3,Add address to listtransactions output
+213,gavinandresen,2011-02-07 14:43:32,4,add -nolisten command line option
+214,gavinandresen,2011-02-07 14:43:38,1,don't advertise on IRC if we don't allow external connections
+215,gavinandresen,2011-02-07 14:43:45,1,Add time to category:move transactions.
+216,gavinandresen,2011-02-07 14:43:52,1,Add account/address details to gettransaction output
+217,gavinandresen,2011-02-07 14:43:59,1,Fix so listaccounts with minconf works.
+218,gavinandresen,2011-02-07 14:44:05,1,"Fix setaccount/getaccountaddress interaction bug
+See https://github.com/bitcoin/bitcoin/issues#issue/29"
+219,gavinandresen,2011-02-07 14:44:12,1,Add the -keypool option description to help output
+220,gavinandresen,2011-02-07 14:44:19,2,"don't set statusbar background color
+
+people with dark system theme otherwise have white text on light-grey bg"
+221,gavinandresen,2011-02-07 14:44:26,1,include version information in help output
+222,gavinandresen,2011-02-07 14:44:35,3,"ReacceptWalletTransactions bugfix
+
+Fix two bugs that can happen if you copy your wallet to another machine
+and perform transactions on both.
+
+First, ReacceptWalletTransactions would notice if the other wallet spent coins, and
+would correctly mark the receiving transaction spent.  However, it did not add the spending
+transaction to the wallet.  Now it does.
+
+Second, account balances could get out of sync with 'getbalance' because coins received
+by the other copy of the wallet were not necessarily detected.  Now ReacceptWalletTransactions
+will scan the entire blockchain for transactions that should be in the wallet if it runs
+across a 'spent in the other wallet' transaction.
+
+Finally, there was a small bug in the accounts getbalance code-- generated coins with between
+100 and 119 confirmations were not being counted in the balance of account """"."
+223,gavinandresen,2011-02-07 14:44:43,3,"Reconcile getbalance and listaccounts 0 in the shared-wallet case
+If you copied your wallet and used it on two different machines, the balance reported by getbalance and the sum(listaccounts) could disagree, because you might receive payments for an address that is in your wallet but not your address book.  Now all such transactions are credited to the default empty-string account."
+224,gavinandresen,2011-02-07 14:44:50,1,Fix issue 34: correct spelling of -rpcsslcertificatechainfile in --help text.
+225,gavinandresen,2011-02-07 14:44:56,1,print -rescan timing info in debug.log
+226,gavinandresen,2011-02-07 14:45:03,1,"Add new command line argument ""-printtoconsole"" to send debugging output to the console instead of to debug.log.  The code for this was already in place, but there was no way other than editing the source and rebuilding to turn it on."
+227,gavinandresen,2011-02-07 14:45:10,1,"The --help text wasn't showing the default values for three of the options, as follows:
+
+    -rpcport (default: 8332)
+    -rpcconnect (default: 127.0.0.1)
+    -keypool (default: 100)
+
+Edited the --help text to include the defaults."
+228,gavinandresen,2011-02-07 14:45:17,1,Fix bus error in DebugPrint if -datadir given non-existent directory.
+229,gavinandresen,2011-02-07 14:45:25,1,Don't use GetBoolArg() and mapArgs; use one or the other.
+230,gavinandresen,2011-02-07 14:45:32,1,Add -rescan option to --help output
+231,gavinandresen,2011-02-07 14:45:40,1,Updated development process description
+232,gavinandresen,2011-02-07 14:45:47,1,"The -rpcssl command line option is a boolean, like -server, -daemon, -testnet, etc.  Specifying -rpcssl=1 is the same as just -rpcssl, as for any other boolean flag, so let's show it the same in the help text."
+233,gavinandresen,2011-02-07 14:45:54,1,cpuid instruction clobbers eax/ebx/ecx/edx
+234,gavinandresen,2011-02-07 14:46:01,1,Fix -maxconnections.  It used to account for the 8 outbound connections twice when calculating the number of slots left for incoming connections.
+235,gavinandresen,2011-02-07 14:46:09,1,Bump version number to 0.3.20
+236,gavinandresen,2011-02-07 14:46:16,1,Repeatedly resetting the timestamp for seed nodes in the database was slow.  Only update the database if it's a real change.
+237,gavinandresen,2011-02-07 14:46:23,1,Don't scan the time offsets vector repeatedly once we've displayed the warning that the user's clock may be wrong.
+238,gavinandresen,2011-02-07 14:46:30,1,Explicitly state that make -f makfile.unix is the way to build
+239,gavinandresen,2011-02-07 14:46:37,1,"new checkpoint at block 105,000"
+240,gavinandresen,2011-02-07 14:46:45,1,Reset testnet with a new genesis block
+241,gavinandresen,2011-02-07 14:46:53,1,"Added 320 fresh seednodes to replace the old ones.
+
+Thanks to MagicalTux for providing the data for node uptime
+Thanks to sgornick for scapy script to test node connectivity
+
+Closes https://github.com/bitcoin/bitcoin/issues#issue/22"
+242,gavinandresen,2011-02-14 18:44:53,2,Visual C++ compatibility fixes
+243,gavinandresen,2011-02-14 18:45:02,3,Update windows build process for 0.3.20 release
+244,gavinandresen,2011-02-18 00:26:50,1,Set maxconnections default to 125
+245,gavinandresen,2011-02-18 00:26:57,1,"Denial-of-service flood control
+Drop connections that are either sending messages too fast to handle or are processing messages so slowly data starts to back up.
+Adds two new options:
+  -maxreceivebuffer  Default: 2000 (2000*1000 bytes)
+  -maxsendbuffer     Default: 256  (256*1000 bytes)"
+246,gavinandresen,2011-02-18 00:27:04,1,Bump version to 0.3.20.01
+247,gavinandresen,2011-02-18 15:53:07,2,Windows mingw32 makefile and build notes (thanks m0mchil)
+248,gavinandresen,2011-02-18 15:53:14,1,Changed setup for mingw toolchain
+249,gavinandresen,2011-03-04 15:10:24,1,Bump version to 0.3.20.02
+250,gavinandresen,2011-03-04 15:10:34,1,Make send/receive limits bigger (10MB each)
+251,gavinandresen,2011-04-27 19:14:17,43,"Version 0.3.21 release, files copied from the git tree."
+252,gavinandresen,2011-09-13 20:42:39,115,Development has moved to github

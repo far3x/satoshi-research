@@ -1,0 +1,50 @@
+From mboxrd@z Thu Jan  1 00:00:00 1970
+Return-Path: <satoshi@vistomail.com>
+Received: from smtp1.linuxfoundation.org (smtp1.linux-foundation.org
+	[172.17.192.35])
+	by mail.linuxfoundation.org (Postfix) with ESMTPS id 58C81C75
+	for <bitcoin-dev@lists.linuxfoundation.org>;
+	Thu, 10 Dec 2015 06:54:46 +0000 (UTC)
+X-Greylist: from auto-whitelisted by SQLgrey-1.7.6
+Received: from mail.vistomail.com (cpe-104-231-205-87.wi.res.rr.com
+	[104.231.205.87])
+	by smtp1.linuxfoundation.org (Postfix) with SMTP id 01BCADF
+	for <bitcoin-dev@lists.linuxfoundation.org>;
+	Thu, 10 Dec 2015 06:53:42 +0000 (UTC)
+FROM: satoshi@vistomail.com
+TO: bitcoin-dev@lists.linuxfoundation.org
+X-Spam-Flag: YES
+X-Spam-Status: Yes, score=5.7 required=5.0 tests=BAYES_05,MISSING_DATE,
+	MISSING_MID,RCVD_IN_PBL,RDNS_DYNAMIC autolearn=no version=3.3.1
+X-Spam-Report: * -0.5 BAYES_05 BODY: Bayes spam probability is 1 to 5%
+	*      [score: 0.0457]
+	*  3.3 RCVD_IN_PBL RBL: Received via a relay in Spamhaus PBL
+	*      [104.231.205.87 listed in zen.spamhaus.org]
+	*  1.0 RDNS_DYNAMIC Delivered to internal network by host with
+	*      dynamic-looking rDNS
+	*  0.5 MISSING_MID Missing Message-Id: header
+	*  1.4 MISSING_DATE Missing Date: header
+X-Spam-Level: *****
+X-Spam-Checker-Version: SpamAssassin 3.3.1 (2010-03-16) on
+	smtp1.linux-foundation.org
+X-Mailman-Approved-At: Thu, 10 Dec 2015 06:57:29 +0000
+Subject: [bitcoin-dev] Not this again.
+X-BeenThere: bitcoin-dev@lists.linuxfoundation.org
+X-Mailman-Version: 2.1.12
+Precedence: list
+List-Id: Bitcoin Development Discussion <bitcoin-dev.lists.linuxfoundation.org>
+List-Unsubscribe: <https://lists.linuxfoundation.org/mailman/options/bitcoin-dev>,
+	<mailto:bitcoin-dev-request@lists.linuxfoundation.org?subject=unsubscribe>
+List-Archive: <http://lists.linuxfoundation.org/pipermail/bitcoin-dev/>
+List-Post: <mailto:bitcoin-dev@lists.linuxfoundation.org>
+List-Help: <mailto:bitcoin-dev-request@lists.linuxfoundation.org?subject=help>
+List-Subscribe: <https://lists.linuxfoundation.org/mailman/listinfo/bitcoin-dev>,
+	<mailto:bitcoin-dev-request@lists.linuxfoundation.org?subject=subscribe>
+Date: Thu, 10 Dec 2015 06:54:46 -0000
+X-List-Received-Date: Thu, 10 Dec 2015 06:54:46 -0000
+Message-ID: <20151210065446.BU5Ev-eA85CGcmB3niSOBRJQ24ideF3F5VDZhCf4BCw@z>
+
+I am not Craig Wright. We are all Satoshi.
+
+
+
