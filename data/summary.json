@@ -1,100 +1,100 @@
 {
- "total_satoshi": 780,
- "total_context": 157,
+ "total_satoshi": 804,
+ "total_context": 197,
  "first": "2008-08-20 17:30 UTC",
  "last": "2015-12-10 06:54 UTC",
  "last_verified": "2011-04-26 08:29 UTC",
- "words": 96070,
+ "words": 98244,
  "files": {
   "disputed/after-april-2011.md": [
    3,
    0,
-   778,
-   780
+   802,
+   804
   ],
   "forums/bitcointalk/2009-11.md": [
    10,
    0,
-   140,
-   153
+   164,
+   177
   ],
   "forums/bitcointalk/2009-12.md": [
    13,
    0,
-   159,
-   176
+   183,
+   200
   ],
   "forums/bitcointalk/2010-01.md": [
    11,
    0,
-   180,
-   190
+   204,
+   214
   ],
   "forums/bitcointalk/2010-02.md": [
    48,
    0,
-   192,
-   256
+   216,
+   280
   ],
   "forums/bitcointalk/2010-03.md": [
    11,
    0,
-   259,
-   277
+   283,
+   301
   ],
   "forums/bitcointalk/2010-05.md": [
    16,
    0,
-   279,
-   295
+   303,
+   319
   ],
   "forums/bitcointalk/2010-06.md": [
    47,
    0,
-   296,
-   344
+   320,
+   368
   ],
   "forums/bitcointalk/2010-07.md": [
    144,
    0,
-   345,
-   506
+   369,
+   530
   ],
   "forums/bitcointalk/2010-08.md": [
    128,
    0,
-   507,
-   642
+   531,
+   666
   ],
   "forums/bitcointalk/2010-09.md": [
    38,
    0,
-   643,
-   680
+   667,
+   704
   ],
   "forums/bitcointalk/2010-10.md": [
    29,
    0,
-   681,
-   711
+   705,
+   735
   ],
   "forums/bitcointalk/2010-11.md": [
    22,
    0,
-   712,
-   733
+   736,
+   757
   ],
   "forums/bitcointalk/2010-12.md": [
    22,
    0,
-   735,
-   762
+   759,
+   786
   ],
   "forums/p2pfoundation.md": [
    3,
    0,
-   59,
-   66
+   76,
+   84
   ],
   "private-emails/adam-back.md": [
    3,
@@ -111,8 +111,8 @@
   "private-emails/gavin-andresen.md": [
    1,
    1,
-   777,
-   777
+   801,
+   801
   ],
   "private-emails/hal-finney.md": [
    18,
@@ -123,38 +123,44 @@
   "private-emails/jon-matonis.md": [
    1,
    0,
-   264,
-   264
+   288,
+   288
   ],
   "private-emails/laszlo-hanyecz.md": [
    1,
    0,
-   285,
-   285
+   309,
+   309
   ],
   "private-emails/martti-malmi-2009.md": [
    78,
    60,
-   77,
-   179
+   96,
+   203
   ],
   "private-emails/martti-malmi-2010.md": [
    63,
    52,
-   191,
-   765
+   215,
+   789
   ],
   "private-emails/martti-malmi-2011.md": [
    3,
    4,
-   767,
-   772
+   791,
+   796
   ],
   "private-emails/mike-hearn.md": [
    16,
    17,
-   69,
-   776
+   88,
+   800
+  ],
+  "private-emails/nicholas-bohm.md": [
+   24,
+   40,
+   58,
+   108
   ],
   "private-emails/wei-dai.md": [
    2,
@@ -166,7 +172,7 @@
    16,
    0,
    20,
-   764
+   788
   ],
   "public-lists/cryptography-list.md": [
    18,
@@ -177,8 +183,8 @@
   "public-lists/p2p-research-list.md": [
    5,
    0,
-   60,
-   64
+   77,
+   82
   ]
  },
  "by_group": {
@@ -188,6 +194,7 @@
   "hal-finney": 18,
   "bitcoin-list": 16,
   "dustin-trammell": 10,
+  "nicholas-bohm": 24,
   "p2pfoundation": 3,
   "p2p-research-list": 5,
   "mike-hearn": 16,
@@ -205,12 +212,13 @@
   "dustin-trammell": 11,
   "mike-hearn": 17,
   "martti-malmi": 116,
-  "gavin-andresen": 1
+  "gavin-andresen": 1,
+  "nicholas-bohm": 40
  },
  "commits_satoshi": 159,
  "commits_total": 239,
  "commit_first": "2009-10-21 01:08:05",
  "commit_last": "2010-12-15 22:43:51",
  "dups": 2,
- "exact_time": 761
+ "exact_time": 785
 }

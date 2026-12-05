@@ -1,6 +1,6 @@
 # Measured from the corpus
 
-Numbers computed by `scripts/measure.py` from `data/messages.jsonl` (777 verified messages by Satoshi) and `data/commits.csv` (159 commits by `s_nakamoto`). These are measurements, not conclusions. Quoted text from other people is excluded from every language count.
+Numbers computed by `scripts/measure.py` from `data/messages.jsonl` (801 verified messages by Satoshi) and `data/commits.csv` (159 commits by `s_nakamoto`). These are measurements, not conclusions. Quoted text from other people is excluded from every language count.
 
 ## 1. Volume by month
 
@@ -11,13 +11,13 @@ Numbers computed by `scripts/measure.py` from `data/messages.jsonl` (777 verifie
 | 2008-10 | 1 | 0 |
 | 2008-11 | 15 | 0 |
 | 2008-12 | 1 | 0 |
-| 2009-01 | 37 | 0 |
-| 2009-02 | 10 | 0 |
+| 2009-01 | 48 | 0 |
+| 2009-02 | 17 | 0 |
 | 2009-03 | 1 | 0 |
-| 2009-04 | 8 | 0 |
-| 2009-05 | 6 | 0 |
-| 2009-06 | 2 | 0 |
-| 2009-07 | 1 | 0 |
+| 2009-04 | 9 | 0 |
+| 2009-05 | 7 | 0 |
+| 2009-06 | 3 | 0 |
+| 2009-07 | 4 | 0 |
 | 2009-08 | 3 | 0 |
 | 2009-09 | 1 | 0 |
 | 2009-10 | 12 | 6 |
@@ -47,19 +47,19 @@ Months with no message and no commit at all: 2008-09, 2010-04.
 | Days | From | To |
 |---|---|---|
 | 71 | 2008-08-22 (message #0003) | 2008-10-31 (message #0004) |
-| 53 | 2010-03-24 (message #0277) | 2010-05-16 (message #0278) |
-| 42 | 2011-03-09 (message #0774) | 2011-04-20 (message #0775) |
-| 39 | 2009-03-04 (message #0068) | 2009-04-12 (message #0069) |
-| 36 | 2009-06-14 (message #0084) | 2009-07-21 (message #0085) |
-| 35 | 2009-07-21 (message #0085) | 2009-08-24 (message #0086) |
-| 32 | 2009-08-29 (message #0088) | 2009-09-30 (message #0089) |
+| 53 | 2010-03-24 (message #0301) | 2010-05-16 (message #0302) |
+| 42 | 2011-03-09 (message #0798) | 2011-04-20 (message #0799) |
+| 35 | 2009-07-21 (message #0109) | 2009-08-24 (message #0110) |
+| 34 | 2009-06-14 (message #0105) | 2009-07-19 (message #0106) |
+| 32 | 2009-03-04 (message #0086) | 2009-04-06 (message #0087) |
+| 32 | 2009-08-29 (message #0112) | 2009-09-30 (message #0113) |
 | 29 | 2008-12-10 (message #0020) | 2009-01-08 (message #0021) |
-| 28 | 2011-01-25 (message #0771) | 2011-02-22 (message #0772) |
+| 28 | 2011-01-25 (message #0795) | 2011-02-22 (message #0796) |
 | 21 | 2008-11-19 (message #0019) | 2008-12-10 (message #0020) |
 
 ## 3. Hour of day (UTC)
 
-Only timestamps that are exact are used: forum posts (server time), emails with a full Date header, SourceForge list emails, and commits. The 34 emails whose published copy shows only the recipient's clock are left out.
+Only timestamps that are exact are used: forum posts (server time), emails with a full Date header, SourceForge list emails, and commits. The 58 emails whose published copy shows only the recipient's clock are left out.
 
 | Hour (UTC) | Messages | Share | Commits | Bar |
 |---|---|---|---|---|
@@ -149,8 +149,8 @@ Events here are messages and commits with exact times.
 | Address | Messages | First | Last | Clock offsets seen in the Date header |
 |---|---|---|---|---|
 | `satoshi@anonymousspeech.com` | 3 | 2008-08-20 | 2008-08-22 | not recorded |
-| `satoshi@vistomail.com` | 54 | 2008-10-31 | 2009-03-04 | `+0800` x30 |
-| `satoshin@gmx.com` | 174 | 2009-02-11 | 2011-04-26 | `+0000` x103, `+0100` x46 |
+| `satoshi@vistomail.com` | 63 | 2008-10-31 | 2009-03-04 | `+0800` x30 |
+| `satoshin@gmx.com` | 189 | 2009-01-30 | 2011-04-26 | `+0000` x103, `+0100` x46 |
 | `satoshi@vi...` | 1 | 2009-02-22 | 2009-02-22 | not recorded |
 
 Addresses truncated by the SourceForge archive (`satoshi@vi...`) are the vistomail address. The Adam Back exhibit shows the offset of Adam Back's own mail program, so it is not counted here.
@@ -161,11 +161,11 @@ Addresses truncated by the SourceForge archive (`satoshi@vi...`) are the vistoma
 
 | Offset | First email with it | Last email with it | Emails |
 |---|---|---|---|
-| `+0000` | 2009-02-11 (#0060) | 2009-02-13 (#0064) | 5 |
-| `+0100` | 2009-05-02 (#0077) | 2009-10-23 (#0094) | 18 |
-| `+0000` | 2009-10-26 (#0096) | 2010-03-06 (#0269) | 87 |
-| `+0100` | 2010-05-16 (#0278) | 2010-10-04 (#0695) | 28 |
-| `+0000` | 2010-12-01 (#0734) | 2011-02-22 (#0772) | 11 |
+| `+0000` | 2009-02-11 (#0077) | 2009-02-13 (#0082) | 5 |
+| `+0100` | 2009-05-02 (#0096) | 2009-10-23 (#0118) | 18 |
+| `+0000` | 2009-10-26 (#0120) | 2010-03-06 (#0293) | 87 |
+| `+0100` | 2010-05-16 (#0302) | 2010-10-04 (#0719) | 28 |
+| `+0000` | 2010-12-01 (#0758) | 2011-02-22 (#0796) | 11 |
 
 For comparison, clocks in the UK, Ireland and Portugal were on `+0100` from 29 March to 25 October 2009 and from 28 March to 31 October 2010. US daylight time ran 8 March to 1 November 2009 and 14 March to 7 November 2010.
 
@@ -173,14 +173,14 @@ Checked against the UK calendar: 149 of 149 emails have the offset the UK calend
 
 Emails sent in the weeks when UK and US clocks disagree (these tell the two calendars apart):
 
-- #0096, 2009-10-26 17:50 UTC, offset `+0000`
-- #0097, 2009-10-27 04:45 UTC, offset `+0000`
-- #0098, 2009-10-29 02:05 UTC, offset `+0000`
-- #0099, 2009-10-29 06:38 UTC, offset `+0000`
-- #0100, 2009-10-30 01:05 UTC, offset `+0000`
-- #0101, 2009-10-31 20:09 UTC, offset `+0000`
+- #0120, 2009-10-26 17:50 UTC, offset `+0000`
+- #0121, 2009-10-27 04:45 UTC, offset `+0000`
+- #0122, 2009-10-29 02:05 UTC, offset `+0000`
+- #0123, 2009-10-29 06:38 UTC, offset `+0000`
+- #0124, 2009-10-30 01:05 UTC, offset `+0000`
+- #0125, 2009-10-31 20:09 UTC, offset `+0000`
 
-**Message-IDs on GMX emails** (public list copies only): `4993519E.8080300@gmx.com` (#0060), `49947204.1090202@gmx.com` (#0061), `4994DB78.5080602@gmx.com` (#0062), `4995BC19.80801@gmx.com` (#0063), `4995BFD5.5080007@gmx.com` (#0064). The first block is the send time as a hexadecimal Unix timestamp, the pattern Mozilla mail programs (Thunderbird, SeaMonkey) generate. This is a format match, not proof of the program.
+**Message-IDs on GMX emails** (public list copies only): `4993519E.8080300@gmx.com` (#0077), `49947204.1090202@gmx.com` (#0078), `4994DB78.5080602@gmx.com` (#0079), `4995BC19.80801@gmx.com` (#0081), `4995BFD5.5080007@gmx.com` (#0082). The first block is the send time as a hexadecimal Unix timestamp, the pattern Mozilla mail programs (Thunderbird, SeaMonkey) generate. This is a format match, not proof of the program.
 
 ## 6. Spelling: British against American forms
 
@@ -202,19 +202,20 @@ Emails sent in the weeks when UK and US clocks disagree (these tell the two cale
 | synchronis | 2 | synchroniz | 0 |
 | analys | 2 | analyz | 0 |
 | cancell | 2 | cancel | 5 |
-| labell | 4 | label | 23 |
+| labell | 7 | label | 25 |
+| centre | 0 | center | 1 |
 | defence | 2 | defense | 0 |
 | licence | 0 | license | 9 |
-| cheque | 2 | check | 100 |
+| cheque | 2 | check | 103 |
 | grey | 3 | gray | 0 |
-| programme | 0 | program | 41 |
+| programme | 0 | program | 44 |
 | maths | 2 | math | 0 |
-| whilst | 0 | while | 68 |
+| whilst | 0 | while | 70 |
 | amongst | 0 | among | 1 |
 | learnt | 0 | learned | 1 |
-| got | 44 | gotten | 4 |
+| got | 45 | gotten | 4 |
 | catalogue | 0 | catalog | 6 |
-| dialogue | 0 | dialog | 18 |
+| dialogue | 0 | dialog | 20 |
 | judgement | 0 | judgment | 3 |
 | sceptic | 1 | skeptic | 0 |
 
@@ -224,27 +225,27 @@ Stems are matched at the start of a word ("optimis" counts optimise, optimised, 
 
 | Word | Count | Example (message) |
 |---|---|---|
-| bloody | 1 | "...scription for this thing for general audiences is bloody hard. There's nothing to relate it to...." (#0351) |
-| rubbish | 1 | "...ing for themes is futile, there are thousands of rubbish themes. It turns out the solution is to look at..." (#0124) |
-| cell phone | 1 | "...ke you describe, where it's similar to using your cell phone without really having to think about the per minu..." (#0075) |
-| euros | 3 | "...s become small. For example, if 0.001 is worth 1 Euro, then it might be easier to change where the deci..." (#0069) |
-| cents | 19 | "...s: let the output value from any transaction be 1 cent less than the input value. Either the client sof..." (#0012) |
-| gotta | 2 | "...rd. I still have more testing to do. I guess we gotta test Windows 7 now. mmalmi@cc.hut.fi wrote:..." (#0093) |
-| neat | 3 | "...Neat chart. Difficulty just increased by 4 times, so ..." (#0416) |
-| clever | 2 | "...the real world value of things. If there was some clever way, or if we wanted to trust someone to actively..." (#0066) |
+| bloody | 1 | "...scription for this thing for general audiences is bloody hard. There's nothing to relate it to...." (#0375) |
+| rubbish | 1 | "...ing for themes is futile, there are thousands of rubbish themes. It turns out the solution is to look at..." (#0148) |
+| cell phone | 1 | "...ke you describe, where it's similar to using your cell phone without really having to think about the per minu..." (#0094) |
+| euros | 3 | "...s become small. For example, if 0.001 is worth 1 Euro, then it might be easier to change where the deci..." (#0088) |
+| cents | 20 | "...s: let the output value from any transaction be 1 cent less than the input value. Either the client sof..." (#0012) |
+| gotta | 2 | "...rd. I still have more testing to do. I guess we gotta test Windows 7 now. mmalmi@cc.hut.fi wrote:..." (#0117) |
+| neat | 3 | "...Neat chart. Difficulty just increased by 4 times, so ..." (#0440) |
+| clever | 2 | "...the real world value of things. If there was some clever way, or if we wanted to trust someone to actively..." (#0084) |
 | sweet | 2 | "... Sweet, I was looking for a group like that on Usenet at..." (#0042) |
-| hmm | 1 | "...re of a mystery. The code is completely 32-bit. Hmm, I think the 8 extra registers added by x86-64 mu..." (#0330) |
+| hmm | 1 | "...re of a mystery. The code is completely 32-bit. Hmm, I think the 8 extra registers added by x86-64 mu..." (#0354) |
 
 ## 7. Spaces after a sentence
 
 | Channel | Sentence ends followed by two spaces | by one space | Share with two |
 |---|---|---|---|
-| Emails from vistomail | 311 | 8 | 97.5% |
+| Emails from vistomail | 330 | 9 | 97.3% |
 | Other emails | 14 | 7 | 66.7% |
+| Emails from GMX | 925 | 31 | 96.8% |
 | P2P Foundation posts | 0 | 32 | 0.0% |
-| Emails from GMX | 880 | 28 | 96.9% |
 | BitcoinTalk posts | 1346 | 22 | 98.4% |
-| **All** | 2551 | 97 | 96.3% |
+| **All** | 2615 | 101 | 96.3% |
 
 Only sentence ends inside a line are counted (lowercase letter, punctuation, spaces, capital letter). Two rows say nothing about his typing: the P2P Foundation site collapses repeated spaces, and "Other emails" are copies retyped or pasted by the recipients (Adam Back exhibit, Wei Dai, Jon Matonis, Laszlo Hanyecz, Gavin Andresen).
 
@@ -252,8 +253,8 @@ Only sentence ends inside a line are counted (lowercase letter, punctuation, spa
 
 | Where | Sign-off | Messages |
 |---|---|---|
-| email | (no name at the end) | 197 |
-| email | Satoshi | 26 |
+| email | (no name at the end) | 216 |
+| email | Satoshi | 31 |
 | email | Satoshi Nakamoto | 12 |
 | forum | (no name at the end) | 541 |
 | forum | Satoshi Nakamoto | 1 |

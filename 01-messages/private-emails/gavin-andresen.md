@@ -1,12 +1,12 @@
 # Private email to Gavin Andresen (the last one)
 
-1 messages by Satoshi (#0777 to #0777) plus 1 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+1 messages by Satoshi (#0801 to #0801) plus 1 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0777"></a>
-### #0777 · 2011-04-26 08:29 UTC · alert key
+<a id="m0801"></a>
+### #0801 · 2011-04-26 08:29 UTC · alert key
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Gavin Andresen

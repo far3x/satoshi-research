@@ -8,6 +8,7 @@ Technical artifacts left by Satoshi Nakamoto, one file each. Compiled 2026-12-05
 | [genesis-block.md](genesis-block.md) | Block 0: hash, timestamp, the embedded Times headline, the unspendable 50 BTC, the gap before block 1, block 9 and the first transaction, and the earlier test genesis block in the November 2008 source. |
 | [bitcoin-v0.1-release.md](bitcoin-v0.1-release.md) | The January 2009 release: announcement, release notes, file hashes and provenance, archive and executable internals, build environment, coding habits, the unfinished marketplace and poker code. |
 | [pgp-key.md](pgp-key.md) | The PGP public key: IDs, fingerprints, creation time, algorithms, where it was published, and the finding that no signed message is known. |
+| [onchain-transfers-with-bohm.md](onchain-transfers-with-bohm.md) | The February 2009 test transfers with Nicholas Bohm, matched between his emails and the block chain: three blocks and two addresses that were certainly his, two unspent leftovers, and a test of the Patoshi list against them. |
 | [network-traces.md](network-traces.md) | Email header evidence (server zone, mail software, UTC offsets), the January 2009 debug log and the Los Angeles area IP address attributed to Satoshi's node, with a reliability rating for each trace. |
 
 Related files in `02-facts/`: `identifiers.md` (every name, account, address and key), `known-details.md` (documented facts about the person, by topic), `timeline.md` (dated events).

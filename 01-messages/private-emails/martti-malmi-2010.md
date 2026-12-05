@@ -1,6 +1,6 @@
 # Private emails with Martti Malmi (sirius), 2010
 
-63 messages by Satoshi (#0191 to #0765) plus 52 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+63 messages by Satoshi (#0215 to #0789) plus 52 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
@@ -55,8 +55,8 @@ version (with ia32-libs) also, but it didn't find the shared libraries.
 ```
 
 ---
-<a id="m0197"></a>
-### #0197 · 2010-02-04 02:20 UTC · Exchange ideas
+<a id="m0221"></a>
+### #0221 · 2010-02-04 02:20 UTC · Exchange ideas
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -91,8 +91,8 @@ credit card.
 ```
 
 ---
-<a id="m0196"></a>
-### #0196 · 2010-02-04 01:32 UTC · Exchange options
+<a id="m0220"></a>
+### #0220 · 2010-02-04 01:32 UTC · Exchange options
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -125,8 +125,8 @@ if only within Europe)
 ```
 
 ---
-<a id="m0191"></a>
-### #0191 · 2010-02-03 20:25 UTC · Re: Bitcoin API
+<a id="m0215"></a>
+### #0215 · 2010-02-03 20:25 UTC · Re: Bitcoin API
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -266,8 +266,8 @@ now (wxServer, wxClient, wxConnection). I'll look more into it.
 ```
 
 ---
-<a id="m0198"></a>
-### #0198 · 2010-02-04 18:50 UTC · Re: Bitcoin API
+<a id="m0222"></a>
+### #0222 · 2010-02-04 18:50 UTC · Re: Bitcoin API
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -284,8 +284,8 @@ to .tar.bz2 or just do tar -jxvf
 ```
 
 ---
-<a id="m0199"></a>
-### #0199 · 2010-02-04 19:33 UTC · UTF-8 to ANSI hack in CAboutDialog
+<a id="m0223"></a>
+### #0223 · 2010-02-04 19:33 UTC · UTF-8 to ANSI hack in CAboutDialog
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -310,8 +310,8 @@ character, which this hack fixes up for the non-unicode (ansi) case.
 ```
 
 ---
-<a id="m0200"></a>
-### #0200 · 2010-02-04 19:59 UTC · Re: Bitcoin API
+<a id="m0224"></a>
+### #0224 · 2010-02-04 19:59 UTC · Re: Bitcoin API
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -354,8 +354,8 @@ its standard libraries.
 ```
 
 ---
-<a id="m0201"></a>
-### #0201 · 2010-02-05 04:08 UTC · Re: Bitcoin API research status
+<a id="m0225"></a>
+### #0225 · 2010-02-05 04:08 UTC · Re: Bitcoin API research status
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -457,8 +457,8 @@ would reach nearly as many customers as credit cards do.
 ```
 
 ---
-<a id="m0202"></a>
-### #0202 · 2010-02-05 18:29 UTC · Re: Exchange options
+<a id="m0226"></a>
+### #0226 · 2010-02-05 18:29 UTC · Re: Exchange options
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -524,8 +524,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0203"></a>
-### #0203 · 2010-02-05 18:39 UTC · Re: UTF-8 to ANSI hack in CAboutDialog
+<a id="m0227"></a>
+### #0227 · 2010-02-05 18:39 UTC · Re: UTF-8 to ANSI hack in CAboutDialog
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -561,8 +561,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0208"></a>
-### #0208 · 2010-02-07 06:12 UTC · JSON-RPC status
+<a id="m0232"></a>
+### #0232 · 2010-02-07 06:12 UTC · JSON-RPC status
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -610,8 +610,8 @@ its api.
 ```
 
 ---
-<a id="m0211"></a>
-### #0211 · 2010-02-08 15:28 UTC · Translation
+<a id="m0235"></a>
+### #0235 · 2010-02-08 15:28 UTC · Translation
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -676,8 +676,8 @@ files we need to backup than those located in the "sites" directory?
 ```
 
 ---
-<a id="m0214"></a>
-### #0214 · 2010-02-11 22:58 UTC · Re: Translation
+<a id="m0238"></a>
+### #0238 · 2010-02-11 22:58 UTC · Re: Translation
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -733,8 +733,8 @@ country. The law monopoly here is less uncivilized than many others.
 ```
 
 ---
-<a id="m0219"></a>
-### #0219 · 2010-02-13 01:08 UTC · Re: JSON-RPC status
+<a id="m0243"></a>
+### #0243 · 2010-02-13 01:08 UTC · Re: JSON-RPC status
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -833,8 +833,8 @@ store my money there and the customer pays the fees.
 ```
 
 ---
-<a id="m0223"></a>
-### #0223 · 2010-02-14 21:48 UTC · Re: JSON-RPC status
+<a id="m0247"></a>
+### #0247 · 2010-02-14 21:48 UTC · Re: JSON-RPC status
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -885,8 +885,8 @@ easy to use.
 ```
 
 ---
-<a id="m0225"></a>
-### #0225 · 2010-02-15 18:11 UTC · Re: JSON-RPC status
+<a id="m0249"></a>
+### #0249 · 2010-02-15 18:11 UTC · Re: JSON-RPC status
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -965,8 +965,8 @@ own main method.
 ```
 
 ---
-<a id="m0234"></a>
-### #0234 · 2010-02-22 20:17 UTC · Re: Non-GUI option
+<a id="m0258"></a>
+### #0258 · 2010-02-22 20:17 UTC · Re: Non-GUI option
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -994,8 +994,8 @@ describe them?  Is there any traditional standard?  I'm currently using:
 ```
 
 ---
-<a id="m0237"></a>
-### #0237 · 2010-02-23 01:41 UTC · Re: Non-GUI option
+<a id="m0261"></a>
+### #0261 · 2010-02-23 01:41 UTC · Re: Non-GUI option
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -1090,8 +1090,8 @@ keep the translations up to date.
 ```
 
 ---
-<a id="m0244"></a>
-### #0244 · 2010-02-24 06:34 UTC · Re: Non-GUI option
+<a id="m0268"></a>
+### #0268 · 2010-02-24 06:34 UTC · Re: Non-GUI option
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1127,8 +1127,8 @@ memory and finally crashes. Could you please send me again the latest
 ```
 
 ---
-<a id="m0257"></a>
-### #0257 · 2010-02-28 14:47 UTC · Re: Bitcoind
+<a id="m0281"></a>
+### #0281 · 2010-02-28 14:47 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1232,8 +1232,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0258"></a>
-### #0258 · 2010-02-28 20:09 UTC · Re: Bitcoind
+<a id="m0282"></a>
+### #0282 · 2010-02-28 20:09 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1309,8 +1309,8 @@ This was from the compilation you sent, the same problem occurred with it.
 ```
 
 ---
-<a id="m0260"></a>
-### #0260 · 2010-03-02 22:27 UTC · Re: Bitcoind
+<a id="m0284"></a>
+### #0284 · 2010-03-02 22:27 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1404,8 +1404,8 @@ ThreadIRCSeed fixed the problem.
 ```
 
 ---
-<a id="m0261"></a>
-### #0261 · 2010-03-03 03:54 UTC · Re: Bitcoind
+<a id="m0285"></a>
+### #0285 · 2010-03-03 03:54 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1540,8 +1540,8 @@ debug.log attached
 ```
 
 ---
-<a id="m0263"></a>
-### #0263 · 2010-03-03 17:15 UTC · Re: Bitcoind
+<a id="m0287"></a>
+### #0287 · 2010-03-03 17:15 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1784,8 +1784,8 @@ instance of 'std::bad_alloc'".
 ```
 
 ---
-<a id="m0265"></a>
-### #0265 · 2010-03-05 00:42 UTC · Re: Bitcoind
+<a id="m0289"></a>
+### #0289 · 2010-03-05 00:42 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1907,8 +1907,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0266"></a>
-### #0266 · 2010-03-05 00:54 UTC · Re: Bitcoind
+<a id="m0290"></a>
+### #0290 · 2010-03-05 00:54 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2205,8 +2205,8 @@ Great! Works fine now.
 ```
 
 ---
-<a id="m0267"></a>
-### #0267 · 2010-03-05 01:42 UTC · Re: Bitcoind
+<a id="m0291"></a>
+### #0291 · 2010-03-05 01:42 UTC · Re: Bitcoind
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2302,8 +2302,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0269"></a>
-### #0269 · 2010-03-06 06:39 UTC · Blog
+<a id="m0293"></a>
+### #0293 · 2010-03-06 06:39 UTC · Blog
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2383,8 +2383,8 @@ Best regards.
 ```
 
 ---
-<a id="m0278"></a>
-### #0278 · 2010-05-16 19:12 UTC · Re: Status update
+<a id="m0302"></a>
+### #0302 · 2010-05-16 19:12 UTC · Re: Status update
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2442,8 +2442,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0321"></a>
-### #0321 · 2010-06-22 17:36 UTC · 0.3.0 rc1 quickie download link
+<a id="m0345"></a>
+### #0345 · 2010-06-22 17:36 UTC · 0.3.0 rc1 quickie download link
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2496,8 +2496,8 @@ for donations in BTC on the forum.
 ```
 
 ---
-<a id="m0327"></a>
-### #0327 · 2010-06-23 20:33 UTC · Re: donation
+<a id="m0351"></a>
+### #0351 · 2010-06-23 20:33 UTC · Re: donation
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2550,8 +2550,8 @@ Finland
 ```
 
 ---
-<a id="m0352"></a>
-### #0352 · 2010-07-06 02:59 UTC · Anonymous, homepage changes
+<a id="m0376"></a>
+### #0376 · 2010-07-06 02:59 UTC · Anonymous, homepage changes
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2599,8 +2599,8 @@ look.
 ```
 
 ---
-<a id="m0353"></a>
-### #0353 · 2010-07-06 18:03 UTC · 0.3.0 released
+<a id="m0377"></a>
+### #0377 · 2010-07-06 18:03 UTC · 0.3.0 released
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2634,8 +2634,8 @@ and Joozero)
 ```
 
 ---
-<a id="m0355"></a>
-### #0355 · 2010-07-06 18:40 UTC · Re: 0.3.0 released
+<a id="m0379"></a>
+### #0379 · 2010-07-06 18:40 UTC · Re: 0.3.0 released
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2680,8 +2680,8 @@ Satoshi Nakamoto wrote:
 ```
 
 ---
-<a id="m0357"></a>
-### #0357 · 2010-07-06 21:53 UTC · [bitcoin-list] Bitcoin 0.3 released!
+<a id="m0381"></a>
+### #0381 · 2010-07-06 21:53 UTC · [bitcoin-list] Bitcoin 0.3 released!
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** bitcoin-list@lists.sourceforge.net
@@ -2773,8 +2773,8 @@ Ok, that sounds reasonable.
 ```
 
 ---
-<a id="m0378"></a>
-### #0378 · 2010-07-14 21:52 UTC · Fwd: Re: bitcoin!!!!
+<a id="m0402"></a>
+### #0402 · 2010-07-14 21:52 UTC · Fwd: Re: bitcoin!!!!
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2816,8 +2816,8 @@ that wiki page.
 ```
 
 ---
-<a id="m0385"></a>
-### #0385 · 2010-07-15 17:41 UTC · bitcoin.org drupal users
+<a id="m0409"></a>
+### #0409 · 2010-07-15 17:41 UTC · bitcoin.org drupal users
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2843,8 +2843,8 @@ translated pages)
 ```
 
 ---
-<a id="m0386"></a>
-### #0386 · 2010-07-15 17:43 UTC · Fwd: Please update the bitcoin FAQ so new member can have the right info
+<a id="m0410"></a>
+### #0410 · 2010-07-15 17:43 UTC · Fwd: Please update the bitcoin FAQ so new member can have the right info
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2884,8 +2884,8 @@ the backup will be correct."
 ```
 
 ---
-<a id="m0392"></a>
-### #0392 · 2010-07-15 20:00 UTC · bitcoin.org server
+<a id="m0416"></a>
+### #0416 · 2010-07-15 20:00 UTC · bitcoin.org server
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3031,8 +3031,8 @@ to arrive.
 ```
 
 ---
-<a id="m0434"></a>
-### #0434 · 2010-07-18 15:23 UTC · wiki
+<a id="m0458"></a>
+### #0458 · 2010-07-18 15:23 UTC · wiki
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3053,8 +3053,8 @@ can log in to edit, is there some problem with the server or something?
 ```
 
 ---
-<a id="m0433"></a>
-### #0433 · 2010-07-18 15:23 UTC · Re: Fwd: bitcoin hosting
+<a id="m0457"></a>
+### #0457 · 2010-07-18 15:23 UTC · Re: Fwd: bitcoin hosting
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3204,8 +3204,8 @@ perfect-privacy.com in mind. We could also make the offer public.
 ```
 
 ---
-<a id="m0449"></a>
-### #0449 · 2010-07-21 22:28 UTC · Re: Donation
+<a id="m0473"></a>
+### #0473 · 2010-07-21 22:28 UTC · Re: Donation
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3302,8 +3302,8 @@ more coins at bitcoinmarket.com than at my service.
 ```
 
 ---
-<a id="m0451"></a>
-### #0451 · 2010-07-23 15:59 UTC · Re: Donation
+<a id="m0475"></a>
+### #0475 · 2010-07-23 15:59 UTC · Re: Donation
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3354,8 +3354,8 @@ reported on the forums: /usr/lib/libstdc++.so.6: version
 ```
 
 ---
-<a id="m0463"></a>
-### #0463 · 2010-07-24 14:38 UTC · Re: Donation
+<a id="m0487"></a>
+### #0487 · 2010-07-24 14:38 UTC · Re: Donation
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3373,8 +3373,8 @@ bitcoinmarket.com.
 ```
 
 ---
-<a id="m0477"></a>
-### #0477 · 2010-07-26 18:22 UTC · Re: /usr/lib/libstdc++.so.6: version `GLIBCXX_3.4.11'
+<a id="m0501"></a>
+### #0501 · 2010-07-26 18:22 UTC · Re: /usr/lib/libstdc++.so.6: version `GLIBCXX_3.4.11'
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3396,8 +3396,8 @@ Make sure you upgrade to Bitcoin 0.3.3 as soon as possible.
 ```
 
 ---
-<a id="m0488"></a>
-### #0488 · 2010-07-29 02:18 UTC · Forum e-mail notifications and PBL blacklist and wiki registration
+<a id="m0512"></a>
+### #0512 · 2010-07-29 02:18 UTC · Forum e-mail notifications and PBL blacklist and wiki registration
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3438,8 +3438,8 @@ I think that's the only way to make sure the forum can't be used to send
 to other people's e-mail addresses and potentially use it to spam.
 
 ---
-<a id="m0498"></a>
-### #0498 · 2010-07-30 05:34 UTC · [bitcoin-list] Alert: upgrade to bitcoin 0.3.6
+<a id="m0522"></a>
+### #0522 · 2010-07-30 05:34 UTC · [bitcoin-list] Alert: upgrade to bitcoin 0.3.6
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** bitcoin-list@lists.sourceforge.net
@@ -3465,8 +3465,8 @@ https://lists.sourceforge.net/lists/listinfo/bitcoin-list
 ```
 
 ---
-<a id="m0511"></a>
-### #0511 · 2010-08-02 20:56 UTC · [Fwd: no activation mail]
+<a id="m0535"></a>
+### #0535 · 2010-08-02 20:56 UTC · [Fwd: no activation mail]
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3518,8 +3518,8 @@ Youri
 ```
 
 ---
-<a id="m0512"></a>
-### #0512 · 2010-08-02 21:08 UTC · Disabled some notifications
+<a id="m0536"></a>
+### #0536 · 2010-08-02 21:08 UTC · Disabled some notifications
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3537,8 +3537,8 @@ edit the php code.
 ```
 
 ---
-<a id="m0513"></a>
-### #0513 · 2010-08-02 21:09 UTC · [Fwd: Forum e-mail notifications and PBL blacklist and wiki registration]
+<a id="m0537"></a>
+### #0537 · 2010-08-02 21:09 UTC · [Fwd: Forum e-mail notifications and PBL blacklist and wiki registration]
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3793,8 +3793,8 @@ $3500 made 2608.28€.
 ```
 
 ---
-<a id="m0547"></a>
-### #0547 · 2010-08-11 01:54 UTC · Re: [Fwd: Forum e-mail notifications and PBL blacklist and wiki	registration]
+<a id="m0571"></a>
+### #0571 · 2010-08-11 01:54 UTC · Re: [Fwd: Forum e-mail notifications and PBL blacklist and wiki	registration]
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3951,8 +3951,8 @@ email.
 ```
 
 ---
-<a id="m0548"></a>
-### #0548 · 2010-08-11 20:00 UTC · Re: [Fwd: Forum e-mail notifications and PBL blacklist and wiki	registration]
+<a id="m0572"></a>
+### #0572 · 2010-08-11 20:00 UTC · Re: [Fwd: Forum e-mail notifications and PBL blacklist and wiki	registration]
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -4044,8 +4044,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0575"></a>
-### #0575 · 2010-08-15 20:37 UTC · [bitcoin-list] ALERT - we are investigating a problem
+<a id="m0599"></a>
+### #0599 · 2010-08-15 20:37 UTC · [bitcoin-list] ALERT - we are investigating a problem
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** bitcoin-list@lists.sourceforge.net
@@ -4071,8 +4071,8 @@ https://lists.sourceforge.net/lists/listinfo/bitcoin-list
 ```
 
 ---
-<a id="m0633"></a>
-### #0633 · 2010-08-27 02:36 UTC · [Fwd: SweepMines now accept bitcoins]
+<a id="m0657"></a>
+### #0657 · 2010-08-27 02:36 UTC · [Fwd: SweepMines now accept bitcoins]
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -4136,8 +4136,8 @@ Thank you.
 ```
 
 ---
-<a id="m0687"></a>
-### #0687 · 2010-10-03 20:27 UTC · SMF php code
+<a id="m0711"></a>
+### #0711 · 2010-10-03 20:27 UTC · SMF php code
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -4176,8 +4176,8 @@ url and 0 posts.
 ```
 
 ---
-<a id="m0695"></a>
-### #0695 · 2010-10-04 19:05 UTC · Re: SMF php code
+<a id="m0719"></a>
+### #0719 · 2010-10-04 19:05 UTC · Re: SMF php code
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -4223,8 +4223,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0734"></a>
-### #0734 · 2010-12-01 00:58 UTC · [Fwd: Bitcoin.org is down]
+<a id="m0758"></a>
+### #0758 · 2010-12-01 00:58 UTC · [Fwd: Bitcoin.org is down]
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -4243,8 +4243,8 @@ Bitcoin.org has been down for several hours.
 ```
 
 ---
-<a id="m0736"></a>
-### #0736 · 2010-12-02 22:00 UTC · What was the bitcoin.org outage?
+<a id="m0760"></a>
+### #0760 · 2010-12-02 22:00 UTC · What was the bitcoin.org outage?
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -4291,8 +4291,8 @@ optimize resources otherwise. Should we make a recruitment thread on
 the forum?
 
 ---
-<a id="m0737"></a>
-### #0737 · 2010-12-03 19:58 UTC · Re: What was the bitcoin.org outage?
+<a id="m0761"></a>
+### #0761 · 2010-12-03 19:58 UTC · Re: What was the bitcoin.org outage?
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -4336,8 +4336,8 @@ Ok, I'll ask him.
 ```
 
 ---
-<a id="m0739"></a>
-### #0739 · 2010-12-06 16:08 UTC · Re: What was the bitcoin.org outage?
+<a id="m0763"></a>
+### #0763 · 2010-12-06 16:08 UTC · Re: What was the bitcoin.org outage?
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -4415,8 +4415,8 @@ free to reboot if needed.
 ```
 
 ---
-<a id="m0740"></a>
-### #0740 · 2010-12-07 15:38 UTC · Project Developers
+<a id="m0764"></a>
+### #0764 · 2010-12-07 15:38 UTC · Project Developers
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -4451,8 +4451,8 @@ Ok. You can include the e-mail address.
 ```
 
 ---
-<a id="m0743"></a>
-### #0743 · 2010-12-08 23:09 UTC · [bitcoin-list] Bitcoin 0.3.18 is released
+<a id="m0767"></a>
+### #0767 · 2010-12-08 23:09 UTC · [bitcoin-list] Bitcoin 0.3.18 is released
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** bitcoin-list@lists.sourceforge.net
@@ -4514,8 +4514,8 @@ so I resized the server from 512MB to 1024MB of memory.
 ```
 
 ---
-<a id="m0763"></a>
-### #0763 · 2010-12-13 16:11 UTC · [bitcoin-list] Bitcoin 0.3.19 is released
+<a id="m0787"></a>
+### #0787 · 2010-12-13 16:11 UTC · [bitcoin-list] Bitcoin 0.3.19 is released
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** bitcoin-list@lists.sourceforge.net
@@ -4568,8 +4568,8 @@ places.
 ```
 
 ---
-<a id="m0765"></a>
-### #0765 · 2010-12-20 18:10 UTC · Re: Bitcoin.org backups
+<a id="m0789"></a>
+### #0789 · 2010-12-20 18:10 UTC · Re: Bitcoin.org backups
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Gavin Andresen \<gavinandresen@gmail.com>

@@ -73,6 +73,10 @@ SECTIONS = [
         ("Writing a description for this thing for general audiences is bloody hard.", "The one 'bloody' in the corpus."),
     ]),
     ('His computers and tools', [
+        ("I haven't tested Vista yet but I'm getting a copy tomorrow.",
+         "26 January 2009. He was not running Windows Vista, two years after its release."),
+        ("I sent it from satoshin@gmx.com because it's a lot easier to send attachments from there.",
+         "30 January 2009: the first known use of the GMX address, and his reason for it."),
         ("It's Windows, so I guess OLE/COM is the interface.", "May 2009: the software was Windows only."),
         ("I can't use MSVC 6.0 for the release because its optimization of the SHA-256 routines is too slow.",
          "MSVC 6.0 is a 1998 Microsoft compiler."),
@@ -99,6 +103,10 @@ SECTIONS = [
     ('His network and location', [
         ("Unfortunately, I can't receive incoming connections from where I am, which has made things more difficult.",
          "January 2009. He could not open a port on the connection he was using."),
+        ("I run a node but I can't accept incoming connections and if your IP address changed then I would have lost contact with you.",
+         "July 2009, six months later: still the same limit, so it was not a temporary location."),
+        ("You should set your router to forward port 8333 so you can receive incoming connections.",
+         "June 2009. He knew the fix for a home router and gave it to others, so his own limit was not a matter of know-how."),
         ("Right now (04:50 GMT) my node is connecting to yours and getting zombie connections each time.",
          "He gives the time in GMT."),
         ("Sourceforge is so slow right now I can't even get the login page to load.", ""),

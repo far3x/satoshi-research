@@ -1,12 +1,12 @@
 # Messages after April 2011 (disputed, never signed)
 
-3 messages by Satoshi (#0778 to #0780). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+3 messages by Satoshi (#0802 to #0804). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0778"></a>
-### #0778 · 2014-03-07 01:17 UTC · Bitcoin open source implementation of P2P currency
+<a id="m0802"></a>
+### #0802 · 2014-03-07 01:17 UTC · Bitcoin open source implementation of P2P currency
 
 > **DISPUTED.** Posted from the old account years after his last verified message; never signed. Authenticity is disputed.
 
@@ -19,8 +19,8 @@ Numbers are the position of each message in the full chronological list. Text is
 I am not Dorian Nakamoto.
 
 ---
-<a id="m0779"></a>
-### #0779 · 2015-08-15 17:43 UTC · [bitcoin-dev] Bitcoin XT Fork
+<a id="m0803"></a>
+### #0803 · 2015-08-15 17:43 UTC · [bitcoin-dev] Bitcoin XT Fork
 
 > **DISPUTED.** Sent to the bitcoin-dev list from the vistomail address more than four years after his last verified message. The headers show it passing through vistomail's own server, so someone had access to that account or to the provider. It is not signed with his PGP key and developers on the list treated it as unverified.
 
@@ -102,8 +102,8 @@ X-List-Received-Date: Sat, 15 Aug 2015 19:00:07 -0000
 </details>
 
 ---
-<a id="m0780"></a>
-### #0780 · 2015-12-10 06:54 UTC · [bitcoin-dev] Not this again.
+<a id="m0804"></a>
+### #0804 · 2015-12-10 06:54 UTC · [bitcoin-dev] Not this again.
 
 > **DISPUTED.** Sent to the bitcoin-dev list two days after Wired and Gizmodo named Craig Wright. The headers show it did not come from vistomail's server: the relay was a residential cable address presenting itself as mail.vistomail.com, with no Date or Message-ID of its own. That is the pattern of a forged sender address.
 

@@ -1,6 +1,6 @@
 # Private emails with Mike Hearn
 
-16 messages by Satoshi (#0069 to #0776) plus 17 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+16 messages by Satoshi (#0088 to #0800) plus 17 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
@@ -64,8 +64,8 @@ thanks -mike
 ```
 
 ---
-<a id="m0069"></a>
-### #0069 · 2009-04-12 22:44 (local time, zone unknown) · Questions about BitCoin
+<a id="m0088"></a>
+### #0088 · 2009-04-12 22:44 (local time, zone unknown) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -185,8 +185,8 @@ events.
 ```
 
 ---
-<a id="m0070"></a>
-### #0070 · 2009-04-13 23:00 (local time, zone unknown) · Questions about BitCoin
+<a id="m0089"></a>
+### #0089 · 2009-04-13 23:00 (local time, zone unknown) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -245,8 +245,8 @@ Satoshi
 [Quoted text hidden]
 
 ---
-<a id="m0071"></a>
-### #0071 · 2009-04-13 23:11 (local time, zone unknown) · Questions about BitCoin
+<a id="m0090"></a>
+### #0090 · 2009-04-13 23:11 (local time, zone unknown) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -281,8 +281,8 @@ people something to do with their newly minted bitcoins?
 ```
 
 ---
-<a id="m0072"></a>
-### #0072 · 2009-04-14 19:41 (local time, zone unknown) · Questions about BitCoin
+<a id="m0091"></a>
+### #0091 · 2009-04-14 19:41 (local time, zone unknown) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -320,8 +320,8 @@ block?
 ```
 
 ---
-<a id="m0073"></a>
-### #0073 · 2009-04-18 18:16 (local time, zone unknown) · Questions about BitCoin
+<a id="m0092"></a>
+### #0092 · 2009-04-18 18:16 (local time, zone unknown) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -367,8 +367,8 @@ into the block directly.
 ```
 
 ---
-<a id="m0074"></a>
-### #0074 · 2009-04-18 22:52 (local time, zone unknown) · Questions about BitCoin
+<a id="m0093"></a>
+### #0093 · 2009-04-18 22:52 (local time, zone unknown) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -441,8 +441,8 @@ efficiently.
 ```
 
 ---
-<a id="m0075"></a>
-### #0075 · 2009-04-19 02:14 (local time, zone unknown) · Questions about BitCoin
+<a id="m0094"></a>
+### #0094 · 2009-04-19 02:14 (local time, zone unknown) · Questions about BitCoin
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -491,8 +491,8 @@ chargebacks risk making it illegal?
 ```
 
 ---
-<a id="m0076"></a>
-### #0076 · 2009-04-27 00:11 (local time, zone unknown) · Lack of chargeback support
+<a id="m0095"></a>
+### #0095 · 2009-04-27 00:11 (local time, zone unknown) · Lack of chargeback support
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -549,8 +549,8 @@ fundamental?
 ```
 
 ---
-<a id="m0766"></a>
-### #0766 · 2010-12-29 22:42 (local time, zone unknown) · More BitCoin questions
+<a id="m0790"></a>
+### #0790 · 2010-12-29 22:42 (local time, zone unknown) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -993,8 +993,8 @@ too many installations.
 ```
 
 ---
-<a id="m0768"></a>
-### #0768 · 2011-01-07 13:00 (local time, zone unknown) · More BitCoin questions
+<a id="m0792"></a>
+### #0792 · 2011-01-07 13:00 (local time, zone unknown) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -1035,8 +1035,8 @@ Feb, touch wood.
 ```
 
 ---
-<a id="m0769"></a>
-### #0769 · 2011-01-10 16:34 (local time, zone unknown) · More BitCoin questions
+<a id="m0793"></a>
+### #0793 · 2011-01-10 16:34 (local time, zone unknown) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -1096,8 +1096,8 @@ Hal (i presume this is Hal Finney) seems to think the curve is at higher risk of
 [Quoted text hidden]
 
 ---
-<a id="m0770"></a>
-### #0770 · 2011-01-10 20:47 (local time, zone unknown) · More BitCoin questions
+<a id="m0794"></a>
+### #0794 · 2011-01-10 20:47 (local time, zone unknown) · More BitCoin questions
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -1183,8 +1183,8 @@ thanks!
 ```
 
 ---
-<a id="m0773"></a>
-### #0773 · 2011-03-09 17:15 (local time, zone unknown) · Open sourced my Java SPV impl
+<a id="m0797"></a>
+### #0797 · 2011-03-09 17:15 (local time, zone unknown) · Open sourced my Java SPV impl
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -1300,8 +1300,8 @@ But I didn't understand your comment about having 200 bytes for backwards compat
 Thanks!
 
 ---
-<a id="m0774"></a>
-### #0774 · 2011-03-09 19:39 (local time, zone unknown) · Open sourced my Java SPV impl
+<a id="m0798"></a>
+### #0798 · 2011-03-09 19:39 (local time, zone unknown) · Open sourced my Java SPV impl
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -1439,8 +1439,8 @@ What do you think?
 ```
 
 ---
-<a id="m0775"></a>
-### #0775 · 2011-04-20 11:39 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
+<a id="m0799"></a>
+### #0799 · 2011-04-20 11:39 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>
@@ -1510,8 +1510,8 @@ Another is the economics of mining after the transition to a fully fee based sys
 As always thanks for your insights.
 
 ---
-<a id="m0776"></a>
-### #0776 · 2011-04-23 15:40 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
+<a id="m0800"></a>
+### #0800 · 2011-04-23 15:40 (local time, zone unknown) · Holding coins in an unspendable state for a rolling time window
 
 - **From:** satoshin@gmx.com
 - **To:** Mike Hearn \<mike@plan99.net>

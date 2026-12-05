@@ -1,12 +1,12 @@
 # Private email to Jon Matonis
 
-1 messages by Satoshi (#0264 to #0264). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+1 messages by Satoshi (#0288 to #0288). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0264"></a>
-### #0264 · 2010-03-04 21:55 (local time, zone unknown) · Re: Introduction
+<a id="m0288"></a>
+### #0288 · 2010-03-04 21:55 (local time, zone unknown) · Re: Introduction
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Jon Matonis \<matonis@yahoo.com>

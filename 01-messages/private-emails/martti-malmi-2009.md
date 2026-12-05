@@ -1,12 +1,12 @@
 # Private emails with Martti Malmi (sirius), 2009
 
-78 messages by Satoshi (#0077 to #0179) plus 60 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+78 messages by Satoshi (#0096 to #0203) plus 60 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0077"></a>
-### #0077 · 2009-05-02 17:06 UTC · Re: Bitcoin
+<a id="m0096"></a>
+### #0096 · 2009-05-02 17:06 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<sirius-m@users.sourceforge.net>
@@ -161,8 +161,8 @@ Quoting Satoshi Nakamoto <satoshin@gmx.com>:
 ```
 
 ---
-<a id="m0078"></a>
-### #0078 · 2009-05-03 22:32 UTC · Re: Bitcoin
+<a id="m0097"></a>
+### #0097 · 2009-05-03 22:32 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1222,8 +1222,8 @@ bitcoin network node.
 ```
 
 ---
-<a id="m0079"></a>
-### #0079 · 2009-05-04 15:51 UTC · Re: Bitcoin
+<a id="m0098"></a>
+### #0098 · 2009-05-04 15:51 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1462,8 +1462,8 @@ anyone can do it.
 ```
 
 ---
-<a id="m0080"></a>
-### #0080 · 2009-05-05 17:39 UTC · Re: Bitcoin
+<a id="m0099"></a>
+### #0099 · 2009-05-05 17:39 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1583,8 +1583,8 @@ And of course I'll continue improving the contents also.
 ```
 
 ---
-<a id="m0081"></a>
-### #0081 · 2009-05-07 02:35 UTC · Re: Bitcoin
+<a id="m0100"></a>
+### #0100 · 2009-05-07 02:35 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1732,8 +1732,8 @@ http://apps.sourceforge.net/trac/sourceforge/ticket/300
 ```
 
 ---
-<a id="m0082"></a>
-### #0082 · 2009-05-24 22:03 UTC · Re: Bitcoin
+<a id="m0102"></a>
+### #0102 · 2009-05-24 22:03 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1854,8 +1854,8 @@ http://apps.sourceforge.net/trac/sourceforge/wiki/Use%20of%20sflogo%20for%20stat
 ```
 
 ---
-<a id="m0083"></a>
-### #0083 · 2009-06-11 21:24 UTC · Re: Bitcoin
+<a id="m0104"></a>
+### #0104 · 2009-06-11 21:24 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -1941,8 +1941,8 @@ write on the forums and to the wiki.
 ```
 
 ---
-<a id="m0084"></a>
-### #0084 · 2009-06-14 20:30 UTC · Re: Bitcoin
+<a id="m0105"></a>
+### #0105 · 2009-06-14 20:30 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2015,8 +2015,8 @@ sirius-m
 ```
 
 ---
-<a id="m0085"></a>
-### #0085 · 2009-07-21 03:14 UTC · Re: Bitcoin
+<a id="m0109"></a>
+### #0109 · 2009-07-21 03:14 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2213,8 +2213,8 @@ Quote mmalmi@cc.hut.fi:
 ```
 
 ---
-<a id="m0086"></a>
-### #0086 · 2009-08-24 22:00 UTC · Re: Bitcoin
+<a id="m0110"></a>
+### #0110 · 2009-08-24 22:00 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2330,8 +2330,8 @@ open source projects to have .org so it's not so bad.
 ```
 
 ---
-<a id="m0087"></a>
-### #0087 · 2009-08-24 22:04 UTC · Re: Bitcoin
+<a id="m0111"></a>
+### #0111 · 2009-08-24 22:04 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2421,8 +2421,8 @@ when running the program on a remote server with a console access only.
 ```
 
 ---
-<a id="m0088"></a>
-### #0088 · 2009-08-29 17:31 UTC · Re: Bitcoin
+<a id="m0112"></a>
+### #0112 · 2009-08-29 17:31 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2480,8 +2480,8 @@ Did you get your Sourceforge account work yet?
 ```
 
 ---
-<a id="m0089"></a>
-### #0089 · 2009-09-30 18:12 UTC · Re: Bitcoin
+<a id="m0113"></a>
+### #0113 · 2009-09-30 18:12 UTC · Re: Bitcoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2540,8 +2540,8 @@ developers). I just sent the guy an email.
 ```
 
 ---
-<a id="m0090"></a>
-### #0090 · 2009-10-16 18:41 UTC · Re: Setup, Autorun, v0.1.6
+<a id="m0114"></a>
+### #0114 · 2009-10-16 18:41 UTC · Re: Setup, Autorun, v0.1.6
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2603,8 +2603,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0091"></a>
-### #0091 · 2009-10-18 17:59 UTC · Re: Setup, Autorun, v0.1.6
+<a id="m0115"></a>
+### #0115 · 2009-10-18 17:59 UTC · Re: Setup, Autorun, v0.1.6
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2679,8 +2679,8 @@ try again with the older code.
 ```
 
 ---
-<a id="m0092"></a>
-### #0092 · 2009-10-18 23:11 UTC · Re: Setup, Autorun, v0.1.6
+<a id="m0116"></a>
+### #0116 · 2009-10-18 23:11 UTC · Re: Setup, Autorun, v0.1.6
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2775,8 +2775,8 @@ works just as well
 ```
 
 ---
-<a id="m0093"></a>
-### #0093 · 2009-10-21 17:58 UTC · Re: Setup, Autorun, v0.1.6
+<a id="m0117"></a>
+### #0117 · 2009-10-21 17:58 UTC · Re: Setup, Autorun, v0.1.6
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -2837,8 +2837,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0094"></a>
-### #0094 · 2009-10-23 23:55 UTC · Re: [bitcoin-list] Does Bitcoin Crash in Windows?
+<a id="m0118"></a>
+### #0118 · 2009-10-23 23:55 UTC · Re: [bitcoin-list] Does Bitcoin Crash in Windows?
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -2897,8 +2897,8 @@ https://lists.sourceforge.net/lists/listinfo/bitcoin-list
 ```
 
 ---
-<a id="m0096"></a>
-### #0096 · 2009-10-26 17:50 UTC · Fw: bitcoin.sourceforge.net
+<a id="m0120"></a>
+### #0120 · 2009-10-26 17:50 UTC · Fw: bitcoin.sourceforge.net
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -2986,8 +2986,8 @@ windows-only-functions used in the code?
 ```
 
 ---
-<a id="m0097"></a>
-### #0097 · 2009-10-27 04:45 UTC · Re: Fw: bitcoin.sourceforge.net
+<a id="m0121"></a>
+### #0121 · 2009-10-27 04:45 UTC · Re: Fw: bitcoin.sourceforge.net
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3128,8 +3128,8 @@ their POSIX equivalents, and now it only gives a few errors, mostly  svn/branche
 I'll do it.
 
 ---
-<a id="m0098"></a>
-### #0098 · 2009-10-29 02:05 UTC · Re: Fw: bitcoin.sourceforge.net
+<a id="m0122"></a>
+### #0122 · 2009-10-29 02:05 UTC · Re: Fw: bitcoin.sourceforge.net
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3172,8 +3172,8 @@ Would the Boost mutex be of any help here?
 http://www.boost.org/doc/libs/1_40_0/doc/html/thread/synchronization.html#thread.synchronization.mutex_concepts
 
 ---
-<a id="m0099"></a>
-### #0099 · 2009-10-29 06:38 UTC · Re: Linux build
+<a id="m0123"></a>
+### #0123 · 2009-10-29 06:38 UTC · Re: Linux build
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3207,8 +3207,8 @@ mmalmi@cc.hut.fi wrote:
 > 
 
 ---
-<a id="m0100"></a>
-### #0100 · 2009-10-30 01:05 UTC · Re: Linux build
+<a id="m0124"></a>
+### #0124 · 2009-10-30 01:05 UTC · Re: Linux build
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3260,8 +3260,8 @@ I'm getting in Linux at the moment is from heapchk() in util.h.
 ```
 
 ---
-<a id="m0101"></a>
-### #0101 · 2009-10-31 20:09 UTC · Re: Linux build
+<a id="m0125"></a>
+### #0125 · 2009-10-31 20:09 UTC · Re: Linux build
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3373,8 +3373,8 @@ hidden service: http://freenode.net/irc_servers.shtml#tor
 ```
 
 ---
-<a id="m0102"></a>
-### #0102 · 2009-11-03 15:53 UTC · Re: Linux build, proxy
+<a id="m0126"></a>
+### #0126 · 2009-11-03 15:53 UTC · Re: Linux build, proxy
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3488,8 +3488,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0103"></a>
-### #0103 · 2009-11-04 05:38 UTC · Re: Linux build
+<a id="m0127"></a>
+### #0127 · 2009-11-04 05:38 UTC · Re: Linux build
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3529,8 +3529,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0104"></a>
-### #0104 · 2009-11-04 20:38 UTC · Re: Linux build
+<a id="m0128"></a>
+### #0128 · 2009-11-04 20:38 UTC · Re: Linux build
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3607,8 +3607,8 @@ further into the dependencies yet.
 ```
 
 ---
-<a id="m0105"></a>
-### #0105 · 2009-11-05 05:31 UTC · Re: Linux build
+<a id="m0129"></a>
+### #0129 · 2009-11-05 05:31 UTC · Re: Linux build
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3628,8 +3628,8 @@ build-unix.txt and makefile.unix added
 ```
 
 ---
-<a id="m0106"></a>
-### #0106 · 2009-11-05 15:25 UTC · Re: Proxy
+<a id="m0130"></a>
+### #0130 · 2009-11-05 15:25 UTC · Re: Proxy
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -3684,8 +3684,8 @@ up; if you run bitcoin normally to begin with it immediately
 automatically starts connecting.
 
 ---
-<a id="m0107"></a>
-### #0107 · 2009-11-05 17:33 UTC · Forum
+<a id="m0131"></a>
+### #0131 · 2009-11-05 17:33 UTC · Forum
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3716,8 +3716,8 @@ some other projects have their forums hosted for ideas where to look.
 ```
 
 ---
-<a id="m0108"></a>
-### #0108 · 2009-11-06 06:20 UTC · Re: Linux build
+<a id="m0132"></a>
+### #0132 · 2009-11-06 06:20 UTC · Re: Linux build
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -3803,8 +3803,8 @@ to a new web host if needed.
 ```
 
 ---
-<a id="m0109"></a>
-### #0109 · 2009-11-08 05:23 UTC · Linux build ready for testing (attached)
+<a id="m0133"></a>
+### #0133 · 2009-11-08 05:23 UTC · Linux build ready for testing (attached)
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>, Liberty Standard \<newlibertystandard@gmail.com>
@@ -3817,8 +3817,8 @@ bitcoin-linux-0.1.6-test1.tar.bz2 attached
 ```
 
 ---
-<a id="m0110"></a>
-### #0110 · 2009-11-08 05:52 UTC · Linux build ready for testing
+<a id="m0134"></a>
+### #0134 · 2009-11-08 05:52 UTC · Linux build ready for testing
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>, Liberty Standard \<newlibertystandard@gmail.com>
@@ -3890,8 +3890,8 @@ there to get Google hits, even if we didn't use it.
 ```
 
 ---
-<a id="m0111"></a>
-### #0111 · 2009-11-08 17:39 UTC · Re: Linux build ready for testing
+<a id="m0135"></a>
+### #0135 · 2009-11-08 17:39 UTC · Re: Linux build ready for testing
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -3970,8 +3970,8 @@ Liberty Standard wrote:
 ```
 
 ---
-<a id="m0112"></a>
-### #0112 · 2009-11-08 18:48 UTC · Re: Forum
+<a id="m0136"></a>
+### #0136 · 2009-11-08 18:48 UTC · Re: Forum
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -4019,8 +4019,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0113"></a>
-### #0113 · 2009-11-09 01:23 UTC · Re: Linux build ready for testing
+<a id="m0137"></a>
+### #0137 · 2009-11-09 01:23 UTC · Re: Linux build ready for testing
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4079,8 +4079,8 @@ I'm not sure what those lib errors are, I'll do some searching.
 ```
 
 ---
-<a id="m0114"></a>
-### #0114 · 2009-11-09 05:42 UTC · Re: Linux build ready for testing
+<a id="m0138"></a>
+### #0138 · 2009-11-09 05:42 UTC · Re: Linux build ready for testing
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4294,8 +4294,8 @@ developing until December. Let's keep contact anyway.
 ```
 
 ---
-<a id="m0115"></a>
-### #0115 · 2009-11-09 19:30 UTC · Re: Linux build ready for testing
+<a id="m0139"></a>
+### #0139 · 2009-11-09 19:30 UTC · Re: Linux build ready for testing
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4355,8 +4355,8 @@ Liberty Standard wrote:
 ```
 
 ---
-<a id="m0116"></a>
-### #0116 · 2009-11-09 19:41 UTC · Re: Linux build ready for testing
+<a id="m0140"></a>
+### #0140 · 2009-11-09 19:41 UTC · Re: Linux build ready for testing
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -4377,8 +4377,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0117"></a>
-### #0117 · 2009-11-10 16:46 UTC · Re: Linux - dead sockets problem
+<a id="m0141"></a>
+### #0141 · 2009-11-10 16:46 UTC · Re: Linux - dead sockets problem
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4474,8 +4474,8 @@ Liberty Standard wrote:
 ```
 
 ---
-<a id="m0118"></a>
-### #0118 · 2009-11-11 00:39 UTC · Re: Linux - linux-0.1.6-test2
+<a id="m0142"></a>
+### #0142 · 2009-11-11 00:39 UTC · Re: Linux - linux-0.1.6-test2
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4593,8 +4593,8 @@ Satoshi Nakamoto wrote:
 ```
 
 ---
-<a id="m0119"></a>
-### #0119 · 2009-11-11 00:41 UTC · Re: Linux - linux-0.1.6-test2 attachment
+<a id="m0143"></a>
+### #0143 · 2009-11-11 00:41 UTC · Re: Linux - linux-0.1.6-test2 attachment
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4607,8 +4607,8 @@ linux-0.1.6-test2.tar.bz2 attached
 ```
 
 ---
-<a id="m0120"></a>
-### #0120 · 2009-11-12 05:36 UTC · Linux - linux-0.1.6-test3
+<a id="m0144"></a>
+### #0144 · 2009-11-12 05:36 UTC · Linux - linux-0.1.6-test3
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4711,8 +4711,8 @@ Liberty Standard wrote:
 ```
 
 ---
-<a id="m0121"></a>
-### #0121 · 2009-11-12 05:37 UTC · linux-0.1.6-test3.tar.bz2 attached
+<a id="m0145"></a>
+### #0145 · 2009-11-12 05:37 UTC · linux-0.1.6-test3.tar.bz2 attached
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4727,8 +4727,8 @@ linux-0.1.6-test3.tar.bz2   12,143,473 bytes
 ```
 
 ---
-<a id="m0122"></a>
-### #0122 · 2009-11-12 23:39 UTC · linux-0.1.6-test5 fix for zombie sockets
+<a id="m0146"></a>
+### #0146 · 2009-11-12 23:39 UTC · linux-0.1.6-test5 fix for zombie sockets
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4765,8 +4765,8 @@ File attached in the next e-mail
 ```
 
 ---
-<a id="m0123"></a>
-### #0123 · 2009-11-12 23:42 UTC · linux-0.1.6-test5.tar.bz2 attached
+<a id="m0147"></a>
+### #0147 · 2009-11-12 23:42 UTC · linux-0.1.6-test5.tar.bz2 attached
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -4779,8 +4779,8 @@ File attached in the next e-mail
 ```
 
 ---
-<a id="m0124"></a>
-### #0124 · 2009-11-14 05:46 UTC · Zetaboards forum
+<a id="m0148"></a>
+### #0148 · 2009-11-14 05:46 UTC · Zetaboards forum
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -4818,8 +4818,8 @@ bug need read the Technical Support section.
 ```
 
 ---
-<a id="m0125"></a>
-### #0125 · 2009-11-15 15:40 UTC · Linux update
+<a id="m0149"></a>
+### #0149 · 2009-11-15 15:40 UTC · Linux update
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -4908,8 +4908,8 @@ I'm running a 64-bit Ubuntu distribution.
 ```
 
 ---
-<a id="m0126"></a>
-### #0126 · 2009-11-15 19:15 UTC · Re: Linux update
+<a id="m0150"></a>
+### #0150 · 2009-11-15 19:15 UTC · Re: Linux update
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5022,8 +5022,8 @@ service, and I came up with Bitcoin X (bitcoinx.com) and Bitcoin Shop
 ```
 
 ---
-<a id="m0127"></a>
-### #0127 · 2009-11-15 20:25 UTC · Re: Linux update
+<a id="m0151"></a>
+### #0151 · 2009-11-15 20:25 UTC · Re: Linux update
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5095,8 +5095,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0128"></a>
-### #0128 · 2009-11-16 06:20 UTC · Re: Db::open/Db::close "Bad file descriptor" exception
+<a id="m0152"></a>
+### #0152 · 2009-11-16 06:20 UTC · Re: Db::open/Db::close "Bad file descriptor" exception
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -5146,8 +5146,8 @@ can make bitcoin.org or at least bitcoin.sf.net point there?
 ```
 
 ---
-<a id="m0129"></a>
-### #0129 · 2009-11-16 19:34 UTC · Re: Forum
+<a id="m0153"></a>
+### #0153 · 2009-11-16 19:34 UTC · Re: Forum
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5213,8 +5213,8 @@ Otherwise fine, but the ads and the lack of SSL are a minus.
 ```
 
 ---
-<a id="m0130"></a>
-### #0130 · 2009-11-16 21:10 UTC · Re: Forum
+<a id="m0154"></a>
+### #0154 · 2009-11-16 21:10 UTC · Re: Forum
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5280,8 +5280,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0131"></a>
-### #0131 · 2009-11-17 03:41 UTC · linux-0.1.6-test7
+<a id="m0155"></a>
+### #0155 · 2009-11-17 03:41 UTC · linux-0.1.6-test7
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -5313,8 +5313,8 @@ repainting, or it'll stop using CPU even though it still says Generating.
 ```
 
 ---
-<a id="m0132"></a>
-### #0132 · 2009-11-17 16:57 UTC · Re: Forum
+<a id="m0156"></a>
+### #0156 · 2009-11-17 16:57 UTC · Re: Forum
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5391,8 +5391,8 @@ Here's the logs in case they're still useful.
 ```
 
 ---
-<a id="m0133"></a>
-### #0133 · 2009-11-18 04:35 UTC · Re: linux-0.1.6-test7
+<a id="m0157"></a>
+### #0157 · 2009-11-18 04:35 UTC · Re: linux-0.1.6-test7
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Liberty Standard \<newlibertystandard@gmail.com>
@@ -5470,8 +5470,8 @@ Liberty Standard wrote:
 ```
 
 ---
-<a id="m0134"></a>
-### #0134 · 2009-11-18 05:14 UTC · Re: Db::open/Db::close "Bad file descriptor" exception
+<a id="m0158"></a>
+### #0158 · 2009-11-18 05:14 UTC · Re: Db::open/Db::close "Bad file descriptor" exception
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5500,8 +5500,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0135"></a>
-### #0135 · 2009-11-18 05:32 UTC · Re: Forum
+<a id="m0159"></a>
+### #0159 · 2009-11-18 05:32 UTC · Re: Forum
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5557,8 +5557,8 @@ and use the hibernate-feature instead of powering down.
 ```
 
 ---
-<a id="m0136"></a>
-### #0136 · 2009-11-20 05:14 UTC · SMF forum, need a mod installed
+<a id="m0160"></a>
+### #0160 · 2009-11-20 05:14 UTC · SMF forum, need a mod installed
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -5740,8 +5740,8 @@ yet anyway.
 ```
 
 ---
-<a id="m0137"></a>
-### #0137 · 2009-11-20 22:09 UTC · Re: SMF forum, need a mod installed
+<a id="m0161"></a>
+### #0161 · 2009-11-20 22:09 UTC · Re: SMF forum, need a mod installed
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5790,8 +5790,8 @@ them for you.
 ```
 
 ---
-<a id="m0138"></a>
-### #0138 · 2009-11-21 07:02 UTC · Re: SMF forum, need a mod installed
+<a id="m0162"></a>
+### #0162 · 2009-11-21 07:02 UTC · Re: SMF forum, need a mod installed
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5864,8 +5864,8 @@ give certificates for anonymously registered domains.
 ```
 
 ---
-<a id="m0139"></a>
-### #0139 · 2009-11-21 21:46 UTC · Re: SMF forum, need a mod installed
+<a id="m0163"></a>
+### #0163 · 2009-11-21 21:46 UTC · Re: SMF forum, need a mod installed
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -5934,8 +5934,8 @@ mmalmi@cc.hut.fi wrote:
 ```
 
 ---
-<a id="m0145"></a>
-### #0145 · 2009-11-22 19:47 UTC · SEO friendly site transition
+<a id="m0169"></a>
+### #0169 · 2009-11-22 19:47 UTC · SEO friendly site transition
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -6008,8 +6008,8 @@ I'll be afk 23.-25.11.
 ```
 
 ---
-<a id="m0146"></a>
-### #0146 · 2009-11-23 05:48 UTC · Access permissions required to fix Drupal
+<a id="m0170"></a>
+### #0170 · 2009-11-23 05:48 UTC · Access permissions required to fix Drupal
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -6092,8 +6092,8 @@ Done. I granted you access to all the files.
 ```
 
 ---
-<a id="m0149"></a>
-### #0149 · 2009-11-26 00:26 UTC · bitcoin.org DNS change went through
+<a id="m0173"></a>
+### #0173 · 2009-11-26 00:26 UTC · bitcoin.org DNS change went through
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -6113,8 +6113,8 @@ For future reference, the changes in SMF to update the base url were:
 ```
 
 ---
-<a id="m0150"></a>
-### #0150 · 2009-11-26 17:45 UTC · Bitweaver menu editor broken
+<a id="m0174"></a>
+### #0174 · 2009-11-26 17:45 UTC · Bitweaver menu editor broken
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -6251,8 +6251,8 @@ there if you have the patience for the slow user interface.
 ```
 
 ---
-<a id="m0154"></a>
-### #0154 · 2009-11-30 20:34 UTC · Re: Bitcoin.org
+<a id="m0178"></a>
+### #0178 · 2009-11-30 20:34 UTC · Re: Bitcoin.org
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -6345,8 +6345,8 @@ ended up sending 10,000.20bc. Any idea why that could be?
 ```
 
 ---
-<a id="m0155"></a>
-### #0155 · 2009-12-02 17:47 UTC · Re: Bitcoin.org
+<a id="m0179"></a>
+### #0179 · 2009-12-02 17:47 UTC · Re: Bitcoin.org
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -6500,8 +6500,8 @@ the other coins. Transaction screenshot attached.
 ```
 
 ---
-<a id="m0156"></a>
-### #0156 · 2009-12-04 04:24 UTC · Re: Bitcoin.org
+<a id="m0180"></a>
+### #0180 · 2009-12-04 04:24 UTC · Re: Bitcoin.org
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -6554,8 +6554,8 @@ amount being sent.  Will fix.
 ```
 
 ---
-<a id="m0157"></a>
-### #0157 · 2009-12-06 03:21 UTC · Re: Sourceforge tracker
+<a id="m0181"></a>
+### #0181 · 2009-12-06 03:21 UTC · Re: Sourceforge tracker
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -6693,8 +6693,8 @@ it for graphics. It's not disallowed by the SF trademark policy.
 ```
 
 ---
-<a id="m0158"></a>
-### #0158 · 2009-12-08 05:43 UTC · Drupal site online
+<a id="m0182"></a>
+### #0182 · 2009-12-08 05:43 UTC · Drupal site online
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -6729,8 +6729,8 @@ Good job. I redirected bitcoin.sourceforge.net there.
 ```
 
 ---
-<a id="m0162"></a>
-### #0162 · 2009-12-11 03:30 UTC · custom3 theme
+<a id="m0186"></a>
+### #0186 · 2009-12-11 03:30 UTC · custom3 theme
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -6805,8 +6805,8 @@ Well actually it is, but it's not too bad. Time is a matter of arrangement.
 ```
 
 ---
-<a id="m0170"></a>
-### #0170 · 2009-12-16 04:57 UTC · Re: RC2
+<a id="m0194"></a>
+### #0194 · 2009-12-16 04:57 UTC · Re: RC2
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -6852,8 +6852,8 @@ About 1,5h.
 ```
 
 ---
-<a id="m0171"></a>
-### #0171 · 2009-12-16 16:54 UTC · Planned release announcement text
+<a id="m0195"></a>
+### #0195 · 2009-12-16 16:54 UTC · Planned release announcement text
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Martti Malmi \<mmalmi@cc.hut.fi>
@@ -6897,8 +6897,8 @@ Satoshi Nakamoto
 ```
 
 ---
-<a id="m0173"></a>
-### #0173 · 2009-12-17 06:49 UTC · [bitcoin-list] Bitcoin 0.2 released
+<a id="m0197"></a>
+### #0197 · 2009-12-17 06:49 UTC · [bitcoin-list] Bitcoin 0.2 released
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** bitcoin-list@lists.sourceforge.net
@@ -6973,8 +6973,8 @@ change the password to something else.
 ```
 
 ---
-<a id="m0177"></a>
-### #0177 · 2009-12-22 19:00 UTC · Re: Bitcoin stuff
+<a id="m0201"></a>
+### #0201 · 2009-12-22 19:00 UTC · Re: Bitcoin stuff
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -7086,8 +7086,8 @@ to receive his bitcoins immediately.
 ```
 
 ---
-<a id="m0178"></a>
-### #0178 · 2009-12-23 17:53 UTC · Re: Bitcoin stuff
+<a id="m0202"></a>
+### #0202 · 2009-12-23 17:53 UTC · Re: Bitcoin stuff
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -7156,8 +7156,8 @@ Sure about that? Windows task manager shows about 13MB memory usage here.
 ```
 
 ---
-<a id="m0179"></a>
-### #0179 · 2009-12-25 16:11 UTC · Re: Bitcoin stuff
+<a id="m0203"></a>
+### #0203 · 2009-12-25 16:11 UTC · Re: Bitcoin stuff
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi

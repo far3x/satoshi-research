@@ -1,12 +1,12 @@
 # P2P Research mailing list
 
-5 messages by Satoshi (#0060 to #0064). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+5 messages by Satoshi (#0077 to #0082). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0060"></a>
-### #0060 · 2009-02-11 22:30 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
+<a id="m0077"></a>
+### #0077 · 2009-02-11 22:30 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -14,7 +14,7 @@ Numbers are the position of each message in the full chronological list. Text is
 - **Client trace:** Message-ID `4993519E.8080300@gmx.com`
 - **Published at:** <https://diyhpl.us/~bryan/irc/bitcoin-satoshi/p2presearch-again/p2pfoundation.net/backups/p2p_research-archives/2009-February/001347.html>
 - **Local source:** `raw/lugaxker-nakamoto-archive/src/p2p-research-mailing-list-2009-February.txt.gz`
-- **Same text as:** #0059
+- **Same text as:** #0076
 
 ```text
 I've developed a new open source P2P e-cash system called Bitcoin.  It's 
@@ -87,8 +87,8 @@ Message-ID: <4993519E.8080300@gmx.com>
 </details>
 
 ---
-<a id="m0061"></a>
-### #0061 · 2009-02-12 19:01 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
+<a id="m0078"></a>
+### #0078 · 2009-02-12 19:01 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -147,8 +147,8 @@ Message-ID: <49947204.1090202@gmx.com>
 </details>
 
 ---
-<a id="m0062"></a>
-### #0062 · 2009-02-13 02:31 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
+<a id="m0079"></a>
+### #0079 · 2009-02-13 02:31 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -227,8 +227,8 @@ Message-ID: <4994DB78.5080602@gmx.com>
 </details>
 
 ---
-<a id="m0063"></a>
-### #0063 · 2009-02-13 18:29 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
+<a id="m0081"></a>
+### #0081 · 2009-02-13 18:29 UTC · [p2p-research] Bitcoin open source implementation of P2P currency
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -274,8 +274,8 @@ Message-ID: <4995BC19.80801@gmx.com>
 </details>
 
 ---
-<a id="m0064"></a>
-### #0064 · 2009-02-13 18:45 UTC · [p2p-research] Bitcoin P2P e-currency v0.1 released
+<a id="m0082"></a>
+### #0082 · 2009-02-13 18:45 UTC · [p2p-research] Bitcoin P2P e-currency v0.1 released
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list

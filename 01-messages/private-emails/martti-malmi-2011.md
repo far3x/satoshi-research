@@ -1,12 +1,12 @@
 # Private emails with Martti Malmi (sirius), 2011
 
-3 messages by Satoshi (#0767 to #0772) plus 4 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+3 messages by Satoshi (#0791 to #0796) plus 4 messages from the other side, kept as context. [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0767"></a>
-### #0767 · 2011-01-06 18:31 UTC · Re: Writing about BitCoin
+<a id="m0791"></a>
+### #0791 · 2011-01-06 18:31 UTC · Re: Writing about BitCoin
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Gavin Andresen \<gavinandresen@gmail.com>
@@ -93,8 +93,8 @@ Denver, CO   U.S.A.
 > > 303-730-6609
 
 ---
-<a id="m0771"></a>
-### #0771 · 2011-01-25 18:34 UTC · Re: Fwd: Bitcoin question
+<a id="m0795"></a>
+### #0795 · 2011-01-25 18:34 UTC · Re: Fwd: Bitcoin question
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** mmalmi@cc.hut.fi
@@ -345,8 +345,8 @@ Bitcoin project developer
 ```
 
 ---
-<a id="m0772"></a>
-### #0772 · 2011-02-22 19:49 UTC · Re: 0.3.20 release : shipped
+<a id="m0796"></a>
+### #0796 · 2011-02-22 19:49 UTC · Re: 0.3.20 release : shipped
 
 - **From:** Satoshi Nakamoto \<satoshin@gmx.com>
 - **To:** Gavin Andresen \<gavinandresen@gmail.com>, Martti Malmi \<mmalmi@cc.hut.fi>

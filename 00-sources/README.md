@@ -17,6 +17,8 @@ Nothing under `raw/` is edited. The message files in `01-messages/` are generate
 | `raw/extra/` | The two disputed 2015 emails to the bitcoin-dev list, as raw messages with all headers | <https://mirror.b10c.me/lists/bitcoindev/> (public mirror of the list) | fetched 2026-12-05 |
 | `raw/wayback-sourceforge/` | Four 2009 captures of the old project site and wiki, plus the Wayback Machine index listing for `bitcoin.sourceforge.net` | <https://web.archive.org/web/2009*/bitcoin.sourceforge.net*> | fetched 2026-12-05 |
 | `raw/registry/` | Public registry records (RDAP) for `bitcoin.org`, `bitcoin.net` and his mail providers' domains, and SourceForge's public record for the `bitcoin` project | <https://rdap.org/domain/bitcoin.org> (same pattern for the others), <https://sourceforge.net/rest/p/bitcoin> | fetched 2026-12-05 |
+| `raw/copa-trial-mirror/` | `bohm-exhibit-nb1.json`: the 64 emails in exhibit NB1 to Nicholas Bohm's witness statement (COPA v Wright), cleaned by `scripts/prepare_bohm.py` (duplicates, print footers and his signature block with home address removed) | <https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw>, a third-party text extraction of the trial bundle | dataset last modified 2024-07-08, fetched 2026-12-05 |
+| `raw/chain/` | Blockstream explorer responses for the February 2009 transfers with Bohm, and the published list of blocks attributed to the Satoshi miner | <https://blockstream.info/api/>, <https://github.com/bensig/patoshi-addresses> | fetched 2026-12-05 |
 | `raw/artifacts/` | Primary files saved while documenting artifacts (see `04-artifacts/`) | listed per file in `04-artifacts/` | fetched 2026-12-05 |
 
 The table of every file in `raw/lugaxker-nakamoto-archive/src/` with its hash and origin is in
@@ -38,6 +40,7 @@ were written by Satoshi and the people he wrote to. Keep this repo private, or c
 | Emails with Wei Dai, Aug 2008 and Jan 2009 | Wei Dai, hosted by Gwern | <https://gwern.net/doc/bitcoin/2008-nakamoto> |
 | Emails with Hal Finney, Nov 2008 to Jan 2009 | Finney's family via the Wall Street Journal (2014) and CoinDesk (2020) | <https://online.wsj.com/public/resources/documents/finneynakamotoemails.pdf>, <https://www.coindesk.com/markets/2020/11/26/previously-unpublished-emails-of-satoshi-nakamoto-present-a-new-puzzle/> |
 | Emails with Dustin Trammell, Jan 2009 | Dustin Trammell (2013), raw `.mbox` files with full headers | <https://www.dustintrammell.com/s/Satoshi_Nakamoto.zip> |
+| Emails with Nicholas Bohm, Jan to Jul 2009 | Nicholas Bohm, as exhibit NB1 to his witness statement in COPA v Wright (2024). Not public before the trial | <https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw> (text mirror); judgment: <https://www.judiciary.uk/wp-content/uploads/2024/05/COPA-v-Wright-Judgment.pdf> |
 | Emails with Mike Hearn, Apr 2009 to Apr 2011 | Mike Hearn (2017) | <https://plan99.net/~mike/satoshi-emails/thread1.html> (threads 1 to 5) |
 | Emails with Martti Malmi, May 2009 to Feb 2011 | Martti Malmi (February 2024, after testifying in COPA v Wright) | <https://mmalmi.github.io/satoshi/> |
 | Email to Jon Matonis, Mar 2010 | Jon Matonis on the Bitcoin Foundation forum (2012) | <https://web.archive.org/web/20140511100607/https://bitcoinfoundation.org/forum/index.php?/topic/54-my-first-message-to-satoshi/#entry514> |

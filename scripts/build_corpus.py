@@ -656,6 +656,104 @@ def load_singles():
         note='Gavin\'s reply, which tells Satoshi about the invitation to speak at In-Q-Tel (CIA). Satoshi never answered.')
 
 
+# --------------------------------------------------------------------------- Nicholas Bohm (court exhibit, PDF text)
+def uk_local_to_utc(loc):
+    """Clock time in the UK to UTC (British Summer Time ran 29 Mar to 25 Oct 2009)."""
+    bst = dt.datetime(2009, 3, 29, 2) <= loc < dt.datetime(2009, 10, 25, 2)
+    return (loc - dt.timedelta(hours=1 if bst else 0)).replace(tzinfo=UTC)
+
+
+def load_bohm():
+    p = ROOT + '/raw/copa-trial-mirror/bohm-exhibit-nb1.json'
+    if not os.path.exists(p):
+        return
+    items = json.loads(read(p))['emails']
+    # words seen elsewhere in the corpus, used to put back letters the PDF extraction lost (shown as U+FFFD)
+    vocab = set()
+    for m in msgs:
+        vocab.update(w.lower() for w in re.findall(r"[A-Za-z']+", m['text']))
+    vocab.update(['attachment', 'attachments', 'attached', 'attach', 'operation', 'operations', 'reporting', 'consisting',
+                  'little', 'getting', 'setting', 'settings', 'better', 'letter', 'matter', 'pattern', 'button', 'bottom',
+                  'written', 'putting', 'committed', 'transmitted', 'omitted', 'permitted', 'software', 'after', 'often',
+                  'left', 'shift', 'draft', 'section', 'action', 'option', 'options', 'position', 'function', 'question',
+                  'questions', 'information', 'situation', 'notification', 'application', 'generation', 'transaction',
+                  'transactions', 'connection', 'connections', 'confirmation', 'confirmations', 'mention', 'attention',
+                  'time', 'times', 'still', 'until', 'entire', 'entirely', 'particular', 'article', 'active', 'native'])
+    vocab.update(['quarantined', 'predisposition', 'faulting', 'http', 'microsoft', 'settings', 'application'])
+    cands = ('ti', 'tt', 'ft', 'tti', 'tf', 'ffi', 'fj')
+
+    def fix_word(w):
+        k = w.count('\ufffd')
+        if not k or k > 2:
+            return w
+        hits = []
+        combos = [(a,) for a in cands] if k == 1 else [(a, b) for a in cands for b in cands]
+        for combo in combos:
+            cand = w
+            for c in combo:
+                cand = cand.replace('\ufffd', c, 1)
+            if cand.lower().strip("'") in vocab and cand not in hits:
+                hits.append(cand)
+        return hits[0] if len(hits) == 1 else w
+
+    def restore(text):
+        # work on runs of letters so that paths and URLs are repaired word by word
+        return re.sub(r"[A-Za-z']*\ufffd[A-Za-z'\ufffd]*", lambda mm: fix_word(mm.group(0)), text)
+
+    def norm(s):
+        # compare on letters and digits only: survives re-wrapping and the damaged characters
+        return re.sub(r'[^a-z0-9]+', '', s.lower())
+
+    prepared = []
+    for d in items:
+        body = d['body']             # quotes are matched on the unrepaired text, repairs come after
+        sat = 'satoshi' in d['from'].lower()
+        bohm = 'bohm' in d['from'].lower()
+        on_list = 'bitcoin-list' in (d['to'] + ' ' + d['cc']).lower()
+        if not (sat or bohm):
+            continue                 # other people's list posts that happen to be in the exhibit
+        if sat and (on_list or d['subject'].startswith('[bitcoin-list]')):
+            continue                 # already in public-lists/bitcoin-list.md
+        prepared.append((d, body, sat))
+    n = 0
+    left = 0
+    for i, (d, body, sat) in enumerate(prepared):
+        # the PDF print dropped the ">" quote marks; put them back on lines that repeat the other side's earlier mail
+        other_lines, other_blob = set(), ''
+        for d2, b2, s2 in prepared[:i]:
+            if s2 != sat:
+                other_lines.update(norm(l) for l in b2.split('\n') if len(norm(l)) >= 3)
+                other_blob += '|' + norm(b2)
+        out = []
+        for ln in body.split('\n'):
+            nl = norm(ln)
+            low = ln.strip().lower()
+            quoted = bool(nl) and (nl in other_lines or (len(nl) >= 16 and nl in other_blob)
+                                   or re.match(r'^from: .+ \d{4}-\d\d-\d\d \d\d:\d\d$', low) or re.search(r' wrote:$', low))
+            out.append(('> ' + restore(ln)) if quoted else restore(ln))
+        text = '\n'.join(out).strip('\n')
+        left += text.count('\ufffd')
+        try:
+            loc = dt.datetime.strptime(d['date_display'], '%d/%m/%Y, %H:%M')
+            utc = uk_local_to_utc(loc)
+        except ValueError:
+            loc = utc = None
+        add(key='bohm:%s-%s' % (d['date8'], d['id']), is_satoshi=sat, author='Satoshi Nakamoto' if sat else 'Nicholas Bohm',
+            channel='Private email', group='nicholas-bohm', to=re.sub(r'<[^>]*>', '', d['to']).strip() if not sat else 'Nicholas Bohm',
+            subject=d['subject'], thread=re.sub(r'^(R[Ee]: ?)+', '', d['subject']).strip(), dt_utc=utc,
+            date_raw=d['date_display'] + " (as shown in Nicholas Bohm's mail program, UK clock; converted to UTC)",
+            precision='inferred', from_addr=d['from'] if sat else 'Nicholas Bohm',
+            url='https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw',
+            source='raw/copa-trial-mirror/bohm-exhibit-nb1.json (%s)' % d['file'], text=text, order=i,
+            note='From exhibit NB1 to Nicholas Bohm\'s witness statement in COPA v Wright (2024), a PDF print of each email. '
+                 'The text comes from a third-party extraction of those PDFs: quote marks were lost and have been put back '
+                 'by matching lines against the other person\'s earlier emails, and letters lost in extraction were '
+                 'restored by dictionary lookup. Treat spelling and spacing in this file as less reliable than elsewhere.')
+        n += 1
+    if VERBOSE:
+        print('bohm emails', n, 'from satoshi', sum(1 for d, b, s in prepared if s), '| unresolved lost characters', left)
+
+
 EXTRA = [
     ('bitcoin-dev-2015-08-15-bitcoin-xt-fork.eml',
      'https://mirror.b10c.me/lists/bitcoindev/6EC9DDF352DC4838AE9B088AB372428A25E1F42A@DS04/',
@@ -747,6 +845,7 @@ load_hearn()
 load_malmi()
 load_singles()
 load_forums()
+load_bohm()      # after the others: it uses their vocabulary to repair PDF extraction damage
 load_extra()
 commits = load_commits()
 
@@ -788,6 +887,7 @@ GROUP_FILES = {
     'wei-dai': 'private-emails/wei-dai.md',
     'hal-finney': 'private-emails/hal-finney.md',
     'dustin-trammell': 'private-emails/dustin-trammell.md',
+    'nicholas-bohm': 'private-emails/nicholas-bohm.md',
     'mike-hearn': 'private-emails/mike-hearn.md',
     'jon-matonis': 'private-emails/jon-matonis.md',
     'laszlo-hanyecz': 'private-emails/laszlo-hanyecz.md',
@@ -803,6 +903,7 @@ TITLES = {
     'private-emails/wei-dai.md': 'Private emails with Wei Dai',
     'private-emails/hal-finney.md': 'Private emails with Hal Finney',
     'private-emails/dustin-trammell.md': 'Private emails with Dustin Trammell',
+    'private-emails/nicholas-bohm.md': 'Private emails with Nicholas Bohm (court exhibit)',
     'private-emails/mike-hearn.md': 'Private emails with Mike Hearn',
     'private-emails/jon-matonis.md': 'Private email to Jon Matonis',
     'private-emails/laszlo-hanyecz.md': 'Private email to Laszlo Hanyecz',
@@ -938,7 +1039,7 @@ for m in msgs:
 file_stats = {}
 for f, items in files.items():
     if f.startswith('private-emails/martti-malmi') or f.startswith('private-emails/'):
-        items.sort(key=lambda m: (m['order'] if m['group'] in ('martti-malmi', 'mike-hearn', 'hal-finney', 'adam-back', 'wei-dai', 'gavin-andresen') else 0, m['sort']))
+        items.sort(key=lambda m: (m['order'] if m['group'] in ('martti-malmi', 'mike-hearn', 'hal-finney', 'adam-back', 'wei-dai', 'gavin-andresen', 'nicholas-bohm') else 0, m['sort']))
     else:
         items.sort(key=lambda m: (m['sort'], m['order']))
     ns = [m['n'] for m in items if m.get('n')]
@@ -969,6 +1070,7 @@ CH_SHORT = {
     'p2pfoundation': 'P2P Foundation', 'bitcointalk': 'BitcoinTalk', 'disputed': 'DISPUTED',
 }
 PEOPLE = {'adam-back': 'Adam Back', 'wei-dai': 'Wei Dai', 'hal-finney': 'Hal Finney', 'dustin-trammell': 'Dustin Trammell',
+          'nicholas-bohm': 'Nicholas Bohm',
           'mike-hearn': 'Mike Hearn', 'martti-malmi': 'Martti Malmi', 'jon-matonis': 'Jon Matonis',
           'laszlo-hanyecz': 'Laszlo Hanyecz', 'gavin-andresen': 'Gavin Andresen'}
 
@@ -1091,7 +1193,7 @@ order = ['public-lists/cryptography-list.md', 'public-lists/bitcoin-list.md', 'p
          'forums/p2pfoundation.md']
 order += sorted(f for f in file_stats if f.startswith('forums/bitcointalk/'))
 order += ['private-emails/adam-back.md', 'private-emails/wei-dai.md', 'private-emails/hal-finney.md',
-          'private-emails/dustin-trammell.md', 'private-emails/mike-hearn.md']
+          'private-emails/dustin-trammell.md', 'private-emails/nicholas-bohm.md', 'private-emails/mike-hearn.md']
 order += sorted(f for f in file_stats if f.startswith('private-emails/martti-malmi'))
 order += ['private-emails/jon-matonis.md', 'private-emails/laszlo-hanyecz.md', 'private-emails/gavin-andresen.md',
           'disputed/after-april-2011.md']

@@ -1,12 +1,12 @@
 # P2P Foundation forum
 
-3 messages by Satoshi (#0059 to #0066). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+3 messages by Satoshi (#0076 to #0084). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0059"></a>
-### #0059 · 2009-02-11 22:27 UTC · Bitcoin open source implementation of P2P currency
+<a id="m0076"></a>
+### #0076 · 2009-02-11 22:27 UTC · Bitcoin open source implementation of P2P currency
 
 - **From:** Satoshi Nakamoto (P2P Foundation profile)
 - **To:** public thread
@@ -34,8 +34,8 @@ Satoshi Nakamoto
 http://www.bitcoin.org
 
 ---
-<a id="m0065"></a>
-### #0065 · 2009-02-15 16:42 UTC · Bitcoin open source implementation of P2P currency
+<a id="m0083"></a>
+### #0083 · 2009-02-15 16:42 UTC · Bitcoin open source implementation of P2P currency
 
 - **From:** Satoshi Nakamoto (P2P Foundation profile)
 - **To:** public thread
@@ -48,8 +48,8 @@ Could be. They're talking about the old Chaumian central mint stuff, but maybe o
 A lot of people automatically dismiss e-currency as a lost cause because of all the companies that failed since the 1990's. I hope it's obvious it was only the centrally controlled nature of those systems that doomed them. I think this is the first time we're trying a decentralized, non-trust-based system.
 
 ---
-<a id="m0066"></a>
-### #0066 · 2009-02-18 20:50 UTC · Bitcoin open source implementation of P2P currency
+<a id="m0084"></a>
+### #0084 · 2009-02-18 20:50 UTC · Bitcoin open source implementation of P2P currency
 
 - **From:** Satoshi Nakamoto (P2P Foundation profile)
 - **To:** public thread

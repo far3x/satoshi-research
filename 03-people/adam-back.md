@@ -1,0 +1,36 @@
+# Adam Back (adam3us)
+
+- **Who:** British cryptographer, inventor of Hashcash (cited in the Bitcoin white paper), later CEO of Blockstream.
+- **Contact with Satoshi:** Private email only. First contact 20 August 2008 (Satoshi wrote to him). Last contact 10 January 2009 (Satoshi announced the v0.1 release). Five emails are published: three from Satoshi (20 August 2008, 21 August 2008, 10 January 2009) and two from Back (both 21 August 2008).
+- **Published correspondence:** Exhibit AB1 to Back's first witness statement in COPA v Wright (statement signed 17 July 2023, trial February to March 2024). Back had not published the emails before. Origin of the local copy: https://s3.documentcloud.org/documents/24439625/adam-back-exhibit-ab1-1.pdf (this URL returned HTTP 403 when I tried to open it in this session; the content below is from the local copy and from the two sources that follow). The same emails are quoted in the judgment at paragraphs 661 to 665 (https://www.judiciary.uk/wp-content/uploads/2024/05/COPA-v-Wright-Judgment.pdf). A third-party text mirror of the trial documents holds the witness statements and Exhibit AB1 (https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw/viewer/default/train?p=1, files "First Witness Statement of Dr Adam Back.pdf", "Second Witness Statement of Dr Adam Back.pdf", "Adam Back - Exhibit AB1.pdf"). Authenticity was tested in court: Back gave evidence in person and was cross-examined, and the judge wrote "I was entirely satisfied he was telling the truth" (judgment paragraph 256).
+- **Last message received from Satoshi:** 10 January 2009, from satoshi@vistomail.com, subject "Re: Citation of your Hashcash paper". It begins: "Thanks for the pointers you gave me to Wei Dai's b-money paper and others." and continues "I just released the open source implementation of my paper, Bitcoin v0.1. Details, download and screenshots are at www.bitcoin.org". It then quotes Hal Finney's overview of the design from the cryptography list. (from local copy of https://s3.documentcloud.org/documents/24439625/adam-back-exhibit-ab1-1.pdf)
+
+## What they said about Satoshi
+
+| Date | Quote (verbatim, in quotation marks) | Source URL |
+|---|---|---|
+| 2013-04-18 | "In fact I believe it was me who got Wei Dai's b-money reference added to Satoshi's bitcoin paper when he emailed me about hashcash back in 2008." | https://bitcointalk.org/index.php?topic=15672.msg1873483 |
+| 2013-04-18 | "If like Hal Finney I'd actually tried to run the miner back then, I may too be sitting on some genesis/bootstrap era coins. Alas I own not a single bitcoin which is kind of ironic as the actual bitcoin mining is basically my hashcash invention." | https://bitcointalk.org/index.php?topic=15672.msg1873483 |
+| 2020-01-20 (interview, Cointelegraph) | "I suggested Satoshi should look into B-Money, which he didn't seem to know about at that time, and this is how I think B-Money was added to the paper." | https://cointelegraph.com/interview/adam-back-on-satoshi-emails-privacy-concerns-and-bitcoins-early-days |
+| 2020-01-20 (interview, Cointelegraph) | "I didn't help to create Bitcoin, I didn't program anything nor participate in any programming task. Around the time the software came out, Satoshi sent it to me, but I didn't help him with that." | https://cointelegraph.com/interview/adam-back-on-satoshi-emails-privacy-concerns-and-bitcoins-early-days |
+| 2020-01-20 (interview, Cointelegraph) | "I've never revealed my emails to Satoshi and maybe I never will. Netiquette dictates not sharing emails without permission and I did not ask if Satoshi would be okay revealing personal emails." | https://cointelegraph.com/interview/adam-back-on-satoshi-emails-privacy-concerns-and-bitcoins-early-days |
+| 2023-07-17 (witness statement) | "I had not previously heard of Satoshi, but I had a few kind of academic and applied papers and I do get these sort of enquiries once in a while, so I didn't think much of it then." | https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw/viewer/default/train?p=1 |
+| 2023-07-17 (witness statement) | "I did not hear from Satoshi again until 10 January 2009, when he sent me an email shortly after releasing the software to say he had just released it." | https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw/viewer/default/train?p=1 |
+| 2023-07-17 (witness statement) | "And that was the extent of it. It was not an elaborate conversation and we didn't get into a great deal of detail. I have never published this correspondence before." | https://huggingface.co/datasets/YL95/copa_v_wright_CPT_raw/viewer/default/train?p=1 |
+
+## Details about Satoshi that come only from this person
+
+- Satoshi's first known outside approach about the paper was to Back, on 20 August 2008, from satoshi@anonymousspeech.com. The paper then had the title "Electronic Cash Without a Trusted Third Party" and was hosted at an upload.ae link. Satoshi wrote "I'm also nearly finished with a C++ implementation to release as open source." (judgment paragraph 661, https://www.judiciary.uk/wp-content/uploads/2024/05/COPA-v-Wright-Judgment.pdf)
+- At that point Hashcash was reference [5] in the draft. Back pointed Satoshi to Wei Dai's b-money on 21 August 2008. Satoshi replied the same day: "Thanks, I wasn't aware of the b-money page, but my ideas start from exactly that point. I'll e-mail him to confirm the year of publication so I can credit him." (judgment paragraph 665, same URL)
+- In the same reply Satoshi described what his system added: "The main thing my system adds is to also use proof-of-work to support a distributed timestamp server." and "This is instead of Usenet." (judgment paragraph 665, same URL)
+- Back also suggested Rivest's MicroMint paper. No reply from Satoshi to that message is in the exhibit (from local copy of Exhibit AB1; Back's first witness statement, paragraph 8, mirror URL above).
+- By January 2009 Satoshi was writing from satoshi@vistomail.com, not the August 2008 address (from local copy of Exhibit AB1).
+- Back no longer has the pre-release draft he downloaded in 2008 (first witness statement, paragraph 11, mirror URL above).
+- Court finding drawn from these emails: "Dr Back's emails show that he told Satoshi about Wei Dai's work on 21 August 2008 and that Satoshi had not previously known of it." (judgment paragraph 255, same judgment URL)
+
+## Notes
+
+- Discrepancy in Back's own accounts. In the 2020 Cointelegraph interview he is quoted as saying "although Satoshi sent me the software before the official release, I didn't start running it at the very beginning." In his 2023 witness statement and in the exhibit, the only later message is the 10 January 2009 email, sent after the 8 January 2009 public release, which gives a link and no attachment. I could not reconcile the two. The court evidence is the dated record.
+- The 2020 interview gives the first email as "August (or July) 2008". The exhibit fixes it at 20 August 2008.
+- Back has been named by others as a Satoshi candidate and has denied it. This file does not record or assess those claims.
+- The Hugging Face dataset is a third party's text extraction of the trial bundle, not a court site. I read the witness statements through it. Bundle references in the judgment for the same documents are {C/9/1} (first statement) and {C/21/1} (second statement).

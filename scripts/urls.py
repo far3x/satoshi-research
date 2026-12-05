@@ -31,7 +31,7 @@ URL = re.compile(r'(?:https?://|ftp://|www\.)[^\s<>"\'\)\]]+', re.I)
 # who controlled the address at the time, based on the messages themselves and registry records
 WHOSE = [
     (r'(^|\.)bitcoin\.org$', 'His. Domain registered 18 August 2008; he ran the site until he handed it over'),
-    (r'upload\.ae$', 'File he uploaded: the August 2008 draft of the paper'),
+    (r'upload\.ae$', 'Files he uploaded: the August 2008 draft of the paper and three test builds in January and February 2009'),
     (r'rapidshare\.com$', 'Files he uploaded: test builds sent to Martti Malmi'),
     (r'(^|\.)sourceforge\.net$', 'Project hosting. He registered the "bitcoin" project there on 9 November 2008'),
     (r'bitcointalk\.org$', 'The project forum he helped set up in November 2009'),

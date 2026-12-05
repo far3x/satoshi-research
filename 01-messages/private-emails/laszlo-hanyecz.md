@@ -1,12 +1,12 @@
 # Private email to Laszlo Hanyecz
 
-1 messages by Satoshi (#0285 to #0285). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+1 messages by Satoshi (#0309 to #0309). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
 ---
-<a id="m0285"></a>
-### #0285 · 2010-05-17 (day only) · (GPU mining)
+<a id="m0309"></a>
+### #0309 · 2010-05-17 (day only) · (GPU mining)
 
 - **From:** Satoshi Nakamoto
 - **To:** Laszlo Hanyecz

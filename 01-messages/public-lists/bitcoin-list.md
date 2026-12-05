@@ -1,6 +1,6 @@
 # bitcoin-list (SourceForge)
 
-16 messages by Satoshi (#0020 to #0764). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
+16 messages by Satoshi (#0020 to #0788). [Back to the message index](../index.md) · [All sources](../../00-sources/README.md)
 
 Numbers are the position of each message in the full chronological list. Text is unedited; double spaces after periods are kept in the file (your viewer may collapse them).
 
@@ -243,8 +243,8 @@ bitcoin-help at vistomail dot com
 ```
 
 ---
-<a id="m0058"></a>
-### #0058 · 2009-02-04 19:46 UTC · [bitcoin-list] Bitcoin v0.1.5 released
+<a id="m0073"></a>
+### #0073 · 2009-02-04 19:46 UTC · [bitcoin-list] Bitcoin v0.1.5 released
 
 - **From:** satoshi@vistomail.com
 - **To:** mailing list
@@ -284,8 +284,8 @@ http://www.bitcoin.org
 ```
 
 ---
-<a id="m0067"></a>
-### #0067 · 2009-02-22 17:47 UTC · Re: [bitcoin-list] Bitcoin v0.1.5 released
+<a id="m0085"></a>
+### #0085 · 2009-02-22 17:47 UTC · Re: [bitcoin-list] Bitcoin v0.1.5 released
 
 - **From:** satoshi@vi...
 - **To:** mailing list
@@ -310,8 +310,8 @@ http://www.bitcoin.org
 ```
 
 ---
-<a id="m0068"></a>
-### #0068 · 2009-03-04 16:59 UTC · Re: [bitcoin-list] Bitcoin v0.1.5 released
+<a id="m0086"></a>
+### #0086 · 2009-03-04 16:59 UTC · Re: [bitcoin-list] Bitcoin v0.1.5 released
 
 - **From:** satoshi@vistomail.com
 - **To:** mailing list
@@ -378,8 +378,8 @@ Bitcoin Web Developer
 ```
 
 ---
-<a id="m0095"></a>
-### #0095 · 2009-10-23 23:57 UTC · Re: [bitcoin-list] Does Bitcoin Crash in Windows?
+<a id="m0119"></a>
+### #0119 · 2009-10-23 23:57 UTC · Re: [bitcoin-list] Does Bitcoin Crash in Windows?
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -428,8 +428,8 @@ Satoshi
 ```
 
 ---
-<a id="m0174"></a>
-### #0174 · 2009-12-17 06:52 UTC · [bitcoin-list] Bitcoin 0.2 released
+<a id="m0198"></a>
+### #0198 · 2009-12-17 06:52 UTC · [bitcoin-list] Bitcoin 0.2 released
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -467,8 +467,8 @@ Satoshi Nakamoto
 ```
 
 ---
-<a id="m0358"></a>
-### #0358 · 2010-07-06 21:53 UTC · [bitcoin-list] Bitcoin 0.3 released!
+<a id="m0382"></a>
+### #0382 · 2010-07-06 21:53 UTC · [bitcoin-list] Bitcoin 0.3 released!
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -500,8 +500,8 @@ Get it at http://www.bitcoin.org, and read the forum to find out more.
 ```
 
 ---
-<a id="m0499"></a>
-### #0499 · 2010-07-30 06:02 UTC · [bitcoin-list] Alert: upgrade to bitcoin 0.3.6
+<a id="m0523"></a>
+### #0523 · 2010-07-30 06:02 UTC · [bitcoin-list] Alert: upgrade to bitcoin 0.3.6
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -517,8 +517,8 @@ See the bitcoin.org homepage for download links.
 ```
 
 ---
-<a id="m0576"></a>
-### #0576 · 2010-08-15 20:38 UTC · [bitcoin-list] ALERT - we are investigating a problem
+<a id="m0600"></a>
+### #0600 · 2010-08-15 20:38 UTC · [bitcoin-list] ALERT - we are investigating a problem
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -534,8 +534,8 @@ until the issue is resolved.
 ```
 
 ---
-<a id="m0744"></a>
-### #0744 · 2010-12-08 23:11 UTC · [bitcoin-list] Bitcoin 0.3.18 is released
+<a id="m0768"></a>
+### #0768 · 2010-12-08 23:11 UTC · [bitcoin-list] Bitcoin 0.3.18 is released
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
@@ -567,8 +567,8 @@ http://sourceforge.net/projects/bitcoin/files/Bitcoin/bitcoin-0.3.18/
 ```
 
 ---
-<a id="m0764"></a>
-### #0764 · 2010-12-13 16:12 UTC · [bitcoin-list] Bitcoin 0.3.19 is released
+<a id="m0788"></a>
+### #0788 · 2010-12-13 16:12 UTC · [bitcoin-list] Bitcoin 0.3.19 is released
 
 - **From:** satoshin@gmx.com
 - **To:** mailing list
