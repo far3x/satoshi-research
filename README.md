@@ -34,7 +34,7 @@ satoshi-research/
 │   ├── identifiers.md           every name, handle, email address, key, account and domain tied to him
 │   ├── known-details.md         documented facts about the person, grouped by topic, each with a source
 │   ├── timeline.md              dated events from August 2008 to April 2011, and the disputed ones after
-│   ├── said-about-himself.md    57 of his own sentences about his work, tools, situation and time (auto-verified)
+│   ├── said-about-himself.md    60 of his own sentences about his work, tools, situation and time (auto-verified)
 │   ├── measured-from-corpus.md  measurements: activity by hour and month, email clock offsets, spelling, spacing
 │   ├── references-he-used.md    every service, currency, tool and place he names, and the ones he never names
 │   └── urls-he-mentioned.md     every web address he wrote, and which ones were his

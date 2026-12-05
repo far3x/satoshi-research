@@ -38,6 +38,11 @@ SECTIONS = [
     ('When and how he built it', [
         ("I had to write all the code before I could convince myself that I could solve every problem, then I wrote the paper.",
          "Code first, paper second."),
+        ("I believe I've worked through all those little details over the last year and a half while coding it, and there were a lot of them.",
+         "Written in November 2008. A year and a half back is about May 2007."),
+        ("Since 2007. At some point I became convinced there was a way to do this without any trust required at all and couldn't resist to keep thinking about it.",
+         "June 2010, answering how long he had worked on the design. 'Couldn't resist to keep thinking' is an unusual construction for a native speaker."),
+        ("Much more of the work was designing than coding", ""),
         ("I wish there was something like that when I originally researched this three years ago, there was scant to nothing back then.",
          "Written in March 2010, so the research started around early 2007."),
         ("pretty busy with work, and need a break from it after 18 months development",

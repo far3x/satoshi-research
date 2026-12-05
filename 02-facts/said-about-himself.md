@@ -9,6 +9,9 @@ He never states his age, country, job, employer, education or real name anywhere
 | # | Date | In his words | Note |
 |---|---|---|---|
 | [#0009](../01-messages/public-lists/cryptography-list.md#m0009) | 2008-11-09 | "I had to write all the code before I could convince myself that I could solve every problem, then I wrote the paper." | Code first, paper second. |
+| [#0018](../01-messages/public-lists/cryptography-list.md#m0018) | 2008-11-17 | "I believe I've worked through all those little details over the last year and a half while coding it, and there were a lot of them." | Written in November 2008. A year and a half back is about May 2007. |
+| [#0309](../01-messages/forums/bitcointalk/2010-06.md#m0309) | 2010-06-18 | "Since 2007. At some point I became convinced there was a way to do this without any trust required at all and couldn't resist to keep thinking about it." | June 2010, answering how long he had worked on the design. 'Couldn't resist to keep thinking' is an unusual construction for a native speaker. |
+| [#0309](../01-messages/forums/bitcointalk/2010-06.md#m0309) | 2010-06-18 | "Much more of the work was designing than coding" |  |
 | [#0264](../01-messages/private-emails/jon-matonis.md#m0264) | 2010-03-04 | "I wish there was something like that when I originally researched this three years ago, there was scant to nothing back then." | Written in March 2010, so the research started around early 2007. |
 | [#0085](../01-messages/private-emails/martti-malmi-2009.md#m0085) | 2009-07-21 | "pretty busy with work, and need a break from it after 18 months development" | Written in July 2009. Eighteen months back is about January 2008. |
 | [#0438](../01-messages/forums/bitcointalk/2010-07.md#m0438) | 2010-07-18 | "When I wrote it more than 2 years ago, there were screaming hot SHA1 implementations but minimal attention to SHA256." | Written in July 2010 about the hashing code, so that code existed before mid 2008. |
