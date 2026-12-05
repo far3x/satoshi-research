@@ -2533,8 +2533,7 @@ please keep the envelope's origin private.
 You can give this address:
 
 Martti Malmi
-Visakoivunkuja 15 F 42
-02130 Espoo
+[postal address removed from this copy]
 Finland
 
 >>> BTW, it's looking like I may be able to get us some money soon to cover

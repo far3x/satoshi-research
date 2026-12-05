@@ -383,6 +383,21 @@ def load_bitcoin_list():
 
 
 # --------------------------------------------------------------------------- Malmi
+def redact_postal(body):
+    """Martti Malmi's published emails include his 2010 home address. Our copies leave it out (repo rule 3);
+    the untouched source under raw/ still has it, as he published it."""
+    out = []
+    for ln in body.split('\n'):
+        core = ln.lstrip('> ').strip()
+        if re.fullmatch(r'\d{5} Espoo', core):
+            if out:
+                out.pop()   # the street line above the postcode
+            out.append(ln[:len(ln) - len(ln.lstrip('> '))] + '[postal address removed from this copy]')
+            continue
+        out.append(ln)
+    return '\n'.join(out)
+
+
 def load_malmi():
     raw = read(RAW_L + '/src/mmalmi-satoshi.html')
     blocks = re.findall(r'<div class="message (satoshi|sirius)" id="email-(\d+)">(.*?)(?=<div class="message (?:satoshi|sirius)"|</body>)',
@@ -399,7 +414,7 @@ def load_malmi():
             body = html.unescape(re.sub(r'<[^>]+>', '', pm.group(1)))
         else:
             body, _ = html2text(body_html)
-        body = body.replace('\r', '').replace('\xa0', ' ').strip('\n')
+        body = redact_postal(body.replace('\r', '').replace('\xa0', ' ').strip('\n'))
         d, off = parse_rfc_date(h('Date'))
         frm = h('From')
         sat = who == 'satoshi'

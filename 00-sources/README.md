@@ -16,6 +16,7 @@ Nothing under `raw/` is edited. The message files in `01-messages/` are generate
 | `raw/bitcointalk/` | His BitcoinTalk profile page and the forum's 27 "show posts" pages for user 3, saved 2026-12-05, plus `listed_posts.json` (the 539 post IDs and boards parsed from them) | <https://bitcointalk.org/index.php?action=profile;u=3> | fetched 2026-12-05 |
 | `raw/extra/` | The two disputed 2015 emails to the bitcoin-dev list, as raw messages with all headers | <https://mirror.b10c.me/lists/bitcoindev/> (public mirror of the list) | fetched 2026-12-05 |
 | `raw/wayback-sourceforge/` | Four 2009 captures of the old project site and wiki, plus the Wayback Machine index listing for `bitcoin.sourceforge.net` | <https://web.archive.org/web/2009*/bitcoin.sourceforge.net*> | fetched 2026-12-05 |
+| `raw/registry/` | Public registry records (RDAP) for `bitcoin.org`, `bitcoin.net` and his mail providers' domains, and SourceForge's public record for the `bitcoin` project | <https://rdap.org/domain/bitcoin.org> (same pattern for the others), <https://sourceforge.net/rest/p/bitcoin> | fetched 2026-12-05 |
 | `raw/artifacts/` | Primary files saved while documenting artifacts (see `04-artifacts/`) | listed per file in `04-artifacts/` | fetched 2026-12-05 |
 
 The table of every file in `raw/lugaxker-nakamoto-archive/src/` with its hash and origin is in

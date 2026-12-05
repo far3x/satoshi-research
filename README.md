@@ -35,7 +35,9 @@ satoshi-research/
 │   ├── known-details.md         documented facts about the person, grouped by topic, each with a source
 │   ├── timeline.md              dated events from August 2008 to April 2011, and the disputed ones after
 │   ├── said-about-himself.md    57 of his own sentences about his work, tools, situation and time (auto-verified)
-│   └── measured-from-corpus.md  measurements: activity by hour and month, email clock offsets, spelling, spacing
+│   ├── measured-from-corpus.md  measurements: activity by hour and month, email clock offsets, spelling, spacing
+│   ├── references-he-used.md    every service, currency, tool and place he names, and the ones he never names
+│   └── urls-he-mentioned.md     every web address he wrote, and which ones were his
 ├── 03-people/
 │   ├── README.md                everyone with documented contact, first and last contact, what is published
 │   └── <person>.md              one file per person: who they are and what they said about him, with sources
@@ -61,11 +63,14 @@ satoshi-research/
 │   ├── bitcointalk/             his profile page and the forum's own list of his posts, saved 2026-12-05
 │   ├── extra/                   the two 2015 mailing list emails in raw form
 │   ├── wayback-sourceforge/     2009 captures of the old project site and wiki
+│   ├── registry/                public registry records for his domains and the SourceForge project
 │   └── artifacts/               primary files saved for 04-artifacts
 └── scripts/
     ├── build_corpus.py          raw/ -> 01-messages/ and data/
     ├── measure.py               data/ -> 02-facts/measured-from-corpus.md
-    └── build_statements.py      checks every quote and writes 02-facts/said-about-himself.md
+    ├── build_statements.py      checks every quote and writes 02-facts/said-about-himself.md
+    ├── references.py            data/ -> 02-facts/references-he-used.md
+    └── urls.py                  data/ -> 02-facts/urls-he-mentioned.md
 ```
 
 ## The archive in numbers
@@ -84,7 +89,9 @@ satoshi-research/
 
 1. **Public and verifiable only.** A fact goes in with its source. Anything not yet checked is marked as such.
 2. **No hacked material.** Nothing from the 2014 break-in to his mailbox or any leaked dump.
-3. **No private details of living people.** No home addresses, no family members.
+3. **No private details of living people.** No home addresses, no family members. One known case: Martti Malmi's
+   published emails include his 2010 postal address and some old site passwords (he says they are no longer valid).
+   Our generated copies leave the address out; his original file under `raw/` is kept as he published it.
 4. **Record, do not accuse.** `05-candidates/` lists what others have claimed. Any comparison we make ourselves is
    written up as similarity, not identity. A wrong name hurts a real person, as it did in 2014.
 5. **Raw stays raw.** Files under `raw/` are never edited. Everything in `01-messages/` and `data/` is generated from
